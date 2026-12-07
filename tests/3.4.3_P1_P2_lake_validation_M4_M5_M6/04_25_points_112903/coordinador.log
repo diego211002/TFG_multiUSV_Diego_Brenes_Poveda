@@ -1,0 +1,79 @@
+[0m[INFO] [1796120953.138892822] [coordinador]: Misión: 25 puntos de muestreo + punto de espera, radio 2.5 m, separación 4 tramo(s), separación mínima 10 m, USV2 real[0m
+[0m[INFO] [1796120953.139349584] [coordinador]: Punto de espera (solo USV1): 37.4759884, -5.9371407[0m
+[0m[INFO] [1796120953.139996040] [coordinador]: Comprobando la flota...[0m
+[33m[WARN] [1796120953.760833771] [coordinador]: New publisher discovered on topic '/usv2/mavros/statustext/recv', offering incompatible QoS. No messages will be received from it. Last incompatible policy: RELIABILITY[0m
+[0m[INFO] [1796120953.891929704] [coordinador]: USV1 listo (servidor /usv1/mision)[0m
+[0m[INFO] [1796120955.959541472] [coordinador]: USV2 listo (MAVROS conectado, COMMAND_ACK recibido)[0m
+[0m[INFO] [1796120955.959832463] [coordinador]: USV2 con posición GPS válida[0m
+[0m[INFO] [1796120956.222131164] [coordinador]: USV2 GUIDED confirmado en /usv2/mavros/state (intento 1)[0m
+[33m[WARN] [1796120956.222829084] [coordinador]: *** ARMANDO USV2 y USV1 en 5 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120957.290101945] [coordinador]: *** ARMANDO USV2 y USV1 en 4 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120958.296569104] [coordinador]: *** ARMANDO USV2 y USV1 en 3 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120959.297826750] [coordinador]: *** ARMANDO USV2 y USV1 en 2 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120960.316084484] [coordinador]: *** ARMANDO USV2 y USV1 en 1 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[0m[INFO] [1796120962.422434040] [coordinador]: USV2 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796120962.615190844] [coordinador]: USV1 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796120962.615502096] [coordinador]: Flota ARMADA: USV2, USV1[0m
+[0m[INFO] [1796120962.615980702] [coordinador]: Enviando la misión al USV1...[0m
+[0m[INFO] [1796120962.692160045] [coordinador]: Misión aceptada por el USV1: flota EN_MISION[0m
+[33m[WARN] [1796120962.692798359] [coordinador]: SEPARACIÓN: 7.0 m < 10 m entre USV1 y USV2 -> USV2 en HOLD[0m
+[0m[INFO] [1796120962.776471957] [coordinador]: USV2 HOLD confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796120962.828585613] [coordinador]: USV1: - -> NAVEGANDO (waypoint 1, 14.3 m)[0m
+[0m[INFO] [1796120981.873317819] [coordinador]: SEPARACIÓN recuperada (12.3 m) -> USV2 vuelve a GUIDED[0m
+[0m[INFO] [1796120981.949498268] [coordinador]: USV2 GUIDED confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796120991.989942456] [coordinador]: USV1 alcanzó el waypoint 4: liberado para el USV2 hasta el punto 1 de su ruta (25 puntos)[0m
+[0m[INFO] [1796120998.424962008] [coordinador]: USV1 alcanzó el waypoint 5: liberado para el USV2 hasta el punto 2 de su ruta (25 puntos)[0m
+[0m[INFO] [1796120999.930132967] [coordinador]: USV2 alcanzó el punto 1 de su ruta[0m
+[0m[INFO] [1796121004.464777571] [coordinador]: USV1 alcanzó el waypoint 6: liberado para el USV2 hasta el punto 3 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121004.578116616] [coordinador]: USV2 alcanzó el punto 2 de su ruta[0m
+[0m[INFO] [1796121007.926866125] [coordinador]: USV1 alcanzó el waypoint 7: liberado para el USV2 hasta el punto 4 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121007.969282950] [coordinador]: USV2 alcanzó el punto 3 de su ruta[0m
+[0m[INFO] [1796121014.129434945] [coordinador]: USV1 alcanzó el waypoint 8: liberado para el USV2 hasta el punto 5 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121014.331021500] [coordinador]: USV2 alcanzó el punto 4 de su ruta[0m
+[0m[INFO] [1796121020.749818957] [coordinador]: USV1 alcanzó el waypoint 9: liberado para el USV2 hasta el punto 6 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121020.897950105] [coordinador]: USV2 alcanzó el punto 5 de su ruta[0m
+[0m[INFO] [1796121028.687544039] [coordinador]: USV1 alcanzó el waypoint 10: liberado para el USV2 hasta el punto 7 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121028.821635658] [coordinador]: USV2 alcanzó el punto 6 de su ruta[0m
+[0m[INFO] [1796121035.914780334] [coordinador]: USV1 alcanzó el waypoint 11: liberado para el USV2 hasta el punto 8 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121036.012571951] [coordinador]: USV2 alcanzó el punto 7 de su ruta[0m
+[0m[INFO] [1796121042.253180129] [coordinador]: USV1 alcanzó el waypoint 12: liberado para el USV2 hasta el punto 9 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121042.287768155] [coordinador]: USV2 alcanzó el punto 8 de su ruta[0m
+[0m[INFO] [1796121051.124872497] [coordinador]: USV1 alcanzó el waypoint 13: liberado para el USV2 hasta el punto 10 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121051.248782746] [coordinador]: USV2 alcanzó el punto 9 de su ruta[0m
+[0m[INFO] [1796121058.137641881] [coordinador]: USV1 alcanzó el waypoint 14: liberado para el USV2 hasta el punto 11 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121059.798066460] [coordinador]: USV2 alcanzó el punto 10 de su ruta[0m
+[0m[INFO] [1796121065.279364256] [coordinador]: USV1 alcanzó el waypoint 15: liberado para el USV2 hasta el punto 12 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121066.823723827] [coordinador]: USV2 alcanzó el punto 11 de su ruta[0m
+[0m[INFO] [1796121070.575976380] [coordinador]: USV1 alcanzó el waypoint 16: liberado para el USV2 hasta el punto 13 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121073.716137290] [coordinador]: USV2 alcanzó el punto 12 de su ruta[0m
+[0m[INFO] [1796121075.913710598] [coordinador]: USV1 alcanzó el waypoint 17: liberado para el USV2 hasta el punto 14 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121081.056867736] [coordinador]: USV1 alcanzó el waypoint 18: liberado para el USV2 hasta el punto 15 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121082.376111277] [coordinador]: USV2 alcanzó el punto 13 de su ruta[0m
+[0m[INFO] [1796121085.976228089] [coordinador]: USV1 alcanzó el waypoint 19: liberado para el USV2 hasta el punto 16 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121089.658408543] [coordinador]: USV2 alcanzó el punto 14 de su ruta[0m
+[0m[INFO] [1796121092.048159633] [coordinador]: USV1 alcanzó el waypoint 20: liberado para el USV2 hasta el punto 17 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121095.976076736] [coordinador]: USV2 alcanzó el punto 15 de su ruta[0m
+[0m[INFO] [1796121096.252193249] [coordinador]: USV1 alcanzó el waypoint 21: liberado para el USV2 hasta el punto 18 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121100.660298296] [coordinador]: USV1 alcanzó el waypoint 22: liberado para el USV2 hasta el punto 19 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121101.564477446] [coordinador]: USV2 alcanzó el punto 16 de su ruta[0m
+[0m[INFO] [1796121105.457579233] [coordinador]: USV1 alcanzó el waypoint 23: liberado para el USV2 hasta el punto 20 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121106.655537423] [coordinador]: USV2 alcanzó el punto 17 de su ruta[0m
+[0m[INFO] [1796121112.050417737] [coordinador]: USV2 alcanzó el punto 18 de su ruta[0m
+[0m[INFO] [1796121117.271140281] [coordinador]: USV2 alcanzó el punto 19 de su ruta[0m
+[0m[INFO] [1796121120.810698915] [coordinador]: USV1 alcanzó el waypoint 24: liberado para el USV2 hasta el punto 21 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121123.934116710] [coordinador]: USV2 alcanzó el punto 20 de su ruta[0m
+[0m[INFO] [1796121129.253001558] [coordinador]: USV1 alcanzó el waypoint 25: liberado para el USV2 hasta el punto 22 de su ruta (25 puntos)[0m
+[0m[INFO] [1796121129.267722635] [coordinador]: USV2 alcanzó el punto 21 de su ruta[0m
+[33m[WARN] [1796121136.671288196] [coordinador]: Resultado del USV1: éxito=False, waypoints=0, desvíos=0, ""[0m
+[33m[WARN] [1796121136.671664492] [coordinador]: El USV1 alcanzó los 25 puntos de muestreo pero su acción terminó sin éxito (""): se continúa con el USV2[0m
+[0m[INFO] [1796121136.672063987] [coordinador]: USV1 en el punto de espera: separación mínima reducida a 6 m; el USV2 terminará en su punto de llegada[0m
+[0m[INFO] [1796121136.672370066] [coordinador]: USV1 terminado: se libera el resto de la ruta del USV2[0m
+[0m[INFO] [1796121136.672687524] [coordinador]: USV2 alcanzó el punto 22 de su ruta[0m
+[0m[INFO] [1796121144.777576475] [coordinador]: USV2 alcanzó el punto 23 de su ruta[0m
+[0m[INFO] [1796121159.693704539] [coordinador]: USV2 alcanzó el punto 24 de su ruta[0m
+[0m[INFO] [1796121167.563012177] [coordinador]: USV2 alcanzó el punto 25 de su ruta[0m
+[0m[INFO] [1796121170.984247401] [coordinador]: USV2 alcanzó el final de su ruta (punto de llegada)[0m
+[0m[INFO] [1796121171.071307728] [coordinador]: USV2 HOLD confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796121171.071659569] [coordinador]: Misión de la flota COMPLETADA[0m
+[0m[INFO] [1796121171.072133658] [coordinador]: RESUMEN M6: USV1 25/25 puntos de muestreo; USV2 25/25 (1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25)[0m
+[0m[INFO] [1796121171.072454255] [coordinador]: RESUMEN separación: mínima 11.3 m; detenciones del USV2 por separación: 0[0m

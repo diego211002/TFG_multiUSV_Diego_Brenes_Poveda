@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>mision_prueba1</name>
+<Placemark><name>WP1</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373763,37.4756906,0</coordinates></Point></Placemark>
+<Placemark><name>WP2</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9376255,37.4757305,0</coordinates></Point></Placemark>
+<Placemark><name>WP3</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9377587,37.4755026,0</coordinates></Point></Placemark>
+<Placemark><name>WP4</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373138,37.4753900,0</coordinates></Point></Placemark>
+<Placemark><name>WP5</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371636,37.4751949,0</coordinates></Point></Placemark>
+<Placemark><name>WP6</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9374621,37.4752514,0</coordinates></Point></Placemark>
+<Placemark><name>H: espera USV1</name><Style><IconStyle><color>ff0000ff</color></IconStyle></Style><Point><coordinates>-5.9372800,37.4757200,0</coordinates></Point></Placemark>
+<Placemark><name>Llegada USV2</name><Style><IconStyle><color>ff0080ff</color></IconStyle></Style><Point><coordinates>-5.9373134,37.4756341,0</coordinates></Point></Placemark>
+<Placemark><name>BASE</name><Style><IconStyle><color>ffff0000</color></IconStyle></Style><Point><coordinates>-5.9368165,37.4759549,0</coordinates></Point></Placemark>
+<Placemark><name>Ruta</name><LineString><coordinates>-5.9372800,37.4757200,0 -5.9373763,37.4756906,0 -5.9376255,37.4757305,0 -5.9377587,37.4755026,0 -5.9373138,37.4753900,0 -5.9371636,37.4751949,0 -5.9374621,37.4752514,0 -5.9372800,37.4757200,0</coordinates></LineString></Placemark>
+</Document></kml>

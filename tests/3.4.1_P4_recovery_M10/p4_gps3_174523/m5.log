@@ -1,0 +1,25 @@
+==============================================================================
+MEDICIÓN DE M5: LATENCIA DE LOS MENSAJES DE COORDINACIÓN BASE – USV
+==============================================================================
+Inicio:     2026-12-03 17:45:30   duración: 32 s
+Equipo:     DESKTOP-472QV02
+Nota:       uni, p4_gps3
+
+MÉTODO (Sección 4.5.4)
+  USV1: mensaje cada 1 s de la base a la Jetson (/usv1/latencia/ping), devuelto por el nodo de eco
+        (/usv1/latencia/pong). RTT medido con el reloj de la base. Ping sin respuesta en 5 s = perdido.
+  USV2: RTT de TIMESYNC de MAVLink medido por MAVROS (/usv2/mavros/timesync_status), muestreado
+        cada 1 s. Sin muestra nueva en el periodo = perdida.
+  Latencia en un sentido = RTT / 2 (sin sincronización de relojes).
+  Criterio (Tabla 3.2, M5): ≥ 90 % de las muestras con latencia ≤ 1 s; valor ideal ≤ 0,8 s.
+
+RESULTADOS
+  USV1: muestras 33, válidas 33, perdidas 0 (0.00 %)
+    Latencia ≤ 1 s: 100.0 % · ≤ 0,8 s: 100.0 %  -> CUMPLE el ideal  (las perdidas cuentan como fuera de plazo)
+    Latencia [ms]: media 7.7  desv 5.9  mín 3.2  mediana 5.4  p95 18.2  máx 31.8  jitter 5.8
+
+  USV2: muestras 33, válidas 33, perdidas 0 (0.00 %)
+    Latencia ≤ 1 s: 100.0 % · ≤ 0,8 s: 100.0 %  -> CUMPLE el ideal  (las perdidas cuentan como fuera de plazo)
+    Latencia [ms]: media 12.3  desv 3.6  mín 5.9  mediana 12.9  p95 16.4  máx 19.1  jitter 4.1
+
+Registro por muestra: m5.csv

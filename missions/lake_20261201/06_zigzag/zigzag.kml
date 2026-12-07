@@ -1,0 +1,263 @@
+<?xml version="1.0" encoding="utf-16"?>
+<Document xmlns="http://www.opengis.net/kml/2.2">
+  <Placemark>
+    <name>WP H Alt: 12,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9370830655098,37.4759617848408,12.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 1 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371153,37.4760225,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 2 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9372708,37.4759905,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 3 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9373526,37.4759245,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 4 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9372051,37.4759597,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 5 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9373312,37.4758905,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 6 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371769,37.4759277,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 7 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.937307,37.4758532,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 8 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371555,37.4758969,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 9 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9372708,37.4758149,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 10 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371434,37.4758585,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 11 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.93724,37.4757787,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 12 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371085,37.4758341,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 13 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371823,37.4757564,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 14 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.937075,37.4758138,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 15 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371099,37.4757383,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 16 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.93702,37.4758096,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 17 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9370241,37.4757234,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 18 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9370522,37.4756638,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 19 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9373178,37.4757063,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 20 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.937421,37.4759064,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 21 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9373727,37.4760256,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WP 22 Alt: 112,77</name>
+    <Point>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9371381,37.4760714,112.77
+</coordinates>
+    </Point>
+  </Placemark>
+  <Placemark>
+    <name>WPs</name>
+    <Style id="yellowLineGreenPoly">
+      <LineStyle>
+        <color>ff00ffff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <LineString>
+      <extrude>false</extrude>
+      <tessellate>true</tessellate>
+      <altitudeMode>absolute</altitudeMode>
+      <coordinates>-5.9370830655098,37.4759617848408,12.77
+-5.9371153,37.4760225,112.77
+-5.9372708,37.4759905,112.77
+-5.9373526,37.4759245,112.77
+-5.9372051,37.4759597,112.77
+-5.9373312,37.4758905,112.77
+-5.9371769,37.4759277,112.77
+-5.937307,37.4758532,112.77
+-5.9371555,37.4758969,112.77
+-5.9372708,37.4758149,112.77
+-5.9371434,37.4758585,112.77
+-5.93724,37.4757787,112.77
+-5.9371085,37.4758341,112.77
+-5.9371823,37.4757564,112.77
+-5.937075,37.4758138,112.77
+-5.9371099,37.4757383,112.77
+-5.93702,37.4758096,112.77
+-5.9370241,37.4757234,112.77
+-5.9370522,37.4756638,112.77
+-5.9373178,37.4757063,112.77
+-5.937421,37.4759064,112.77
+-5.9373727,37.4760256,112.77
+-5.9371381,37.4760714,112.77
+</coordinates>
+    </LineString>
+  </Placemark>
+  <Placemark>
+    <name>onground</name>
+    <Style id="yellowLineGreenPoly">
+      <LineStyle>
+        <color>7f00ffff</color>
+        <width>4</width>
+      </LineStyle>
+    </Style>
+    <LineString>
+      <extrude>false</extrude>
+      <tessellate>true</tessellate>
+      <altitudeMode>clampToGround</altitudeMode>
+      <coordinates>-5.9370830655098,37.4759617848408,12.77
+-5.9371153,37.4760225,112.77
+-5.9372708,37.4759905,112.77
+-5.9373526,37.4759245,112.77
+-5.9372051,37.4759597,112.77
+-5.9373312,37.4758905,112.77
+-5.9371769,37.4759277,112.77
+-5.937307,37.4758532,112.77
+-5.9371555,37.4758969,112.77
+-5.9372708,37.4758149,112.77
+-5.9371434,37.4758585,112.77
+-5.93724,37.4757787,112.77
+-5.9371085,37.4758341,112.77
+-5.9371823,37.4757564,112.77
+-5.937075,37.4758138,112.77
+-5.9371099,37.4757383,112.77
+-5.93702,37.4758096,112.77
+-5.9370241,37.4757234,112.77
+-5.9370522,37.4756638,112.77
+-5.9373178,37.4757063,112.77
+-5.937421,37.4759064,112.77
+-5.9373727,37.4760256,112.77
+-5.9371381,37.4760714,112.77
+</coordinates>
+    </LineString>
+  </Placemark>
+</Document>

@@ -1,0 +1,24 @@
+[0m[INFO] [1796313892.940983362] [coordinador]: Misión: 4 puntos de muestreo + punto de espera, radio 4.0 m, separación 1 tramo(s), separación mínima 1 m, USV2 real[0m
+[0m[INFO] [1796313892.941295977] [coordinador]: Punto de espera (solo USV1): 37.4113230, -6.0031670[0m
+[0m[INFO] [1796313892.941554038] [coordinador]: Comprobando la flota...[0m
+[33m[WARN] [1796313893.781240444] [coordinador]: New publisher discovered on topic '/usv2/mavros/statustext/recv', offering incompatible QoS. No messages will be received from it. Last incompatible policy: RELIABILITY[0m
+[0m[INFO] [1796313893.957749938] [coordinador]: USV1 listo (servidor /usv1/mision)[0m
+[0m[INFO] [1796313895.005325721] [coordinador]: USV2 listo (MAVROS conectado, COMMAND_ACK recibido)[0m
+[0m[INFO] [1796313895.005716178] [coordinador]: USV2 con posición GPS válida[0m
+[0m[INFO] [1796313895.181016019] [coordinador]: USV2 GUIDED confirmado en /usv2/mavros/state (intento 1)[0m
+[33m[WARN] [1796313895.181849798] [coordinador]: *** ARMANDO USV2 y USV1 en 5 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796313896.189875642] [coordinador]: *** ARMANDO USV2 y USV1 en 4 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796313897.310988671] [coordinador]: *** ARMANDO USV2 y USV1 en 3 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796313898.311662736] [coordinador]: *** ARMANDO USV2 y USV1 en 2 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796313899.321987551] [coordinador]: *** ARMANDO USV2 y USV1 en 1 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[0m[INFO] [1796313900.882722367] [coordinador]: USV2 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796313900.963386290] [coordinador]: USV1 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796313900.963652420] [coordinador]: Flota ARMADA: USV2, USV1[0m
+[0m[INFO] [1796313900.964037825] [coordinador]: Enviando la misión al USV1...[0m
+[0m[INFO] [1796313900.984926585] [coordinador]: Misión aceptada por el USV1: flota EN_MISION[0m
+[0m[INFO] [1796313901.092882994] [coordinador]: USV1: - -> NAVEGANDO (waypoint 1, 28.4 m)[0m
+[33m[WARN] [1796313905.699603801] [coordinador]: Resultado del USV1: éxito=False, waypoints=0, desvíos=0, "modo cambiado desde fuera de la misión (AUTO)"[0m
+[33m[WARN] [1796313905.699956852] [coordinador]: Flota en HOLD: el USV1 no completó la misión[0m
+[0m[INFO] [1796313905.770938449] [coordinador]: USV2 HOLD confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796313905.771260810] [coordinador]: RESUMEN M6: USV1 0/4 puntos de muestreo; USV2 0/4 (ninguno)[0m
+[0m[INFO] [1796313905.771480771] [coordinador]: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0[0m

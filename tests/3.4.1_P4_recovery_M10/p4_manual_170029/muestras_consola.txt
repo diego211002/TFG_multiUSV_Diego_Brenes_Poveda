@@ -1,0 +1,14 @@
+== Receptor de muestras de la cámara del USV1 (Ctrl+C para terminar) ==
+   Muestra 1: capturada 17:00:58, 107 KB, recibida 0.8 s después -> muestra_0001_170058.jpg
+   Muestra 2: capturada 17:01:18, 107 KB, recibida 0.6 s después -> muestra_0002_170118.jpg
+   Muestra 3: capturada 17:01:38, 107 KB, recibida 0.4 s después -> muestra_0003_170138.jpg
+   Muestra 4: capturada 17:01:58, 107 KB, recibida 0.7 s después -> muestra_0004_170158.jpg
+   Muestra 5: capturada 17:02:18, 107 KB, recibida 0.5 s después -> muestra_0005_170218.jpg
+   Muestra 6: capturada 17:02:38, 107 KB, recibida 0.5 s después -> muestra_0006_170238.jpg
+   Muestra 7: capturada 17:02:58, 107 KB, recibida 0.6 s después -> muestra_0007_170258.jpg
+   Muestra 8: capturada 17:03:18, 107 KB, recibida 0.5 s después -> muestra_0008_170318.jpg
+   Muestra 9: capturada 17:03:38, 107 KB, recibida 0.5 s después -> muestra_0009_170338.jpg
+   Muestra 10: capturada 17:03:58, 107 KB, recibida 0.6 s después -> muestra_0010_170358.jpg
+   Muestra 11: capturada 17:04:18, 106 KB, recibida 0.5 s después -> muestra_0011_170418.jpg
+
+11 muestras recibidas.

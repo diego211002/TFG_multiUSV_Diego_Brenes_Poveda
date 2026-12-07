@@ -1,0 +1,75 @@
+ANÁLISIS DE LA MISIÓN «p1_larga_111425»
+==============================================================================
+Misión: 48 puntos de muestreo + punto de espera, radio 4,0 m; USV2 sí
+Inicio (misión aceptada): 11:14:43   fin del log: 11:14:57   duración 13 s   resultado: CANCELADA
+
+M6 — PUNTOS DE MUESTREO ALCANZADOS (referencia: línea «RESUMEN M6» del coordinador)
+  log: RESUMEN M6: USV1 0/48 puntos de muestreo; USV2 0/48 (ninguno)
+  log: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0
+  USV1: 0/48 = 0,0 %  IC95 Wilson [0,0 %; 7,4 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 1 (no significativo al 5 %)
+  USV2: 0/48 = 0,0 %  IC95 Wilson [0,0 %; 7,4 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 1 (no significativo al 5 %)
+  Flota: 0/96 = 0,0 %  IC95 Wilson [0,0 %; 3,8 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 1 (no significativo al 5 %)
+
+M6 — COMPROBACIÓN CON EL BAG (distancia mínima a cada punto)
+  USV1: dentro del radio en -; distancia mínima por punto [m]: 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1, 24,5, 54,2, 87,9, 87,3, 53,2, 22,1
+  USV2: dentro del radio en -; distancia mínima por punto [m]: 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8, 23,5, 48,3, 81,0, 78,9, 44,8, 14,8
+  USV1: recorriendo la ruta en orden, 0/48 puntos alcanzados en el bag (coincide con el log)
+  USV2: recorriendo la ruta en orden, 0/48 puntos alcanzados en el bag (coincide con el log)
+  (el log es la referencia de M6; el bag lo comprueba de forma independiente)
+
+M4 — ERROR TRANSVERSAL RESPECTO A LA RUTA PLANIFICADA (1 Hz, solo en GUIDED; tramos según los
+     alcances del bag; incluye el tramo final al punto de espera / de llegada)
+  USV1: media 0,28 m · mediana 0,11 m · P95 0,69 m · máx. 0,69 m (n = 11)
+    USV1 ≤ 2 m: 11/11 = 100,0 %  IC95 Wilson [74,1 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.314 (no significativo al 5 %)
+    Sin las zonas de giro (0 posiciones a ≤ 4 m del punto recién alcanzado): media 0,28 m · mediana 0,11 m · P95 0,69 m · máx. 0,69 m (n = 11)
+    USV1 ≤ 2 m sin giros: 11/11 = 100,0 %  IC95 Wilson [74,1 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.314 (no significativo al 5 %)
+  USV2: media 0,00 m · mediana 0,00 m · P95 0,00 m · máx. 0,00 m (n = 1)
+    USV2 ≤ 2 m: 1/1 = 100,0 %  IC95 Wilson [20,7 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.9 (no significativo al 5 %)
+    Sin las zonas de giro (0 posiciones a ≤ 4 m del punto recién alcanzado): media 0,00 m · mediana 0,00 m · P95 0,00 m · máx. 0,00 m (n = 1)
+    USV2 ≤ 2 m sin giros: 1/1 = 100,0 %  IC95 Wilson [20,7 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.9 (no significativo al 5 %)
+  Zona de giro: al alcanzar un punto, el objetivo pasa al siguiente con el vehículo aún a <= radio
+  del punto y orientado según el tramo anterior; ahí el error transversal mide el giro, no el seguimiento.
+  Nota: posiciones consecutivas autocorrelacionadas -> el IC es orientativo. La posición del USV1
+  llega por DDS en float32 (resolución ~0,4 m); la del USV2 (MAVROS) en float64.
+
+SEPARACIÓN USV1–USV2 (bag, 1 Hz): mínima 8,1 m a las 11:14:43; media 8,5 m (n = 14)
+
+M5 — LATENCIA DE COORDINACIÓN (RTT/2)
+  Solo las muestras durante la misión (11:14:43–11:14:57); --m5-toda para el fichero entero
+  USV1 ≤ 1 s (pérdidas = fallo): 15/15 = 100,0 %  IC95 Wilson [79,6 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.206 (no significativo al 5 %)
+    latencia [ms]: media 4,5 · mediana 4,5 · P95 5,3 · máx. 5,5  (n válidas = 15)
+  USV2 ≤ 1 s (pérdidas = fallo): 15/15 = 100,0 %  IC95 Wilson [79,6 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.206 (no significativo al 5 %)
+    latencia [ms]: media 10,0 · mediana 9,7 · P95 12,2 · máx. 12,5  (n válidas = 15)
+
+TELEMETRÍA (registro_flota.py, 1 Hz, solo durante la misión)
+  USV1: datos frescos 14/14 (100,0 %); modos: GUIDED 12 s, HOLD 2 s
+    distancia recorrida 2 m; en movimiento (> 0,2 m/s) 3 s, velocidad media 0,50 m/s, máx. 0,85 m/s
+    batería pack ≈ 8 V (n = 14): 8,26 → 7,41 V (mín. 7,38 V); corriente media 6,7 A, máx. 17,0 A; potencia media 50,4 W → 0,2 Wh en la misión; carga 95 → 95 %
+  USV2: datos frescos 14/14 (100,0 %); modos: HOLD 14 s
+    distancia recorrida 1 m; en movimiento (> 0,2 m/s) 0 s, velocidad media - m/s, máx. - m/s
+    batería pack ≈ 24 V (n = 5): 24,46 → 24,46 V (mín. 24,46 V); corriente media 0,3 A, máx. 0,3 A; potencia media 7,7 W → 0,0 Wh en la misión; carga 96 → 96 %
+    batería pack ≈ 8 V (n = 9): 8,18 → 8,18 V (mín. 8,18 V); corriente media 0,2 A, máx. 0,2 A; potencia media 1,5 W → 0,0 Wh en la misión; carga 97 → 97 %
+  (cada autopiloto publica dos monitores de batería en el mismo tópico; el registro guarda el último:
+   se separan por tensión. Energía = potencia media × duración de la misión: es una estimación)
+
+CÁMARA DEL USV1 (sesion_20261201_111443_p1_larga, 1280x720; desfase de reloj 0,94 s corregido)
+  Capturas durante la misión: 24 de 24 de la sesión (11 s)
+  M2 cámara: capturas válidas: 24/24 = 100,0 %  IC95 Wilson [86,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.0798 (no significativo al 5 %)
+  M3: latencia ≤ 500 ms: 24/24 = 100,0 %  IC95 Wilson [86,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.0798 (no significativo al 5 %)
+    latencia [ms]: media 23,6 · mediana 23,3 · P95 32,3 · máx. 35,5
+  M9: frecuencia de captura 2,02 Hz (criterio ≥ 1 Hz → CUMPLE); intervalo máx. 0,68 s; huecos > 1 s: 0
+  muestras enviadas a la base: 0
+
+EVENTOS DEL COORDINADOR
+  11:14:43  SEPARACIÓN: 8.1 m < 10 m entre USV1 y USV2 -> USV2 en HOLD
+  11:14:55  Cancelación por el operador
+
+FICHEROS DE ORIGEN (sha256, 12 primeros caracteres)
+  misión  mision.yaml  7c3243c03929
+  log     coordinador.log  779942018ea5
+  bag     bag_p1_larga_20261201_111425_0.mcap  bdf89faf75b9
+  M5      m5.csv  34e448564e3f
+  telem.  telemetria.csv  2ac8ffb2cf58
+  cámara  capturas.csv  0ebf65cc07d9
+  Generado con analiza_mision.py el 03/12/2026 02:56
+FICHEROS GENERADOS: resumen_analisis.txt, metricas.csv, error_transversal.csv, trayectorias.png, error_transversal.png, latencia_m5.png, telemetria.png

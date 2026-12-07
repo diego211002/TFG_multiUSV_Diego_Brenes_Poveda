@@ -1,0 +1,92 @@
+digraph ros {
+rankdir=LR; newrank=true; nodesep=0.10; ranksep=0.42; splines=true;
+node [fontname="DejaVu Sans", fontsize=12.5]; edge [color="#4d4d4d", arrowsize=0.55, penwidth=0.8];
+x_coordinador [label="/coordinador", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_registro_flota [label="/registro_flota", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_medidor_m5 [label="/medidor_m5", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_receptor_muestras [label="/receptor_muestras", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_visor_vivo [label="/visor_vivo", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_usv2_mavros [label="/usv2/mavros", shape=ellipse, style=filled, fillcolor="#F3E9D2", penwidth=1.2];
+x_mision_usv1 [label="/mision_usv1", shape=ellipse, style=filled, fillcolor="#DCE8F7", penwidth=1.2];
+x_camara_usv1 [label="/camara_usv1", shape=ellipse, style=filled, fillcolor="#DCE8F7", penwidth=1.2];
+x_eco_usv1 [label="/eco_usv1", shape=ellipse, style=filled, fillcolor="#DCE8F7", penwidth=1.2];
+x_vigilancia_datos_usv1 [label="/vigilancia_datos_usv1", shape=ellipse, style=filled, fillcolor="#DCE8F7", penwidth=1.2];
+x_camera_camera [label="/camera/camera", shape=ellipse, style=filled, fillcolor="#DCE8F7", penwidth=1.2];
+xAP1 [label="Pixhawk 6X (USV1)\nArduPilot · AP_DDS por USB", shape=box3d, style=filled, fillcolor="#E6E6E6"];
+xAP2 [label="Pixhawk 6X (USV2)\nArduPilot · MAVLink por UDP", shape=box3d, style=filled, fillcolor="#E6E6E6"];
+x_ap_cmd_gps_pose [label="/ap/cmd_gps_pose", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_ap_geopose_filtered [label="/ap/geopose/filtered", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_ap_goal_lla [label="/ap/goal_lla", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_ap_navsat [label="/ap/navsat", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_ap_status [label="/ap/status", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_ap_time [label="/ap/time", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_camera_camera_color_image_raw [label="/camera/camera/color/image_raw", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_coordinador_mision [label="/coordinador/mision", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_coordinador_presencia [label="/coordinador/presencia", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv1_camara_muestra [label="/usv1/camara/muestra", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_usv1_camara_vivo_compressed [label="/usv1/camara/vivo/compressed", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_usv1_latencia_ping [label="/usv1/latencia/ping", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv1_latencia_pong [label="/usv1/latencia/pong", shape=box, fontsize=11, style=filled, fillcolor=white, color="#5B7FB0"];
+x_usv2_mavros_global_position_global [label="/usv2/mavros/global_position/global", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv2_mavros_setpoint_position_global [label="/usv2/mavros/setpoint_position/global", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv2_mavros_state [label="/usv2/mavros/state", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv2_mavros_statustext_recv [label="/usv2/mavros/statustext/recv", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+x_usv2_mavros_timesync_status [label="/usv2/mavros/timesync_status", shape=box, fontsize=11, style=filled, fillcolor=white, color="#B08B4A"];
+xtel [label="Telemetría de ambos USV\n/ap/*, /usv2/mavros/*,\n/coordinador/estado", shape=box, style="dashed,filled", fillcolor=white, fontsize=11];
+xtel -> x_registro_flota;
+xact [label="/usv1/mision\n(acción)", shape=box, style="rounded,dashed,filled", fillcolor=white, fontsize=11];
+x_mision_usv1 -> x_ap_cmd_gps_pose;
+x_ap_cmd_gps_pose -> xAP1;
+xAP1 -> x_ap_geopose_filtered;
+x_ap_geopose_filtered -> x_mision_usv1;
+x_ap_geopose_filtered -> x_coordinador;
+xAP1 -> x_ap_goal_lla;
+x_ap_goal_lla -> x_mision_usv1;
+xAP1 -> x_ap_navsat;
+x_ap_navsat -> x_mision_usv1;
+x_ap_navsat -> x_receptor_muestras;
+x_ap_navsat -> x_camara_usv1;
+xAP1 -> x_ap_status;
+x_ap_status -> x_mision_usv1;
+x_ap_status -> x_coordinador;
+xAP1 -> x_ap_time;
+x_ap_time -> x_vigilancia_datos_usv1;
+x_camera_camera -> x_camera_camera_color_image_raw;
+x_camera_camera_color_image_raw -> x_camara_usv1;
+x_coordinador -> x_coordinador_mision;
+x_coordinador_mision -> x_camara_usv1;
+x_coordinador -> x_coordinador_presencia;
+x_coordinador_presencia -> x_mision_usv1;
+x_coordinador_presencia -> x_camara_usv1;
+x_camara_usv1 -> x_usv1_camara_muestra;
+x_usv1_camara_muestra -> x_receptor_muestras;
+x_camara_usv1 -> x_usv1_camara_vivo_compressed;
+x_usv1_camara_vivo_compressed -> x_visor_vivo;
+x_medidor_m5 -> x_usv1_latencia_ping;
+x_usv1_latencia_ping -> x_eco_usv1;
+x_eco_usv1 -> x_usv1_latencia_pong;
+x_usv1_latencia_pong -> x_medidor_m5;
+x_usv2_mavros -> x_usv2_mavros_global_position_global;
+x_usv2_mavros_global_position_global -> x_coordinador;
+x_coordinador -> x_usv2_mavros_setpoint_position_global;
+x_usv2_mavros_setpoint_position_global -> x_usv2_mavros;
+x_usv2_mavros -> x_usv2_mavros_state;
+x_usv2_mavros_state -> x_coordinador;
+x_usv2_mavros -> x_usv2_mavros_statustext_recv;
+x_usv2_mavros_statustext_recv -> x_coordinador;
+x_usv2_mavros -> x_usv2_mavros_timesync_status;
+x_usv2_mavros_timesync_status -> x_medidor_m5;
+x_coordinador -> xact [style=dashed];
+x_camara_usv1 -> xact [style=dashed];
+xact -> x_mision_usv1 [style=dashed];
+x_mision_usv1 -> xAP1 [style=dotted, color="#B0453A", fontcolor="#B0453A", fontsize=10.5, label="arm_motors\nmode_switch", constraint=false];
+x_coordinador -> xAP1 [style=dotted, color="#B0453A", fontcolor="#B0453A", fontsize=10.5, label="arm_motors", constraint=false];
+x_coordinador -> x_usv2_mavros [style=dotted, color="#B0453A", fontcolor="#B0453A", fontsize=10.5, label="arming\ncommand\nset_mode", constraint=false];
+xAP2 -> x_usv2_mavros [dir=both, penwidth=2, color="#888888", label="MAVLink", fontsize=10.5];
+{rank=same; xAP1 x_camera_camera;}
+{rank=same; x_mision_usv1 x_camara_usv1 x_vigilancia_datos_usv1 x_eco_usv1;}
+{rank=same; x_coordinador x_receptor_muestras x_visor_vivo x_medidor_m5;}
+{rank=same; x_usv2_mavros;}
+{rank=same; x_registro_flota;}
+
+}

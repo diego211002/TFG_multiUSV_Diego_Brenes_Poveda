@@ -1,0 +1,3 @@
+== Receptor de muestras de la cámara del USV1 (Ctrl+C para terminar) ==
+
+0 muestras recibidas.

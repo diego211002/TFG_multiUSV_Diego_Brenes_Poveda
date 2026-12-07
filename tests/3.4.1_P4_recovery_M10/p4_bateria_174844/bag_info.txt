@@ -1,0 +1,27 @@
+
+Files:             bag_p4_bateria_20261203_174844_0.mcap
+Bag size:          651.9 KiB
+Storage id:        mcap
+ROS Distro:        jazzy
+Duration:          37.312841150s
+Start:             Dec  3 2026 16:48:52.401736137 (1796316532.401736137)
+End:               Dec  3 2026 16:49:29.714577287 (1796316569.714577287)
+Messages:          3561
+Topic information: Topic: /ap/cmd_gps_pose | Type: ardupilot_msgs/msg/GlobalPosition | Count: 22 | Serialization Format: cdr
+                   Topic: /ap/geopose/filtered | Type: geographic_msgs/msg/GeoPoseStamped | Count: 1068 | Serialization Format: cdr
+                   Topic: /ap/goal_lla | Type: geographic_msgs/msg/GeoPointStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /ap/navsat | Type: sensor_msgs/msg/NavSatFix | Count: 187 | Serialization Format: cdr
+                   Topic: /ap/status | Type: ardupilot_msgs/msg/Status | Count: 75 | Serialization Format: cdr
+                   Topic: /ap/twist/filtered | Type: geometry_msgs/msg/TwistStamped | Count: 1062 | Serialization Format: cdr
+                   Topic: /coordinador/estado | Type: usv_interfaces/msg/EstadoFlota | Count: 30 | Serialization Format: cdr
+                   Topic: /coordinador/presencia | Type: std_msgs/msg/Header | Count: 61 | Serialization Format: cdr
+                   Topic: /usv1/camara/estado | Type: std_msgs/msg/String | Count: 37 | Serialization Format: cdr
+                   Topic: /usv1/camara/muestra | Type: sensor_msgs/msg/CompressedImage | Count: 1 | Serialization Format: cdr
+                   Topic: /usv1/mision/_action/feedback | Type: usv_interfaces/action/Mision_FeedbackMessage | Count: 220 | Serialization Format: cdr
+                   Topic: /usv1/mision/_action/status | Type: action_msgs/msg/GoalStatusArray | Count: 5 | Serialization Format: cdr
+                   Topic: /usv2/mavros/global_position/global | Type: sensor_msgs/msg/NavSatFix | Count: 372 | Serialization Format: cdr
+                   Topic: /usv2/mavros/setpoint_position/global | Type: geographic_msgs/msg/GeoPoseStamped | Count: 0 | Serialization Format: cdr
+                   Topic: /usv2/mavros/state | Type: mavros_msgs/msg/State | Count: 49 | Serialization Format: cdr
+                   Topic: /usv2/mavros/timesync_status | Type: mavros_msgs/msg/TimesyncStatus | Count: 372 | Serialization Format: cdr
+Service:           0
+Service information: 

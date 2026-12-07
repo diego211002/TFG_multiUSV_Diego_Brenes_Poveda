@@ -1,0 +1,13 @@
+# Misión mision_uni: prueba P4 (3.4.1, M10) en tierra, Universidad de Sevilla, 3/12/2026.
+# 4 waypoints a 25 m de los vehículos (rectángulo hacia el oeste y el sur).
+# El USV1 termina en H (punto_espera); el USV2, en llegada_usv2 (10 m de H).
+# Longitud 117 m; duración estimada 1.9 min a 1.0 m/s (en tierra no avanzan).
+radio_aceptacion: 4.0
+separacion_tramos: 1
+punto_espera: [37.4113230, -6.0031670]
+llegada_usv2: [37.4112330, -6.0031670]
+waypoints:
+  - [37.4113500, -6.0034497]   # WP1
+  - [37.4111250, -6.0034497]   # WP2
+  - [37.4111250, -6.0031670]   # WP3
+  - [37.4111250, -6.0029974]   # WP4

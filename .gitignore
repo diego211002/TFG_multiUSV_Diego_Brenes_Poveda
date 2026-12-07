@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# ROS 2 build artefacts
+build/
+install/
+log/
+
+# Large camera files (not published; see README, "Data scope")
+*.mp4
+*.avi
+*.mkv
+
+# Radio configuration backups contain credentials: never publish them
+*.cfg
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

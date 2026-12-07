@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>zigzag</name>
+<Placemark><name>WP1</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371153,37.4760225,0</coordinates></Point></Placemark>
+<Placemark><name>WP2</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372708,37.4759905,0</coordinates></Point></Placemark>
+<Placemark><name>WP3</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373526,37.4759245,0</coordinates></Point></Placemark>
+<Placemark><name>WP4</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372051,37.4759597,0</coordinates></Point></Placemark>
+<Placemark><name>WP5</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373312,37.4758905,0</coordinates></Point></Placemark>
+<Placemark><name>WP6</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371769,37.4759277,0</coordinates></Point></Placemark>
+<Placemark><name>WP7</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373070,37.4758532,0</coordinates></Point></Placemark>
+<Placemark><name>WP8</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371555,37.4758969,0</coordinates></Point></Placemark>
+<Placemark><name>WP9</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372708,37.4758149,0</coordinates></Point></Placemark>
+<Placemark><name>WP10</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371434,37.4758585,0</coordinates></Point></Placemark>
+<Placemark><name>WP11</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372400,37.4757787,0</coordinates></Point></Placemark>
+<Placemark><name>WP12</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371085,37.4758341,0</coordinates></Point></Placemark>
+<Placemark><name>WP13</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371823,37.4757564,0</coordinates></Point></Placemark>
+<Placemark><name>WP14</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370750,37.4758138,0</coordinates></Point></Placemark>
+<Placemark><name>WP15</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371099,37.4757383,0</coordinates></Point></Placemark>
+<Placemark><name>WP16</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370200,37.4758096,0</coordinates></Point></Placemark>
+<Placemark><name>WP17</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370241,37.4757234,0</coordinates></Point></Placemark>
+<Placemark><name>WP18</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370522,37.4756638,0</coordinates></Point></Placemark>
+<Placemark><name>WP19</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373178,37.4757063,0</coordinates></Point></Placemark>
+<Placemark><name>WP20</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9374210,37.4759064,0</coordinates></Point></Placemark>
+<Placemark><name>WP21</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373727,37.4760256,0</coordinates></Point></Placemark>
+<Placemark><name>WP22</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371381,37.4760714,0</coordinates></Point></Placemark>
+<Placemark><name>H: espera USV1</name><Style><IconStyle><color>ff0000ff</color></IconStyle></Style><Point><coordinates>-5.9370831,37.4759618,0</coordinates></Point></Placemark>
+<Placemark><name>Llegada USV2</name><Style><IconStyle><color>ff0080ff</color></IconStyle></Style><Point><coordinates>-5.9371250,37.4760453,0</coordinates></Point></Placemark>
+<Placemark><name>BASE</name><Style><IconStyle><color>ffff0000</color></IconStyle></Style><Point><coordinates>-5.9368165,37.4759549,0</coordinates></Point></Placemark>
+<Placemark><name>Ruta</name><LineString><coordinates>-5.9370831,37.4759618,0 -5.9371153,37.4760225,0 -5.9372708,37.4759905,0 -5.9373526,37.4759245,0 -5.9372051,37.4759597,0 -5.9373312,37.4758905,0 -5.9371769,37.4759277,0 -5.9373070,37.4758532,0 -5.9371555,37.4758969,0 -5.9372708,37.4758149,0 -5.9371434,37.4758585,0 -5.9372400,37.4757787,0 -5.9371085,37.4758341,0 -5.9371823,37.4757564,0 -5.9370750,37.4758138,0 -5.9371099,37.4757383,0 -5.9370200,37.4758096,0 -5.9370241,37.4757234,0 -5.9370522,37.4756638,0 -5.9373178,37.4757063,0 -5.9374210,37.4759064,0 -5.9373727,37.4760256,0 -5.9371381,37.4760714,0 -5.9370831,37.4759618,0</coordinates></LineString></Placemark>
+</Document></kml>

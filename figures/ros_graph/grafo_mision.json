@@ -1,0 +1,1817 @@
+{
+ "hora": "2026-12-03 16:25:53",
+ "nodos": {
+  "/vigilancia_datos_usv1": {
+   "pub": [],
+   "sub": [
+    [
+     "/ap/time",
+     "builtin_interfaces/msg/Time"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/camara_usv1": {
+   "pub": [
+    [
+     "/usv1/camara/estado",
+     "std_msgs/msg/String"
+    ],
+    [
+     "/usv1/camara/muestra",
+     "sensor_msgs/msg/CompressedImage"
+    ],
+    [
+     "/usv1/camara/vivo/compressed",
+     "sensor_msgs/msg/CompressedImage"
+    ]
+   ],
+   "sub": [
+    [
+     "/ap/navsat",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/camera/camera/color/image_raw",
+     "sensor_msgs/msg/Image"
+    ],
+    [
+     "/coordinador/mision",
+     "std_msgs/msg/String"
+    ],
+    [
+     "/coordinador/presencia",
+     "std_msgs/msg/Header"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv1/camara/grabar",
+     "std_srvs/srv/SetBool"
+    ],
+    [
+     "/usv1/camara/vivo",
+     "std_srvs/srv/SetBool"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": [
+    "/usv1/mision"
+   ]
+  },
+  "/eco_usv1": {
+   "pub": [
+    [
+     "/usv1/latencia/pong",
+     "std_msgs/msg/Header"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv1/latencia/ping",
+     "std_msgs/msg/Header"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/mision_usv1": {
+   "pub": [
+    [
+     "/ap/cmd_gps_pose",
+     "ardupilot_msgs/msg/GlobalPosition"
+    ]
+   ],
+   "sub": [
+    [
+     "/ap/geopose/filtered",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/ap/goal_lla",
+     "geographic_msgs/msg/GeoPointStamped"
+    ],
+    [
+     "/ap/navsat",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/ap/status",
+     "ardupilot_msgs/msg/Status"
+    ],
+    [
+     "/coordinador/presencia",
+     "std_msgs/msg/Header"
+    ],
+    [
+     "/usv1/obstaculo",
+     "usv_interfaces/msg/Obstaculo"
+    ]
+   ],
+   "srv": [],
+   "cli": [
+    [
+     "/ap/arm_motors",
+     "ardupilot_msgs/srv/ArmMotors"
+    ],
+    [
+     "/ap/mode_switch",
+     "ardupilot_msgs/srv/ModeSwitch"
+    ]
+   ],
+   "acc_srv": [
+    "/usv1/mision"
+   ],
+   "acc_cli": []
+  },
+  "/camera/camera": {
+   "pub": [
+    [
+     "/camera/camera/color/camera_info",
+     "sensor_msgs/msg/CameraInfo"
+    ],
+    [
+     "/camera/camera/color/image_raw",
+     "sensor_msgs/msg/Image"
+    ],
+    [
+     "/camera/camera/color/metadata",
+     "realsense2_camera_msgs/msg/Metadata"
+    ],
+    [
+     "/camera/camera/extrinsics/depth_to_color",
+     "realsense2_camera_msgs/msg/Extrinsics"
+    ],
+    [
+     "/tf_static",
+     "tf2_msgs/msg/TFMessage"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/camera/camera/calib_config_read",
+     "realsense2_camera_msgs/srv/CalibConfigRead"
+    ],
+    [
+     "/camera/camera/calib_config_write",
+     "realsense2_camera_msgs/srv/CalibConfigWrite"
+    ],
+    [
+     "/camera/camera/device_info",
+     "realsense2_camera_msgs/srv/DeviceInfo"
+    ],
+    [
+     "/camera/camera/hw_reset",
+     "std_srvs/srv/Empty"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [
+    "/camera/camera/triggered_calibration"
+   ],
+   "acc_cli": []
+  },
+  "/coordinador": {
+   "pub": [
+    [
+     "/coordinador/estado",
+     "usv_interfaces/msg/EstadoFlota"
+    ],
+    [
+     "/coordinador/mision",
+     "std_msgs/msg/String"
+    ],
+    [
+     "/coordinador/presencia",
+     "std_msgs/msg/Header"
+    ],
+    [
+     "/usv2/mavros/setpoint_position/global",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ]
+   ],
+   "sub": [
+    [
+     "/ap/geopose/filtered",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/ap/status",
+     "ardupilot_msgs/msg/Status"
+    ],
+    [
+     "/usv2/mavros/global_position/global",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/state",
+     "mavros_msgs/msg/State"
+    ],
+    [
+     "/usv2/mavros/statustext/recv",
+     "mavros_msgs/msg/StatusText"
+    ]
+   ],
+   "srv": [],
+   "cli": [
+    [
+     "/ap/arm_motors",
+     "ardupilot_msgs/srv/ArmMotors"
+    ],
+    [
+     "/usv2/mavros/cmd/arming",
+     "mavros_msgs/srv/CommandBool"
+    ],
+    [
+     "/usv2/mavros/cmd/command",
+     "mavros_msgs/srv/CommandLong"
+    ],
+    [
+     "/usv2/mavros/set_mode",
+     "mavros_msgs/srv/SetMode"
+    ]
+   ],
+   "acc_srv": [],
+   "acc_cli": [
+    "/usv1/mision"
+   ]
+  },
+  "/usv2/mavros_node": {
+   "pub": [],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros_router": {
+   "pub": [
+    [
+     "/diagnostics",
+     "diagnostic_msgs/msg/DiagnosticArray"
+    ],
+    [
+     "/uas2/mavlink_source",
+     "mavros_msgs/msg/Mavlink"
+    ]
+   ],
+   "sub": [
+    [
+     "/uas2/mavlink_sink",
+     "mavros_msgs/msg/Mavlink"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros_router/add_endpoint",
+     "mavros_msgs/srv/EndpointAdd"
+    ],
+    [
+     "/usv2/mavros_router/del_endpoint",
+     "mavros_msgs/srv/EndpointDel"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros": {
+   "pub": [
+    [
+     "/diagnostics",
+     "diagnostic_msgs/msg/DiagnosticArray"
+    ],
+    [
+     "/tf",
+     "tf2_msgs/msg/TFMessage"
+    ],
+    [
+     "/tf_static",
+     "tf2_msgs/msg/TFMessage"
+    ],
+    [
+     "/uas2/mavlink_sink",
+     "mavros_msgs/msg/Mavlink"
+    ]
+   ],
+   "sub": [
+    [
+     "/uas2/mavlink_source",
+     "mavros_msgs/msg/Mavlink"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/transform_listener_impl_5708925ee188": {
+   "pub": [],
+   "sub": [
+    [
+     "/tf",
+     "tf2_msgs/msg/TFMessage"
+    ],
+    [
+     "/tf_static",
+     "tf2_msgs/msg/TFMessage"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/adsb": {
+   "pub": [
+    [
+     "/usv2/mavros/adsb/vehicle",
+     "mavros_msgs/msg/ADSBVehicle"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/adsb/send",
+     "mavros_msgs/msg/ADSBVehicle"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/cam_imu_sync": {
+   "pub": [
+    [
+     "/usv2/mavros/cam_imu_sync/cam_imu_stamp",
+     "mavros_msgs/msg/CamIMUStamp"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/camera": {
+   "pub": [
+    [
+     "/usv2/mavros/camera/image_captured",
+     "mavros_msgs/msg/CameraImageCaptured"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/cellular_status": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/cellular_status/status",
+     "mavros_msgs/msg/CellularStatus"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/cmd": {
+   "pub": [],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/cmd/arming",
+     "mavros_msgs/srv/CommandBool"
+    ],
+    [
+     "/usv2/mavros/cmd/command",
+     "mavros_msgs/srv/CommandLong"
+    ],
+    [
+     "/usv2/mavros/cmd/command_int",
+     "mavros_msgs/srv/CommandInt"
+    ],
+    [
+     "/usv2/mavros/cmd/land",
+     "mavros_msgs/srv/CommandTOL"
+    ],
+    [
+     "/usv2/mavros/cmd/land_local",
+     "mavros_msgs/srv/CommandTOLLocal"
+    ],
+    [
+     "/usv2/mavros/cmd/set_home",
+     "mavros_msgs/srv/CommandHome"
+    ],
+    [
+     "/usv2/mavros/cmd/takeoff",
+     "mavros_msgs/srv/CommandTOL"
+    ],
+    [
+     "/usv2/mavros/cmd/takeoff_local",
+     "mavros_msgs/srv/CommandTOLLocal"
+    ],
+    [
+     "/usv2/mavros/cmd/trigger_control",
+     "mavros_msgs/srv/CommandTriggerControl"
+    ],
+    [
+     "/usv2/mavros/cmd/trigger_interval",
+     "mavros_msgs/srv/CommandTriggerInterval"
+    ],
+    [
+     "/usv2/mavros/cmd/vtol_transition",
+     "mavros_msgs/srv/CommandVtolTransition"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/companion_process": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/companion_process/status",
+     "mavros_msgs/msg/CompanionProcessStatus"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/distance_sensor": {
+   "pub": [
+    [
+     "/usv2/mavros/rangefinder_pub",
+     "sensor_msgs/msg/Range"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/rangefinder_sub",
+     "sensor_msgs/msg/Range"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/esc_status": {
+   "pub": [
+    [
+     "/usv2/mavros/esc_status/info",
+     "mavros_msgs/msg/ESCInfo"
+    ],
+    [
+     "/usv2/mavros/esc_status/status",
+     "mavros_msgs/msg/ESCStatus"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/esc_telemetry": {
+   "pub": [
+    [
+     "/usv2/mavros/esc_telemetry/telemetry",
+     "mavros_msgs/msg/ESCTelemetry"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/fake_gps": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/fake_gps/mocap/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/geofence": {
+   "pub": [
+    [
+     "/usv2/mavros/geofence/fences",
+     "mavros_msgs/msg/WaypointList"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/geofence/clear",
+     "mavros_msgs/srv/WaypointClear"
+    ],
+    [
+     "/usv2/mavros/geofence/pull",
+     "mavros_msgs/srv/WaypointPull"
+    ],
+    [
+     "/usv2/mavros/geofence/push",
+     "mavros_msgs/srv/WaypointPush"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/gimbal_control": {
+   "pub": [
+    [
+     "/usv2/mavros/gimbal_control/device/attitude_status",
+     "mavros_msgs/msg/GimbalDeviceAttitudeStatus"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/device/info",
+     "mavros_msgs/msg/GimbalDeviceInformation"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/info",
+     "mavros_msgs/msg/GimbalManagerInformation"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/status",
+     "mavros_msgs/msg/GimbalManagerStatus"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/gimbal_control/device/set_attitude",
+     "mavros_msgs/msg/GimbalDeviceSetAttitude"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/set_attitude",
+     "mavros_msgs/msg/GimbalManagerSetAttitude"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/set_manual_control",
+     "mavros_msgs/msg/GimbalManagerSetPitchyaw"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/set_pitchyaw",
+     "mavros_msgs/msg/GimbalManagerSetPitchyaw"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros/gimbal_control/device/get_info",
+     "mavros_msgs/srv/GimbalGetInformation"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/camera_track",
+     "mavros_msgs/srv/GimbalManagerCameraTrack"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/configure",
+     "mavros_msgs/srv/GimbalManagerConfigure"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/get_info",
+     "mavros_msgs/srv/GimbalGetInformation"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/pitchyaw",
+     "mavros_msgs/srv/GimbalManagerPitchyaw"
+    ],
+    [
+     "/usv2/mavros/gimbal_control/manager/set_roi",
+     "mavros_msgs/srv/GimbalManagerSetRoi"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/global_position": {
+   "pub": [
+    [
+     "/usv2/mavros/global_position/compass_hdg",
+     "std_msgs/msg/Float64"
+    ],
+    [
+     "/usv2/mavros/global_position/global",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/global_position/gp_lp_offset",
+     "geometry_msgs/msg/PoseStamped"
+    ],
+    [
+     "/usv2/mavros/global_position/gp_origin",
+     "geographic_msgs/msg/GeoPointStamped"
+    ],
+    [
+     "/usv2/mavros/global_position/local",
+     "nav_msgs/msg/Odometry"
+    ],
+    [
+     "/usv2/mavros/global_position/raw/fix",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/global_position/raw/gps_vel",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/global_position/raw/satellites",
+     "std_msgs/msg/UInt32"
+    ],
+    [
+     "/usv2/mavros/global_position/rel_alt",
+     "std_msgs/msg/Float64"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/global_position/set_gp_origin",
+     "geographic_msgs/msg/GeoPointStamped"
+    ],
+    [
+     "/usv2/mavros/home_position/home",
+     "mavros_msgs/msg/HomePosition"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/gps_input": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/gps_input/gps_input",
+     "mavros_msgs/msg/GPSINPUT"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/gps_rtk": {
+   "pub": [
+    [
+     "/usv2/mavros/gps_rtk/rtk_baseline",
+     "mavros_msgs/msg/RTKBaseline"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/gps_rtk/send_rtcm",
+     "mavros_msgs/msg/RTCM"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/gpsstatus": {
+   "pub": [
+    [
+     "/usv2/mavros/gpsstatus/gps1/raw",
+     "mavros_msgs/msg/GPSRAW"
+    ],
+    [
+     "/usv2/mavros/gpsstatus/gps1/rtk",
+     "mavros_msgs/msg/GPSRTK"
+    ],
+    [
+     "/usv2/mavros/gpsstatus/gps2/raw",
+     "mavros_msgs/msg/GPSRAW"
+    ],
+    [
+     "/usv2/mavros/gpsstatus/gps2/rtk",
+     "mavros_msgs/msg/GPSRTK"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/guided_target": {
+   "pub": [
+    [
+     "/move_base_simple/goal",
+     "geometry_msgs/msg/PoseStamped"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/global_position/gp_origin",
+     "geographic_msgs/msg/GeoPointStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/home_position": {
+   "pub": [
+    [
+     "/usv2/mavros/home_position/home",
+     "mavros_msgs/msg/HomePosition"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/home_position/set",
+     "mavros_msgs/msg/HomePosition"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros/home_position/req_update",
+     "std_srvs/srv/Trigger"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/imu": {
+   "pub": [
+    [
+     "/usv2/mavros/imu/data",
+     "sensor_msgs/msg/Imu"
+    ],
+    [
+     "/usv2/mavros/imu/data_raw",
+     "sensor_msgs/msg/Imu"
+    ],
+    [
+     "/usv2/mavros/imu/diff_pressure",
+     "sensor_msgs/msg/FluidPressure"
+    ],
+    [
+     "/usv2/mavros/imu/mag",
+     "sensor_msgs/msg/MagneticField"
+    ],
+    [
+     "/usv2/mavros/imu/static_pressure",
+     "sensor_msgs/msg/FluidPressure"
+    ],
+    [
+     "/usv2/mavros/imu/temperature_baro",
+     "sensor_msgs/msg/Temperature"
+    ],
+    [
+     "/usv2/mavros/imu/temperature_imu",
+     "sensor_msgs/msg/Temperature"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/landing_target": {
+   "pub": [
+    [
+     "/usv2/mavros/landing_target/lt_marker",
+     "geometry_msgs/msg/Vector3Stamped"
+    ],
+    [
+     "/usv2/mavros/landing_target/pose_in",
+     "geometry_msgs/msg/PoseStamped"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/landing_target/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/local_position": {
+   "pub": [
+    [
+     "/usv2/mavros/local_position/accel",
+     "geometry_msgs/msg/AccelWithCovarianceStamped"
+    ],
+    [
+     "/usv2/mavros/local_position/odom",
+     "nav_msgs/msg/Odometry"
+    ],
+    [
+     "/usv2/mavros/local_position/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ],
+    [
+     "/usv2/mavros/local_position/pose_cov",
+     "geometry_msgs/msg/PoseWithCovarianceStamped"
+    ],
+    [
+     "/usv2/mavros/local_position/velocity_body",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/local_position/velocity_body_cov",
+     "geometry_msgs/msg/TwistWithCovarianceStamped"
+    ],
+    [
+     "/usv2/mavros/local_position/velocity_local",
+     "geometry_msgs/msg/TwistStamped"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/log_transfer": {
+   "pub": [
+    [
+     "/usv2/mavros/log_transfer/raw/log_data",
+     "mavros_msgs/msg/LogData"
+    ],
+    [
+     "/usv2/mavros/log_transfer/raw/log_entry",
+     "mavros_msgs/msg/LogEntry"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/log_transfer/raw/log_request_data",
+     "mavros_msgs/srv/LogRequestData"
+    ],
+    [
+     "/usv2/mavros/log_transfer/raw/log_request_end",
+     "mavros_msgs/srv/LogRequestEnd"
+    ],
+    [
+     "/usv2/mavros/log_transfer/raw/log_request_erase",
+     "std_srvs/srv/Trigger"
+    ],
+    [
+     "/usv2/mavros/log_transfer/raw/log_request_list",
+     "mavros_msgs/srv/LogRequestList"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/mag_calibration": {
+   "pub": [
+    [
+     "/usv2/mavros/mag_calibration/report",
+     "mavros_msgs/msg/MagnetometerReporter"
+    ],
+    [
+     "/usv2/mavros/mag_calibration/status",
+     "std_msgs/msg/UInt8"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/manual_control": {
+   "pub": [
+    [
+     "/usv2/mavros/manual_control/control",
+     "mavros_msgs/msg/ManualControl"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/manual_control/send",
+     "mavros_msgs/msg/ManualControl"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/mocap": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/mocap/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ],
+    [
+     "/usv2/mavros/mocap/tf",
+     "geometry_msgs/msg/TransformStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/mount_control": {
+   "pub": [
+    [
+     "/usv2/mavros/mount_control/orientation",
+     "geometry_msgs/msg/Quaternion"
+    ],
+    [
+     "/usv2/mavros/mount_control/status",
+     "geometry_msgs/msg/Vector3Stamped"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/mount_control/command",
+     "mavros_msgs/msg/MountControl"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros/mount_control/configure",
+     "mavros_msgs/srv/MountConfigure"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/nav_controller_output": {
+   "pub": [
+    [
+     "/usv2/mavros/nav_controller_output/output",
+     "mavros_msgs/msg/NavControllerOutput"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/obstacle": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/obstacle/send",
+     "sensor_msgs/msg/LaserScan"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/obstacle_distance_3d": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/obstacle_distance_3d/send",
+     "mavros_msgs/msg/ObstacleDistance3D"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/odometry": {
+   "pub": [
+    [
+     "/usv2/mavros/odometry/in",
+     "nav_msgs/msg/Odometry"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/odometry/out",
+     "nav_msgs/msg/Odometry"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/onboard_computer": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/onboard_computer/status",
+     "mavros_msgs/msg/OnboardComputerStatus"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/open_drone_id": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/open_drone_id/basic_id",
+     "mavros_msgs/msg/OpenDroneIDBasicID"
+    ],
+    [
+     "/usv2/mavros/open_drone_id/operator_id",
+     "mavros_msgs/msg/OpenDroneIDOperatorID"
+    ],
+    [
+     "/usv2/mavros/open_drone_id/self_id",
+     "mavros_msgs/msg/OpenDroneIDSelfID"
+    ],
+    [
+     "/usv2/mavros/open_drone_id/system",
+     "mavros_msgs/msg/OpenDroneIDSystem"
+    ],
+    [
+     "/usv2/mavros/open_drone_id/system_update",
+     "mavros_msgs/msg/OpenDroneIDSystemUpdate"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/optical_flow": {
+   "pub": [
+    [
+     "/usv2/mavros/optical_flow/ground_distance",
+     "sensor_msgs/msg/Range"
+    ],
+    [
+     "/usv2/mavros/optical_flow/raw/optical_flow",
+     "mavros_msgs/msg/OpticalFlow"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/optical_flow/raw/send",
+     "mavros_msgs/msg/OpticalFlow"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/param": {
+   "pub": [
+    [
+     "/usv2/mavros/param/event",
+     "mavros_msgs/msg/ParamEvent"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/param/pull",
+     "mavros_msgs/srv/ParamPull"
+    ],
+    [
+     "/usv2/mavros/param/set",
+     "mavros_msgs/srv/ParamSetV2"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/play_tune": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/play_tune",
+     "mavros_msgs/msg/PlayTuneV2"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/rallypoint": {
+   "pub": [
+    [
+     "/usv2/mavros/rallypoint/rallypoints",
+     "mavros_msgs/msg/WaypointList"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/rallypoint/clear",
+     "mavros_msgs/srv/WaypointClear"
+    ],
+    [
+     "/usv2/mavros/rallypoint/pull",
+     "mavros_msgs/srv/WaypointPull"
+    ],
+    [
+     "/usv2/mavros/rallypoint/push",
+     "mavros_msgs/srv/WaypointPush"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/rangefinder": {
+   "pub": [
+    [
+     "/usv2/mavros/rangefinder/rangefinder",
+     "sensor_msgs/msg/Range"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/rc": {
+   "pub": [
+    [
+     "/usv2/mavros/rc/in",
+     "mavros_msgs/msg/RCIn"
+    ],
+    [
+     "/usv2/mavros/rc/out",
+     "mavros_msgs/msg/RCOut"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/rc/override",
+     "mavros_msgs/msg/OverrideRCIn"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_accel": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/setpoint_accel/accel",
+     "geometry_msgs/msg/Vector3Stamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_attitude": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/setpoint_attitude/cmd_vel",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/setpoint_attitude/thrust",
+     "mavros_msgs/msg/Thrust"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_position": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/global_position/global",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/local_position/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ],
+    [
+     "/usv2/mavros/setpoint_position/global",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/usv2/mavros/setpoint_position/global_to_local",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/usv2/mavros/setpoint_position/local",
+     "geometry_msgs/msg/PoseStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_raw": {
+   "pub": [
+    [
+     "/usv2/mavros/setpoint_raw/target_attitude",
+     "mavros_msgs/msg/AttitudeTarget"
+    ],
+    [
+     "/usv2/mavros/setpoint_raw/target_global",
+     "mavros_msgs/msg/GlobalPositionTarget"
+    ],
+    [
+     "/usv2/mavros/setpoint_raw/target_local",
+     "mavros_msgs/msg/PositionTarget"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/setpoint_raw/attitude",
+     "mavros_msgs/msg/AttitudeTarget"
+    ],
+    [
+     "/usv2/mavros/setpoint_raw/global",
+     "mavros_msgs/msg/GlobalPositionTarget"
+    ],
+    [
+     "/usv2/mavros/setpoint_raw/local",
+     "mavros_msgs/msg/PositionTarget"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_trajectory": {
+   "pub": [
+    [
+     "/usv2/mavros/setpoint_trajectory/desired",
+     "nav_msgs/msg/Path"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/setpoint_trajectory/local",
+     "trajectory_msgs/msg/MultiDOFJointTrajectory"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros/setpoint_trajectory/reset",
+     "std_srvs/srv/Trigger"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/setpoint_velocity": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/setpoint_velocity/cmd_vel",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/setpoint_velocity/cmd_vel_unstamped",
+     "geometry_msgs/msg/Twist"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/sim_state": {
+   "pub": [
+    [
+     "/usv2/mavros/sim_state/acceleration",
+     "geometry_msgs/msg/Vector3Stamped"
+    ],
+    [
+     "/usv2/mavros/sim_state/attitude",
+     "sensor_msgs/msg/Imu"
+    ],
+    [
+     "/usv2/mavros/sim_state/global_position",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/sim_state/velocity_body",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/sim_state/velocity_local",
+     "geometry_msgs/msg/TwistStamped"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/sys": {
+   "pub": [
+    [
+     "/usv2/mavros/battery",
+     "sensor_msgs/msg/BatteryState"
+    ],
+    [
+     "/usv2/mavros/estimator_status",
+     "mavros_msgs/msg/EstimatorStatus"
+    ],
+    [
+     "/usv2/mavros/extended_state",
+     "mavros_msgs/msg/ExtendedState"
+    ],
+    [
+     "/usv2/mavros/state",
+     "mavros_msgs/msg/State"
+    ],
+    [
+     "/usv2/mavros/status_event",
+     "mavros_msgs/msg/StatusEvent"
+    ],
+    [
+     "/usv2/mavros/statustext/recv",
+     "mavros_msgs/msg/StatusText"
+    ],
+    [
+     "/usv2/mavros/sys_status",
+     "mavros_msgs/msg/SysStatus"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/statustext/send",
+     "mavros_msgs/msg/StatusText"
+    ]
+   ],
+   "srv": [
+    [
+     "/usv2/mavros/set_message_interval",
+     "mavros_msgs/srv/MessageInterval"
+    ],
+    [
+     "/usv2/mavros/set_mode",
+     "mavros_msgs/srv/SetMode"
+    ],
+    [
+     "/usv2/mavros/set_stream_rate",
+     "mavros_msgs/srv/StreamRate"
+    ],
+    [
+     "/usv2/mavros/vehicle_info_get",
+     "mavros_msgs/srv/VehicleInfoGet"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/time": {
+   "pub": [
+    [
+     "/usv2/mavros/time_reference",
+     "sensor_msgs/msg/TimeReference"
+    ],
+    [
+     "/usv2/mavros/timesync_status",
+     "mavros_msgs/msg/TimesyncStatus"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/tdr_radio": {
+   "pub": [
+    [
+     "/usv2/mavros/radio_status",
+     "mavros_msgs/msg/RadioStatus"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/terrain": {
+   "pub": [
+    [
+     "/usv2/mavros/terrain/report",
+     "mavros_msgs/msg/TerrainReport"
+    ],
+    [
+     "/usv2/mavros/terrain/request",
+     "mavros_msgs/msg/TerrainRequest"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/terrain/data",
+     "mavros_msgs/msg/TerrainData"
+    ]
+   ],
+   "srv": [],
+   "cli": [
+    [
+     "/usv2/mavros/terrain/check",
+     "mavros_msgs/srv/TerrainCheck"
+    ]
+   ],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/trajectory": {
+   "pub": [
+    [
+     "/usv2/mavros/trajectory/desired",
+     "mavros_msgs/msg/Trajectory"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/trajectory/generated",
+     "mavros_msgs/msg/Trajectory"
+    ],
+    [
+     "/usv2/mavros/trajectory/path",
+     "nav_msgs/msg/Path"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/tunnel": {
+   "pub": [
+    [
+     "/usv2/mavros/tunnel/out",
+     "mavros_msgs/msg/Tunnel"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv2/mavros/tunnel/in",
+     "mavros_msgs/msg/Tunnel"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/vfr_hud": {
+   "pub": [
+    [
+     "/usv2/mavros/vfr_hud",
+     "mavros_msgs/msg/VfrHud"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/vision_pose": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/vision_pose/pose",
+     "geometry_msgs/msg/PoseStamped"
+    ],
+    [
+     "/usv2/mavros/vision_pose/pose_cov",
+     "geometry_msgs/msg/PoseWithCovarianceStamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/vision_speed": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv2/mavros/vision_speed/speed_twist",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/usv2/mavros/vision_speed/speed_twist_cov",
+     "geometry_msgs/msg/TwistWithCovarianceStamped"
+    ],
+    [
+     "/usv2/mavros/vision_speed/speed_vector",
+     "geometry_msgs/msg/Vector3Stamped"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/mission": {
+   "pub": [
+    [
+     "/usv2/mavros/mission/reached",
+     "mavros_msgs/msg/WaypointReached"
+    ],
+    [
+     "/usv2/mavros/mission/waypoints",
+     "mavros_msgs/msg/WaypointList"
+    ]
+   ],
+   "sub": [],
+   "srv": [
+    [
+     "/usv2/mavros/mission/clear",
+     "mavros_msgs/srv/WaypointClear"
+    ],
+    [
+     "/usv2/mavros/mission/pull",
+     "mavros_msgs/srv/WaypointPull"
+    ],
+    [
+     "/usv2/mavros/mission/push",
+     "mavros_msgs/srv/WaypointPush"
+    ],
+    [
+     "/usv2/mavros/mission/set_current",
+     "mavros_msgs/srv/WaypointSetCurrent"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/usv2/mavros/wind": {
+   "pub": [
+    [
+     "/usv2/mavros/wind_estimation",
+     "geometry_msgs/msg/TwistWithCovarianceStamped"
+    ]
+   ],
+   "sub": [],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/visor_vivo": {
+   "pub": [],
+   "sub": [
+    [
+     "/usv1/camara/vivo/compressed",
+     "sensor_msgs/msg/CompressedImage"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/medidor_m5": {
+   "pub": [
+    [
+     "/usv1/latencia/ping",
+     "std_msgs/msg/Header"
+    ]
+   ],
+   "sub": [
+    [
+     "/usv1/latencia/pong",
+     "std_msgs/msg/Header"
+    ],
+    [
+     "/usv2/mavros/timesync_status",
+     "mavros_msgs/msg/TimesyncStatus"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/registro_flota": {
+   "pub": [],
+   "sub": [
+    [
+     "/ap/battery",
+     "sensor_msgs/msg/BatteryState"
+    ],
+    [
+     "/ap/geopose/filtered",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/ap/navsat",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/ap/status",
+     "ardupilot_msgs/msg/Status"
+    ],
+    [
+     "/ap/twist/filtered",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/coordinador/estado",
+     "usv_interfaces/msg/EstadoFlota"
+    ],
+    [
+     "/usv2/mavros/battery",
+     "sensor_msgs/msg/BatteryState"
+    ],
+    [
+     "/usv2/mavros/global_position/global",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/gpsstatus/gps1/raw",
+     "mavros_msgs/msg/GPSRAW"
+    ],
+    [
+     "/usv2/mavros/state",
+     "mavros_msgs/msg/State"
+    ],
+    [
+     "/usv2/mavros/vfr_hud",
+     "mavros_msgs/msg/VfrHud"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/receptor_muestras": {
+   "pub": [],
+   "sub": [
+    [
+     "/ap/navsat",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv1/camara/muestra",
+     "sensor_msgs/msg/CompressedImage"
+    ]
+   ],
+   "srv": [],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": []
+  },
+  "/rosbag2_recorder": {
+   "pub": [
+    [
+     "/events/write_split",
+     "rosbag2_interfaces/msg/WriteSplitEvent"
+    ]
+   ],
+   "sub": [
+    [
+     "/ap/cmd_gps_pose",
+     "ardupilot_msgs/msg/GlobalPosition"
+    ],
+    [
+     "/ap/geopose/filtered",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/ap/goal_lla",
+     "geographic_msgs/msg/GeoPointStamped"
+    ],
+    [
+     "/ap/navsat",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/ap/status",
+     "ardupilot_msgs/msg/Status"
+    ],
+    [
+     "/ap/twist/filtered",
+     "geometry_msgs/msg/TwistStamped"
+    ],
+    [
+     "/coordinador/estado",
+     "usv_interfaces/msg/EstadoFlota"
+    ],
+    [
+     "/coordinador/presencia",
+     "std_msgs/msg/Header"
+    ],
+    [
+     "/usv1/camara/estado",
+     "std_msgs/msg/String"
+    ],
+    [
+     "/usv1/camara/muestra",
+     "sensor_msgs/msg/CompressedImage"
+    ],
+    [
+     "/usv2/mavros/global_position/global",
+     "sensor_msgs/msg/NavSatFix"
+    ],
+    [
+     "/usv2/mavros/setpoint_position/global",
+     "geographic_msgs/msg/GeoPoseStamped"
+    ],
+    [
+     "/usv2/mavros/state",
+     "mavros_msgs/msg/State"
+    ],
+    [
+     "/usv2/mavros/timesync_status",
+     "mavros_msgs/msg/TimesyncStatus"
+    ]
+   ],
+   "srv": [
+    [
+     "/rosbag2_recorder/is_discovery_running",
+     "rosbag2_interfaces/srv/IsDiscoveryRunning"
+    ],
+    [
+     "/rosbag2_recorder/is_paused",
+     "rosbag2_interfaces/srv/IsPaused"
+    ],
+    [
+     "/rosbag2_recorder/pause",
+     "rosbag2_interfaces/srv/Pause"
+    ],
+    [
+     "/rosbag2_recorder/record",
+     "rosbag2_interfaces/srv/Record"
+    ],
+    [
+     "/rosbag2_recorder/resume",
+     "rosbag2_interfaces/srv/Resume"
+    ],
+    [
+     "/rosbag2_recorder/split_bagfile",
+     "rosbag2_interfaces/srv/SplitBagfile"
+    ],
+    [
+     "/rosbag2_recorder/start_discovery",
+     "rosbag2_interfaces/srv/StartDiscovery"
+    ],
+    [
+     "/rosbag2_recorder/stop",
+     "rosbag2_interfaces/srv/Stop"
+    ],
+    [
+     "/rosbag2_recorder/stop_discovery",
+     "rosbag2_interfaces/srv/StopDiscovery"
+    ]
+   ],
+   "cli": [],
+   "acc_srv": [],
+   "acc_cli": [
+    "/usv1/mision"
+   ]
+  }
+ }
+}

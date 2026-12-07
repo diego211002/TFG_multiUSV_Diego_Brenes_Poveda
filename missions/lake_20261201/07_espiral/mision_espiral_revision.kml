@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>espiral_cuadrada</name>
+<Placemark><name>WP1</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371810,37.4760118,0</coordinates></Point></Placemark>
+<Placemark><name>WP2</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372628,37.4759820,0</coordinates></Point></Placemark>
+<Placemark><name>WP3</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371877,37.4759075,0</coordinates></Point></Placemark>
+<Placemark><name>WP4</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370670,37.4759958,0</coordinates></Point></Placemark>
+<Placemark><name>WP5</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371957,37.4760991,0</coordinates></Point></Placemark>
+<Placemark><name>WP6</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373667,37.4759911,0</coordinates></Point></Placemark>
+<Placemark><name>WP7</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371582,37.4758224,0</coordinates></Point></Placemark>
+<Placemark><name>WP8</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370750,37.4758543,0</coordinates></Point></Placemark>
+<Placemark><name>H: espera USV1</name><Style><IconStyle><color>ff0000ff</color></IconStyle></Style><Point><coordinates>-5.9370831,37.4759618,0</coordinates></Point></Placemark>
+<Placemark><name>Llegada USV2</name><Style><IconStyle><color>ff0080ff</color></IconStyle></Style><Point><coordinates>-5.9370763,37.4758720,0</coordinates></Point></Placemark>
+<Placemark><name>BASE</name><Style><IconStyle><color>ffff0000</color></IconStyle></Style><Point><coordinates>-5.9368165,37.4759549,0</coordinates></Point></Placemark>
+<Placemark><name>Ruta</name><LineString><coordinates>-5.9370831,37.4759618,0 -5.9371810,37.4760118,0 -5.9372628,37.4759820,0 -5.9371877,37.4759075,0 -5.9370670,37.4759958,0 -5.9371957,37.4760991,0 -5.9373667,37.4759911,0 -5.9371582,37.4758224,0 -5.9370750,37.4758543,0 -5.9370831,37.4759618,0</coordinates></LineString></Placemark>
+</Document></kml>

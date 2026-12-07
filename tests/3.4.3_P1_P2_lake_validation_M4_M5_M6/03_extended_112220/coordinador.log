@@ -1,0 +1,35 @@
+[0m[INFO] [1796120550.916455220] [coordinador]: Misión: 6 puntos de muestreo + punto de espera, radio 4.0 m, separación 1 tramo(s), separación mínima 10 m, USV2 real[0m
+[0m[INFO] [1796120550.916856507] [coordinador]: Punto de espera (solo USV1): 37.4757200, -5.9372800[0m
+[0m[INFO] [1796120550.917185871] [coordinador]: Comprobando la flota...[0m
+[33m[WARN] [1796120551.450102798] [coordinador]: New publisher discovered on topic '/usv2/mavros/statustext/recv', offering incompatible QoS. No messages will be received from it. Last incompatible policy: RELIABILITY[0m
+[0m[INFO] [1796120551.669281417] [coordinador]: USV1 listo (servidor /usv1/mision)[0m
+[0m[INFO] [1796120552.738261418] [coordinador]: USV2 listo (MAVROS conectado, COMMAND_ACK recibido)[0m
+[0m[INFO] [1796120552.738548271] [coordinador]: USV2 con posición GPS válida[0m
+[0m[INFO] [1796120552.871552375] [coordinador]: USV2 GUIDED confirmado en /usv2/mavros/state (intento 1)[0m
+[33m[WARN] [1796120552.872388837] [coordinador]: *** ARMANDO USV2 y USV1 en 5 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120553.943744401] [coordinador]: *** ARMANDO USV2 y USV1 en 4 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120554.944819850] [coordinador]: *** ARMANDO USV2 y USV1 en 3 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120555.950222295] [coordinador]: *** ARMANDO USV2 y USV1 en 2 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[33m[WARN] [1796120555.990599034] [coordinador]: *** ARMANDO USV2 y USV1 en 1 s: manos fuera de las hélices (Ctrl+C para cancelar) ***[0m
+[0m[INFO] [1796120557.713879287] [coordinador]: USV2 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796120557.853691831] [coordinador]: USV1 ARMADO (confirmado; intento 1)[0m
+[0m[INFO] [1796120557.853953963] [coordinador]: Flota ARMADA: USV2, USV1[0m
+[0m[INFO] [1796120557.854288330] [coordinador]: Enviando la misión al USV1...[0m
+[0m[INFO] [1796120557.919227838] [coordinador]: Misión aceptada por el USV1: flota EN_MISION[0m
+[33m[WARN] [1796120557.919875068] [coordinador]: SEPARACIÓN: 7.8 m < 10 m entre USV1 y USV2 -> USV2 en HOLD[0m
+[0m[INFO] [1796120557.956576048] [coordinador]: USV1: - -> NAVEGANDO (waypoint 1, 44.1 m)[0m
+[0m[INFO] [1796120558.001696580] [coordinador]: USV2 HOLD confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796120586.538913652] [coordinador]: SEPARACIÓN recuperada (12.0 m) -> USV2 vuelve a GUIDED[0m
+[0m[INFO] [1796120586.634939440] [coordinador]: USV2 GUIDED confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796120604.972249434] [coordinador]: USV1 alcanzó el waypoint 1: liberado para el USV2 hasta el punto 1 de su ruta (6 puntos)[0m
+[0m[INFO] [1796120626.542584423] [coordinador]: USV1 alcanzó el waypoint 2: liberado para el USV2 hasta el punto 2 de su ruta (6 puntos)[0m
+[0m[INFO] [1796120641.921607512] [coordinador]: USV2 alcanzó el punto 1 de su ruta[0m
+[0m[INFO] [1796120653.114537445] [coordinador]: USV1 alcanzó el waypoint 3: liberado para el USV2 hasta el punto 3 de su ruta (6 puntos)[0m
+[0m[INFO] [1796120663.872726662] [coordinador]: USV2 alcanzó el punto 2 de su ruta[0m
+[0m[INFO] [1796120698.722901054] [coordinador]: USV1 alcanzó el waypoint 4: liberado para el USV2 hasta el punto 4 de su ruta (6 puntos)[0m
+[0m[INFO] [1796120724.254819393] [coordinador]: USV1 alcanzó el waypoint 5: liberado para el USV2 hasta el punto 5 de su ruta (6 puntos)[0m
+[33m[WARN] [1796120734.218919316] [coordinador]: Resultado del USV1: éxito=False, waypoints=5, desvíos=0, "modo cambiado desde fuera de la misión (AUTO)"[0m
+[33m[WARN] [1796120734.219266567] [coordinador]: Flota en HOLD: el USV1 no completó la misión[0m
+[0m[INFO] [1796120734.298815940] [coordinador]: USV2 HOLD confirmado en /usv2/mavros/state (intento 1)[0m
+[0m[INFO] [1796120734.299181040] [coordinador]: RESUMEN M6: USV1 5/6 puntos de muestreo; USV2 2/6 (1, 2)[0m
+[0m[INFO] [1796120734.299453254] [coordinador]: RESUMEN separación: mínima 26.2 m; detenciones del USV2 por separación: 0[0m

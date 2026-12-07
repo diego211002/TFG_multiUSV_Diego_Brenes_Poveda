@@ -1,0 +1,55 @@
+RESUMEN DE LA MISIÓN
+====================
+Prueba:          prueba1
+Sitio:           lago
+Fichero:         mision_prueba1.yaml  (copia: mision.yaml)
+Inicio (base):   2026-12-01 11:22:20
+Fin (base):      2026-12-01 11:25:36
+Vehículos:       USV1 y USV2
+Parámetros:      -p usv2:=real -p armar_usv2:=true -p armar_usv1:=true -p nombre_mision:=prueba1 
+Resultado:       ver coordinador.log
+
+[33m[WARN] [1796120557.919875068] [coordinador]: SEPARACIÓN: 7.8 m < 10 m entre USV1 y USV2 -> USV2 en HOLD[0m
+[33m[WARN] [1796120734.218919316] [coordinador]: Resultado del USV1: éxito=False, waypoints=5, desvíos=0, "modo cambiado desde fuera de la misión (AUTO)"[0m
+[0m[INFO] [1796120734.299181040] [coordinador]: RESUMEN M6: USV1 5/6 puntos de muestreo; USV2 2/6 (1, 2)[0m
+[0m[INFO] [1796120734.299453254] [coordinador]: RESUMEN separación: mínima 26.2 m; detenciones del USV2 por separación: 0[0m
+
+Inicio (base): 2026-12-01 11:22:27   duración: 192 s   filas: 192
+USV1 con datos frescos (< 2 s): 191/192 (99.5 %)
+USV2 con datos frescos y MAVROS conectado: 191/192 (99.5 %)
+Los dos a la vez: 191/192 (99.5 %)
+
+Ficheros:
+  bag
+  bag_consola.txt
+  bag_info.txt
+  coordinador.log
+  m5.csv
+  m5.log
+  m5_consola.txt
+  mision.yaml
+  muestras
+  muestras_consola.txt
+  resumen.txt
+  telemetria.csv
+  telemetria_consola.txt
+  telemetria_resumen.txt
+
+Cámara: el vídeo y las imágenes a 2 Hz están en la Jetson. Descargar con:
+  DIR=/home/diegobrenes2110/pruebas_campo/lago_20261201 bash ~/descargar_datos_usv1.sh
+
+ANÁLISIS (analisis/resumen_analisis.txt)
+  USV1: 5/6 = 83,3 %  IC95 Wilson [43,6 %; 97,0 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 0.776 (no significativo al 5 %)  puntos: [1, 2, 3, 4, 5]
+  USV2: 2/6 = 33,3 %  IC95 Wilson [9,7 %; 70,0 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 1 (no significativo al 5 %)  puntos: [1, 2]
+  Flota: 7/12 = 58,3 %  IC95 Wilson [32,0 %; 80,7 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 0.995 (no significativo al 5 %)
+  USV1: dentro del radio en [1, 2, 3, 4, 5]; distancia mínima por punto [m]: 1,5, 1,5, 0,8, 0,9, 0,2, 17,6
+  USV2: dentro del radio en [1, 2]; distancia mínima por punto [m]: 1,3, 0,7, 19,7, 35,1, 59,2, 49,3
+  USV1: media 0,60 m · mediana 0,36 m · P95 1,87 m · máx. 3,21 m (n = 173)
+    USV1 ≤ 2 m: 166/173 = 96,0 %  IC95 Wilson [91,9 %; 98,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.00318 (significativo al 5 %)
+    USV1 ≤ 2 m sin giros: 134/134 = 100,0 %  IC95 Wilson [97,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 7.39e-07 (significativo al 5 %)
+  USV2: media 2,20 m · mediana 1,29 m · P95 5,98 m · máx. 6,45 m (n = 125)
+    USV2 ≤ 2 m: 73/125 = 58,4 %  IC95 Wilson [49,6 %; 66,7 %]  -> NO CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 1 (no significativo al 5 %)
+    USV2 ≤ 2 m sin giros: 59/101 = 58,4 %  IC95 Wilson [48,7 %; 67,5 %]  -> NO CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 1 (no significativo al 5 %)
+SEPARACIÓN USV1–USV2 (bag, 1 Hz): mínima 0,5 m a las 11:22:54; media 33,4 m (n = 174)
+  USV1 ≤ 1 s (pérdidas = fallo): 183/183 = 100,0 %  IC95 Wilson [97,9 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 4.23e-09 (significativo al 5 %)
+  USV2 ≤ 1 s (pérdidas = fallo): 183/183 = 100,0 %  IC95 Wilson [97,9 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 4.23e-09 (significativo al 5 %)

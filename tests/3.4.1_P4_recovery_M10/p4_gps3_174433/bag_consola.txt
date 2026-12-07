@@ -1,0 +1,30 @@
+stdin is not a terminal device. Keyboard handling disabled.[INFO] [1796316279.947824445] [rosbag2_recorder]: Press SPACE for pausing/resuming
+[INFO] [1796316279.947838624] [rosbag2_recorder]: Event publisher thread: Started
+[INFO] [1796316279.952108910] [rosbag2_recorder]: Starting recording to '/root/bags/bag_p4_gps3_20261203_174433'
+[INFO] [1796316279.953596555] [rosbag2_recorder]: Listening for topics...
+[INFO] [1796316279.953627468] [rosbag2_recorder]: Recording...
+[INFO] [1796316279.953678714] [rosbag2_recorder]: Topics discovery started.
+[INFO] [1796316280.841897448] [rosbag2_recorder]: Subscribed to topic '/ap/cmd_gps_pose'
+[INFO] [1796316280.845976617] [rosbag2_recorder]: Subscribed to topic '/ap/geopose/filtered'
+[INFO] [1796316280.848794470] [rosbag2_recorder]: Subscribed to topic '/ap/goal_lla'
+[INFO] [1796316280.854380711] [rosbag2_recorder]: Subscribed to topic '/ap/navsat'
+[INFO] [1796316280.859210964] [rosbag2_recorder]: Subscribed to topic '/ap/status'
+[INFO] [1796316280.861213208] [rosbag2_recorder]: Subscribed to topic '/ap/twist/filtered'
+[INFO] [1796316280.864304329] [rosbag2_recorder]: Subscribed to topic '/usv1/camara/muestra'
+[INFO] [1796316280.866211942] [rosbag2_recorder]: Subscribed to topic '/usv1/camara/estado'
+[WARN] [1796316280.866349164] [rosbag2_cpp]: Message definition for topic '/usv1/mision/_action/feedback' with type 'usv_interfaces/action/Mision_FeedbackMessage' not found. Message definition will be left empty in bag.
+[INFO] [1796316280.869360245] [rosbag2_recorder]: Subscribed to topic '/usv1/mision/_action/feedback'
+[WARN] [1796316280.869559513] [rosbag2_cpp]: Message definition for topic '/usv1/mision/_action/status' with type 'action_msgs/msg/GoalStatusArray' not found. Message definition will be left empty in bag.
+[INFO] [1796316280.871639038] [rosbag2_recorder]: Subscribed to topic '/usv1/mision/_action/status'
+[INFO] [1796316280.873434621] [rosbag2_recorder]: Subscribed to topic '/usv2/mavros/global_position/global'
+[INFO] [1796316280.955473781] [rosbag2_recorder]: Subscribed to topic '/usv2/mavros/state'
+[INFO] [1796316280.959387394] [rosbag2_recorder]: Subscribed to topic '/usv2/mavros/timesync_status'
+[INFO] [1796316284.004251240] [rosbag2_recorder]: Subscribed to topic '/coordinador/estado'
+[INFO] [1796316284.030353752] [rosbag2_recorder]: Subscribed to topic '/coordinador/presencia'
+[INFO] [1796316284.031852815] [rosbag2_recorder]: Subscribed to topic '/usv2/mavros/setpoint_position/global'
+[INFO] [1796316284.031895068] [rosbag2_recorder]: All requested topics are subscribed. Stopping discovery...
+[INFO] [1796316284.031900329] [rosbag2_recorder]: Topics discovery stopped.
+[INFO] [1796316297.991610249] [rosbag2_recorder]: Pausing recording.
+[INFO] [1796316297.991713972] [rosbag2_cpp]: Writing remaining messages from cache to the bag. It may take a while
+[INFO] [1796316297.998065343] [rosbag2_recorder]: Recording stopped
+[INFO] [1796316298.012579958] [rosbag2_recorder]: Event publisher thread: Exited

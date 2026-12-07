@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>mision_trayectoria2</name>
+<Placemark><name>WP1</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373915,37.4759416,0</coordinates></Point></Placemark>
+<Placemark><name>WP2</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9375444,37.4757734,0</coordinates></Point></Placemark>
+<Placemark><name>WP3</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9376678,37.4755776,0</coordinates></Point></Placemark>
+<Placemark><name>WP4</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9374532,37.4753519,0</coordinates></Point></Placemark>
+<Placemark><name>WP5</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370375,37.4753775,0</coordinates></Point></Placemark>
+<Placemark><name>WP6</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9369060,37.4756159,0</coordinates></Point></Placemark>
+<Placemark><name>WP7</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371313,37.4758075,0</coordinates></Point></Placemark>
+<Placemark><name>H: espera USV1</name><Style><IconStyle><color>ff0000ff</color></IconStyle></Style><Point><coordinates>-5.9370599,37.4759777,0</coordinates></Point></Placemark>
+<Placemark><name>Llegada USV2</name><Style><IconStyle><color>ff0080ff</color></IconStyle></Style><Point><coordinates>-5.9370957,37.4758924,0</coordinates></Point></Placemark>
+<Placemark><name>BASE</name><Style><IconStyle><color>ffff0000</color></IconStyle></Style><Point><coordinates>-5.9368165,37.4759549,0</coordinates></Point></Placemark>
+<Placemark><name>Ruta</name><LineString><coordinates>-5.9370599,37.4759777,0 -5.9373915,37.4759416,0 -5.9375444,37.4757734,0 -5.9376678,37.4755776,0 -5.9374532,37.4753519,0 -5.9370375,37.4753775,0 -5.9369060,37.4756159,0 -5.9371313,37.4758075,0 -5.9370599,37.4759777,0</coordinates></LineString></Placemark>
+</Document></kml>

@@ -1,0 +1,14 @@
+== Registro de telemetría de la flota cada 1.0 s -> /tmp/mision_20261203_170029/telemetria.csv (Ctrl+C termina) ==
+   [17:01:07] filas 30 · USV1 ok 30 · USV2 ok 29 · ambos 29 · USV1 GUIDED 7.61 V · USV2 GUIDED 22.53 V · dist 5.7 m
+   [17:01:37] filas 60 · USV1 ok 60 · USV2 ok 59 · ambos 59 · USV1 GUIDED 7.62 V · USV2 GUIDED 22.53 V · dist 5.0 m
+   [17:02:07] filas 90 · USV1 ok 90 · USV2 ok 89 · ambos 89 · USV1 GUIDED 7.61 V · USV2 GUIDED 7.66 V · dist 3.4 m
+   [17:02:37] filas 120 · USV1 ok 120 · USV2 ok 119 · ambos 119 · USV1 GUIDED 7.61 V · USV2 GUIDED 7.66 V · dist 5.6 m
+   [17:03:07] filas 150 · USV1 ok 150 · USV2 ok 149 · ambos 149 · USV1 GUIDED 7.61 V · USV2 GUIDED 7.87 V · dist 6.6 m
+   [17:03:37] filas 180 · USV1 ok 180 · USV2 ok 179 · ambos 179 · USV1 GUIDED 7.61 V · USV2 GUIDED 7.87 V · dist 4.8 m
+   [17:04:07] filas 210 · USV1 ok 210 · USV2 ok 209 · ambos 209 · USV1 GUIDED 7.61 V · USV2 GUIDED 7.87 V · dist 6.9 m
+REGISTRO DE TELEMETRÍA DE LA FLOTA
+Inicio (base): 2026-12-03 17:00:37   duración: 228 s   filas: 228
+USV1 con datos frescos (< 2 s): 228/228 (100.0 %)
+USV2 con datos frescos y MAVROS conectado: 227/228 (99.6 %)
+Los dos a la vez: 227/228 (99.6 %)
+Fichero: telemetria.csv

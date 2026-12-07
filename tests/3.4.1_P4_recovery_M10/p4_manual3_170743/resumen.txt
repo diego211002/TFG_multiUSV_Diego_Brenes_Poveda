@@ -1,0 +1,38 @@
+RESUMEN DE LA MISIÓN
+====================
+Prueba:          p4_manual3
+Sitio:           uni
+Fichero:         mision_uni.yaml  (copia: mision.yaml)
+Inicio (base):   2026-12-03 17:07:43
+Fin (base):      2026-12-03 17:08:07
+Vehículos:       USV1 y USV2
+Parámetros:      -p usv2:=real -p armar_usv2:=true -p armar_usv1:=true -p nombre_mision:=p4_manual3 -p separacion_minima:=1.0
+Resultado:       ver coordinador.log
+
+[33m[WARN] [1796314085.226466841] [coordinador]: Resultado del USV1: éxito=False, waypoints=0, desvíos=0, "modo cambiado desde fuera de la misión (MANUAL)"[0m
+[0m[INFO] [1796314085.320668825] [coordinador]: RESUMEN M6: USV1 0/4 puntos de muestreo; USV2 0/4 (ninguno)[0m
+[0m[INFO] [1796314085.320919964] [coordinador]: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0[0m
+
+Inicio (base): 2026-12-03 17:07:49   duración: 21 s   filas: 21
+USV1 con datos frescos (< 2 s): 20/21 (95.2 %)
+USV2 con datos frescos y MAVROS conectado: 20/21 (95.2 %)
+Los dos a la vez: 20/21 (95.2 %)
+
+Ficheros:
+  bag
+  bag_consola.txt
+  bag_info.txt
+  coordinador.log
+  m5.csv
+  m5.log
+  m5_consola.txt
+  mision.yaml
+  muestras
+  muestras_consola.txt
+  resumen.txt
+  telemetria.csv
+  telemetria_consola.txt
+  telemetria_resumen.txt
+
+Cámara: el vídeo y las imágenes a 2 Hz están en la Jetson. Descargar con:
+  DIR=/home/diegobrenes2110/pruebas_campo/uni_20261203 bash ~/descargar_datos_usv1.sh

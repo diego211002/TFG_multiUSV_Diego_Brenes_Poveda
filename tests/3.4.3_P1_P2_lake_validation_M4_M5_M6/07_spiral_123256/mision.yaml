@@ -1,0 +1,17 @@
+# Misión espiral_cuadrada: generada de espiral_cuadrada.kml con prepara_misiones.py
+# 8 puntos de muestreo (WP del KML); 8 waypoints en total.
+# El USV1 termina en el WP H del KML (punto_espera); el USV2, en llegada_usv2 (10 m de H).
+# Longitud 125 m; duración estimada 2.3 min a 1.0 m/s.
+radio_aceptacion: 3.0
+separacion_tramos: 2   # espiral: el USV2 va 2 puntos por detrás (~23 m de media, mín. 12 m)
+punto_espera: [37.4759618, -5.9370831]
+llegada_usv2: [37.4758720, -5.9370763]
+waypoints:
+  - [37.4760118, -5.9371810]   # WP1
+  - [37.4759820, -5.9372628]   # WP2
+  - [37.4759075, -5.9371877]   # WP3
+  - [37.4759958, -5.9370670]   # WP4
+  - [37.4760991, -5.9371957]   # WP5
+  - [37.4759911, -5.9373667]   # WP6
+  - [37.4758224, -5.9371582]   # WP7
+  - [37.4758543, -5.9370750]   # WP8

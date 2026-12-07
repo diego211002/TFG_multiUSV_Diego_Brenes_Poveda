@@ -1,0 +1,40 @@
+RESUMEN DE LA MISIÓN
+====================
+Prueba:          p4_manual
+Sitio:           uni
+Fichero:         mision_uni.yaml  (copia: mision.yaml)
+Inicio (base):   2026-12-03 17:00:29
+Fin (base):      2026-12-03 17:04:21
+Vehículos:       USV1 y USV2
+Parámetros:      -p usv2:=real -p armar_usv2:=true -p armar_usv1:=true -p nombre_mision:=p4_manual -p separacion_minima:=1.0
+Resultado:       ver coordinador.log
+
+[33m[WARN] [1796313709.344789930] [coordinador]: SEPARACIÓN: 0.9 m < 1 m entre USV1 y USV2 -> USV2 en HOLD[0m
+[33m[WARN] [1796313799.200148453] [coordinador]: SEPARACIÓN: 1.0 m < 1 m entre USV1 y USV2 -> USV2 en HOLD[0m
+[33m[WARN] [1796313859.688424411] [coordinador]: Resultado del USV1: éxito=False, waypoints=0, desvíos=0, "modo cambiado desde fuera de la misión (AUTO)"[0m
+[0m[INFO] [1796313859.764004410] [coordinador]: RESUMEN M6: USV1 0/4 puntos de muestreo; USV2 0/4 (ninguno)[0m
+[0m[INFO] [1796313859.765974364] [coordinador]: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0[0m
+
+Inicio (base): 2026-12-03 17:00:37   duración: 228 s   filas: 228
+USV1 con datos frescos (< 2 s): 228/228 (100.0 %)
+USV2 con datos frescos y MAVROS conectado: 227/228 (99.6 %)
+Los dos a la vez: 227/228 (99.6 %)
+
+Ficheros:
+  bag
+  bag_consola.txt
+  bag_info.txt
+  coordinador.log
+  m5.csv
+  m5.log
+  m5_consola.txt
+  mision.yaml
+  muestras
+  muestras_consola.txt
+  resumen.txt
+  telemetria.csv
+  telemetria_consola.txt
+  telemetria_resumen.txt
+
+Cámara: el vídeo y las imágenes a 2 Hz están en la Jetson. Descargar con:
+  DIR=/home/diegobrenes2110/pruebas_campo/uni_20261203 bash ~/descargar_datos_usv1.sh

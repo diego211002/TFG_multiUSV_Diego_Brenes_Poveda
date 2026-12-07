@@ -1,0 +1,6 @@
+REGISTRO DE TELEMETRÍA DE LA FLOTA
+Inicio (base): 2026-12-03 17:41:48   duración: 25 s   filas: 24
+USV1 con datos frescos (< 2 s): 24/24 (100.0 %)
+USV2 con datos frescos y MAVROS conectado: 24/24 (100.0 %)
+Los dos a la vez: 24/24 (100.0 %)
+Fichero: telemetria.csv

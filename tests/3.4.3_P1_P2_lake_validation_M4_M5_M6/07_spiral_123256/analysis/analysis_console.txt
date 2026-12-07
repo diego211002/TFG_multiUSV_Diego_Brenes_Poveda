@@ -1,0 +1,84 @@
+ANÁLISIS DE LA MISIÓN «p2_espiral_123256»
+==============================================================================
+Misión: 8 puntos de muestreo + punto de espera, radio 3,0 m; USV2 sí
+Inicio (misión aceptada): 12:33:14   fin del log: 12:36:30   duración 195 s   resultado: -
+
+M6 — PUNTOS DE MUESTREO ALCANZADOS (referencia: línea «RESUMEN M6» del coordinador)
+  log: RESUMEN M6: USV1 8/8 puntos de muestreo; USV2 3/8 (1, 2, 3)
+  log: RESUMEN separación: mínima 3.3 m; detenciones del USV2 por separación: 3
+  USV1: 8/8 = 100,0 %  IC95 Wilson [67,6 %; 100,0 %]  -> CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 0.272 (no significativo al 5 %)
+  USV2: 3/8 = 37,5 %  IC95 Wilson [13,7 %; 69,4 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 1 (no significativo al 5 %)
+  Flota: 11/16 = 68,8 %  IC95 Wilson [44,4 %; 85,8 %]  -> NO CUMPLE (umbral 85,0 %); binomial H1 p>0,85: p = 0.976 (no significativo al 5 %)
+
+M6 — COMPROBACIÓN CON EL BAG (distancia mínima a cada punto)
+  USV1: dentro del radio en [1, 2, 3, 4, 5, 6, 7, 8]; distancia mínima por punto [m]: 1,1, 0,1, 1,1, 1,2, 1,1, 0,5, 1,3, 1,0
+  USV2: dentro del radio en [1, 2, 3, 8]; distancia mínima por punto [m]: 1,8, 0,2, 0,1, 7,7, 11,5, 6,5, 8,6, 2,6
+  USV1: recorriendo la ruta en orden, 8/8 puntos alcanzados en el bag (coincide con el log)
+  USV2: recorriendo la ruta en orden, 3/8 puntos alcanzados en el bag (coincide con el log)
+  (el log es la referencia de M6; el bag lo comprueba de forma independiente)
+
+M4 — ERROR TRANSVERSAL RESPECTO A LA RUTA PLANIFICADA (1 Hz, solo en GUIDED; tramos según los
+     alcances del bag; incluye el tramo final al punto de espera / de llegada)
+  USV1: media 0,94 m · mediana 0,74 m · P95 2,46 m · máx. 2,93 m (n = 151)
+    USV1 ≤ 2 m: 132/151 = 87,4 %  IC95 Wilson [81,2 %; 91,8 %]  -> NO CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.881 (no significativo al 5 %)
+    Sin las zonas de giro (70 posiciones a ≤ 3 m del punto recién alcanzado): media 0,68 m · mediana 0,51 m · P95 2,72 m · máx. 2,93 m (n = 81)
+    USV1 ≤ 2 m sin giros: 76/81 = 93,8 %  IC95 Wilson [86,4 %; 97,3 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.168 (no significativo al 5 %)
+  USV2: media 1,11 m · mediana 1,06 m · P95 2,49 m · máx. 2,70 m (n = 44)
+    USV2 ≤ 2 m: 38/44 = 86,4 %  IC95 Wilson [73,3 %; 93,6 %]  -> NO CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.854 (no significativo al 5 %)
+    Sin las zonas de giro (20 posiciones a ≤ 3 m del punto recién alcanzado): media 0,68 m · mediana 0,76 m · P95 1,28 m · máx. 1,33 m (n = 24)
+    USV2 ≤ 2 m sin giros: 24/24 = 100,0 %  IC95 Wilson [86,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 0.0798 (no significativo al 5 %)
+  Zona de giro: al alcanzar un punto, el objetivo pasa al siguiente con el vehículo aún a <= radio
+  del punto y orientado según el tramo anterior; ahí el error transversal mide el giro, no el seguimiento.
+  Nota: posiciones consecutivas autocorrelacionadas -> el IC es orientativo. La posición del USV1
+  llega por DDS en float32 (resolución ~0,4 m); la del USV2 (MAVROS) en float64.
+
+SEPARACIÓN USV1–USV2 (bag, 1 Hz): mínima 3,3 m a las 12:33:59; media 8,8 m (n = 192)
+
+M5 — LATENCIA DE COORDINACIÓN (RTT/2)
+  Solo las muestras durante la misión (12:33:14–12:36:30); --m5-toda para el fichero entero
+  USV1 ≤ 1 s (pérdidas = fallo): 206/206 = 100,0 %  IC95 Wilson [98,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 3.75e-10 (significativo al 5 %)
+    latencia [ms]: media 7,3 · mediana 4,8 · P95 14,9 · máx. 255,2  (n válidas = 206)
+  USV2 ≤ 1 s (pérdidas = fallo): 206/206 = 100,0 %  IC95 Wilson [98,2 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 3.75e-10 (significativo al 5 %)
+    latencia [ms]: media 14,3 · mediana 14,3 · P95 20,9 · máx. 25,3  (n válidas = 206)
+
+TELEMETRÍA (registro_flota.py, 1 Hz, solo durante la misión)
+  USV1: datos frescos 195/195 (100,0 %); modos: GUIDED 154 s, MANUAL 38 s, AUTO 3 s
+    distancia recorrida 130 m; en movimiento (> 0,2 m/s) 139 s, velocidad media 0,87 m/s, máx. 1,13 m/s
+    batería pack ≈ 24 V (n = 2): 23,76 → 23,76 V (mín. 23,75 V); corriente media 0,5 A, máx. 0,5 A; potencia media 11,0 W → 0,6 Wh en la misión; carga 56 → 56 %
+    batería pack ≈ 8 V (n = 193): 7,73 → 7,88 V (mín. 6,82 V); corriente media 4,4 A, máx. 15,2 A; potencia media 32,8 W → 1,8 Wh en la misión; carga 81 → 79 %
+  USV2: datos frescos 195/195 (100,0 %); modos: HOLD 148 s, GUIDED 47 s
+    distancia recorrida 52 m; en movimiento (> 0,2 m/s) 61 s, velocidad media 0,65 m/s, máx. 1,17 m/s
+    batería pack ≈ 24 V (n = 58): 23,67 → 23,65 V (mín. 23,65 V); corriente media 0,3 A, máx. 0,4 A; potencia media 7,1 W → 0,4 Wh en la misión; carga 80 → 79 %
+    batería pack ≈ 8 V (n = 137): 7,96 → 8,11 V (mín. 7,26 V); corriente media 1,2 A, máx. 15,3 A; potencia media 9,1 W → 0,5 Wh en la misión; carga 86 → 86 %
+  (cada autopiloto publica dos monitores de batería en el mismo tópico; el registro guarda el último:
+   se separan por tensión. Energía = potencia media × duración de la misión: es una estimación)
+
+CÁMARA DEL USV1 (sesion_20261201_123314_p2_espiral, 1280x720; desfase de reloj 0,76 s corregido)
+  Capturas durante la misión: 307 de 308 de la sesión (153 s)
+  M2 cámara: capturas válidas: 307/307 = 100,0 %  IC95 Wilson [98,8 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 8.96e-15 (significativo al 5 %)
+  M3: latencia ≤ 500 ms: 307/307 = 100,0 %  IC95 Wilson [98,8 %; 100,0 %]  -> CUMPLE (umbral 90,0 %); binomial H1 p>0,90: p = 8.96e-15 (significativo al 5 %)
+    latencia [ms]: media 20,4 · mediana 19,8 · P95 27,0 · máx. 38,6
+  M9: frecuencia de captura 2,00 Hz (criterio ≥ 1 Hz → CUMPLE); intervalo máx. 0,73 s; huecos > 1 s: 0
+  muestras enviadas a la base: 8
+
+EVENTOS DEL COORDINADOR
+  12:33:14  SEPARACIÓN: 6.9 m < 10 m entre USV1 y USV2 -> USV2 en HOLD
+  12:33:26  SEPARACIÓN recuperada (12.4 m) -> USV2 vuelve a GUIDED
+  12:33:45  SEPARACIÓN: 10.0 m < 10 m entre USV1 y USV2 -> USV2 en HOLD
+  12:34:34  SEPARACIÓN recuperada (12.1 m) -> USV2 vuelve a GUIDED
+  12:34:44  SEPARACIÓN: 10.0 m < 10 m entre USV1 y USV2 -> USV2 en HOLD
+  12:35:01  SEPARACIÓN recuperada (12.4 m) -> USV2 vuelve a GUIDED
+  12:35:19  SEPARACIÓN: 9.9 m < 10 m entre USV1 y USV2 -> USV2 en HOLD
+  12:35:49  Resultado del USV1: éxito=False, waypoints=8, desvíos=0, "modo cambiado desde fuera de la misión (AUTO)"
+
+FICHEROS DE ORIGEN (sha256, 12 primeros caracteres)
+  misión  mision.yaml  3569c237d858
+  log     coordinador.log  704d73127d2b
+  bag     bag_p2_espiral_20261201_123256_0.mcap  6ce400085bac
+  M5      m5.csv  9ee3a7d4a9f8
+  telem.  telemetria.csv  2b8187caa942
+  cámara  capturas.csv  b0b1dbd461c2
+  Generado con analiza_mision.py el 03/12/2026 02:56
+FICHEROS GENERADOS: resumen_analisis.txt, metricas.csv, error_transversal.csv, trayectorias.png, error_transversal.png, latencia_m5.png, telemetria.png
+
+Resultados en p2_espiral_123256/analisis_v3/

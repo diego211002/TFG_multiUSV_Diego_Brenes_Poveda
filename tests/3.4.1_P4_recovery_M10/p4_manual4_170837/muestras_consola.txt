@@ -1,0 +1,4 @@
+== Receptor de muestras de la cámara del USV1 (Ctrl+C para terminar) ==
+   Muestra 1: capturada 17:08:58, 106 KB, recibida 0.5 s después -> muestra_0001_170858.jpg
+
+1 muestras recibidas.

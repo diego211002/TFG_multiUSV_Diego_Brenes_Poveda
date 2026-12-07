@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document><name>misionUSV_test</name>
+<Placemark><name>WP1</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370955,37.4760083,0</coordinates></Point></Placemark>
+<Placemark><name>WP2</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371025,37.4760491,0</coordinates></Point></Placemark>
+<Placemark><name>WP3</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371421,37.4760735,0</coordinates></Point></Placemark>
+<Placemark><name>WP4</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372172,37.4760682,0</coordinates></Point></Placemark>
+<Placemark><name>WP5</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372735,37.4760368,0</coordinates></Point></Placemark>
+<Placemark><name>WP6</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373285,37.4760065,0</coordinates></Point></Placemark>
+<Placemark><name>WP7</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373754,37.4759831,0</coordinates></Point></Placemark>
+<Placemark><name>WP8</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373895,37.4759272,0</coordinates></Point></Placemark>
+<Placemark><name>WP9</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373687,37.4758740,0</coordinates></Point></Placemark>
+<Placemark><name>WP10</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9373084,37.4758309,0</coordinates></Point></Placemark>
+<Placemark><name>WP11</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372319,37.4758117,0</coordinates></Point></Placemark>
+<Placemark><name>WP12</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371461,37.4757958,0</coordinates></Point></Placemark>
+<Placemark><name>WP13</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370509,37.4757936,0</coordinates></Point></Placemark>
+<Placemark><name>WP14</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9369718,37.4757840,0</coordinates></Point></Placemark>
+<Placemark><name>WP15</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9369141,37.4757479,0</coordinates></Point></Placemark>
+<Placemark><name>WP16</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9369127,37.4756968,0</coordinates></Point></Placemark>
+<Placemark><name>WP17</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9369436,37.4756542,0</coordinates></Point></Placemark>
+<Placemark><name>WP18</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370013,37.4756436,0</coordinates></Point></Placemark>
+<Placemark><name>WP19</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9370562,37.4756531,0</coordinates></Point></Placemark>
+<Placemark><name>WP20</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371166,37.4756776,0</coordinates></Point></Placemark>
+<Placemark><name>WP21</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371568,37.4756946,0</coordinates></Point></Placemark>
+<Placemark><name>WP22</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9371971,37.4757149,0</coordinates></Point></Placemark>
+<Placemark><name>WP23</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372427,37.4757564,0</coordinates></Point></Placemark>
+<Placemark><name>WP24</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372628,37.4758841,0</coordinates></Point></Placemark>
+<Placemark><name>WP25</name><Style><IconStyle><color>ff00ffff</color></IconStyle></Style><Point><coordinates>-5.9372373,37.4759522,0</coordinates></Point></Placemark>
+<Placemark><name>H: espera USV1</name><Style><IconStyle><color>ff0000ff</color></IconStyle></Style><Point><coordinates>-5.9371407,37.4759884,0</coordinates></Point></Placemark>
+<Placemark><name>Llegada USV2</name><Style><IconStyle><color>ff0080ff</color></IconStyle></Style><Point><coordinates>-5.9372022,37.4759654,0</coordinates></Point></Placemark>
+<Placemark><name>BASE</name><Style><IconStyle><color>ffff0000</color></IconStyle></Style><Point><coordinates>-5.9368165,37.4759549,0</coordinates></Point></Placemark>
+<Placemark><name>Ruta</name><LineString><coordinates>-5.9371407,37.4759884,0 -5.9370955,37.4760083,0 -5.9371025,37.4760491,0 -5.9371421,37.4760735,0 -5.9372172,37.4760682,0 -5.9372735,37.4760368,0 -5.9373285,37.4760065,0 -5.9373754,37.4759831,0 -5.9373895,37.4759272,0 -5.9373687,37.4758740,0 -5.9373084,37.4758309,0 -5.9372319,37.4758117,0 -5.9371461,37.4757958,0 -5.9370509,37.4757936,0 -5.9369718,37.4757840,0 -5.9369141,37.4757479,0 -5.9369127,37.4756968,0 -5.9369436,37.4756542,0 -5.9370013,37.4756436,0 -5.9370562,37.4756531,0 -5.9371166,37.4756776,0 -5.9371568,37.4756946,0 -5.9371971,37.4757149,0 -5.9372427,37.4757564,0 -5.9372628,37.4758841,0 -5.9372373,37.4759522,0 -5.9371407,37.4759884,0</coordinates></LineString></Placemark>
+</Document></kml>

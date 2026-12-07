@@ -1,0 +1,15 @@
+# Misión mision_prueba1: generada de mision_prueba1_usvs.kml con prepara_misiones.py
+# 6 puntos de muestreo (WP del KML); 6 waypoints en total.
+# El USV1 termina en el WP H del KML (punto_espera); el USV2, en llegada_usv2 (10 m de H).
+# Longitud 208 m; duración estimada 3.7 min a 1.0 m/s.
+radio_aceptacion: 4.0
+separacion_tramos: 1
+punto_espera: [37.4757200, -5.9372800]
+llegada_usv2: [37.4756341, -5.9373134]
+waypoints:
+  - [37.4756906, -5.9373763]   # WP1
+  - [37.4757305, -5.9376255]   # WP2
+  - [37.4755026, -5.9377587]   # WP3
+  - [37.4753900, -5.9373138]   # WP4
+  - [37.4751949, -5.9371636]   # WP5
+  - [37.4752514, -5.9374621]   # WP6

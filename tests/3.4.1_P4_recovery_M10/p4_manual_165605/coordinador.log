@@ -1,0 +1,8 @@
+[0m[INFO] [1796313380.062961164] [coordinador]: Misión: 4 puntos de muestreo + punto de espera, radio 4.0 m, separación 1 tramo(s), separación mínima 1 m, USV2 real[0m
+[0m[INFO] [1796313380.063418536] [coordinador]: Punto de espera (solo USV1): 37.4113230, -6.0031670[0m
+[0m[INFO] [1796313380.063818997] [coordinador]: Comprobando la flota...[0m
+[33m[WARN] [1796313380.792411032] [coordinador]: New publisher discovered on topic '/usv2/mavros/statustext/recv', offering incompatible QoS. No messages will be received from it. Last incompatible policy: RELIABILITY[0m
+[0m[INFO] [1796313380.815221054] [coordinador]: USV1 listo (servidor /usv1/mision)[0m
+[33m[WARN] [1796313442.234295996] [coordinador]: USV2 no listo: MAVROS sin conexión o sin COMMAND_ACK[0m
+[0m[INFO] [1796313442.234614405] [coordinador]: RESUMEN M6: USV1 0/4 puntos de muestreo; USV2 0/4 (ninguno)[0m
+[0m[INFO] [1796313442.234904996] [coordinador]: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0[0m

@@ -1,0 +1,38 @@
+RESUMEN DE LA MISIÓN
+====================
+Prueba:          p4_red
+Sitio:           uni
+Fichero:         mision_uni.yaml  (copia: mision.yaml)
+Inicio (base):   2026-12-03 17:18:00
+Fin (base):      2026-12-03 17:18:47
+Vehículos:       USV1 y USV2
+Parámetros:      -p usv2:=real -p armar_usv2:=true -p armar_usv1:=true -p nombre_mision:=p4_red -p separacion_minima:=1.0
+Resultado:       Misión ABORTADA
+
+[33m[WARN] [1796314706.820153473] [coordinador]: FALLO DEL USV1: sin telemetría del USV1 desde hace 5 s (¿red local, agente o Pixhawk 1?)[0m
+[0m[INFO] [1796314725.490789416] [coordinador]: RESUMEN M6: USV1 0/4 puntos de muestreo; USV2 0/4 (ninguno)[0m
+[0m[INFO] [1796314725.491120063] [coordinador]: RESUMEN separación: mínima -; detenciones del USV2 por separación: 0[0m
+
+Inicio (base): 2026-12-03 17:18:07   duración: 44 s   filas: 43
+USV1 con datos frescos (< 2 s): 16/43 (37.2 %)
+USV2 con datos frescos y MAVROS conectado: 16/43 (37.2 %)
+Los dos a la vez: 16/43 (37.2 %)
+
+Ficheros:
+  bag
+  bag_consola.txt
+  bag_info.txt
+  coordinador.log
+  m5.csv
+  m5.log
+  m5_consola.txt
+  mision.yaml
+  muestras
+  muestras_consola.txt
+  resumen.txt
+  telemetria.csv
+  telemetria_consola.txt
+  telemetria_resumen.txt
+
+Cámara: el vídeo y las imágenes a 2 Hz están en la Jetson. Descargar con:
+  DIR=/home/diegobrenes2110/pruebas_campo/uni_20261203 bash ~/descargar_datos_usv1.sh
