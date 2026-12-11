@@ -43,7 +43,7 @@ The repository contains the software, configuration files, missions, test record
 
 All the records from which the Chapter 6 metrics are computed are included: 1 Hz telemetry, M5 latencies, camera capture logs (`capturas.csv`), coordinator and Jetson logs, the rosbag2 recordings of the lake missions (MCAP), the autopilot logs (`.bin`) of the lake missions and the analysis outputs.
 
-**Camera images and videos.** Because of their size, the images and videos of the camera sessions are published on Google Drive, in the same folder structure as `tests/`: [camera images and videos](https://drive.google.com/drive/folders/1DNkKxq_EGXwWeSH2zebhGAa2oxsYjBRR?usp=sharing).
+**Videos and camera images.** Because of their size, the video recordings of the tests (including the stability afloat of Test 2 of 3.4.2) and the images and videos of the camera sessions are published on Google Drive, in the same folder structure as `tests/`: [test videos and camera images](https://drive.google.com/drive/folders/1DNkKxq_EGXwWeSH2zebhGAa2oxsYjBRR?usp=sharing).
 
 Not included:
 - the backup files of the radio configuration, because they contain credentials (their field parameters are documented in `configuration/README.md`);

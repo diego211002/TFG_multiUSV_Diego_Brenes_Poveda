@@ -2,7 +2,7 @@
 
 One folder per test of Section 3.4 of the thesis. Results are reported in Chapter 6.
 
-The images and videos of the camera sessions (`camera/` folders) are not stored in git because of their size; they are on [Google Drive](https://drive.google.com/drive/folders/1DNkKxq_EGXwWeSH2zebhGAa2oxsYjBRR?usp=sharing), in the same folder structure.
+The video recordings of the tests and the images and videos of the camera sessions (`camera/` folders) are not stored in git because of their size; they are on [Google Drive](https://drive.google.com/drive/folders/1DNkKxq_EGXwWeSH2zebhGAa2oxsYjBRR?usp=sharing), in the same folder structure.
 
 | Folder | Test | Metrics | Report section |
 |---|---|---|---|
