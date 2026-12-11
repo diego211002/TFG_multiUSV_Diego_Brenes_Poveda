@@ -1,0 +1,24 @@
+[INFO] [1796314309.422780613] [mision_usv1]: mision_usv1 iniciado: comprobando los servicios de ArduPilot...
+[INFO] [1796314311.343357301] [mision_usv1]: Servicios de ArduPilot listos (2.0 s, modo GUIDED). Esperando misiones en /usv1/mision
+[INFO] [1796314692.223240708] [mision_usv1]: Presencia del coordinador recibida: vigilancia del enlace ACTIVA (HOLD a 5 s, RTL a 30 s)
+[INFO] [1796314699.359511226] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796314699.787632602] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796314699.789369850] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796314707.159059799] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador con el USV1 en GUIDED -> HOLD
+[WARN] [1796314707.174652454] [mision_usv1]: Fin de la misión: pérdida de enlace con la base: HOLD aplicado por la vigilancia
+[INFO] [1796314707.231788610] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796314707.235159840] [mision_usv1]: VIGILANCIA: HOLD aplicado (5.2 s desde la última presencia). RTL a los 30 s si no vuelve el enlace
+[WARN] [1796314732.094028034] [mision_usv1]: VIGILANCIA: 30.0 s sin presencia -> RTL
+[INFO] [1796314732.167090017] [mision_usv1]: RTL confirmado en /ap/status (intento 1)
+[WARN] [1796314732.169840562] [mision_usv1]: VIGILANCIA: RTL aplicado (30.1 s desde la última presencia)
+[INFO] [1796315130.755496577] [mision_usv1]: Enlace con la base RECUPERADO tras 429 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796315138.317298517] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796315138.341362064] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796315138.344962380] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796315148.394389232] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[WARN] [1796315295.619036028] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (HOLD)
+[WARN] [1796315302.721319244] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796315509.728513511] [mision_usv1]: Enlace con la base RECUPERADO tras 212 s. El USV1 queda en HOLD: la reanudación no es automática
+[WARN] [1796315529.566938301] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796315634.608112404] [mision_usv1]: Enlace con la base RECUPERADO tras 110 s. El USV1 queda en HOLD: la reanudación no es automática
+[WARN] [1796315654.459142611] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene

@@ -1,0 +1,19 @@
+{
+  "sesion": "sesion_20261201_164352",
+  "origen": "manual",
+  "duracion_s": 1844.2,
+  "capturas": 3689,
+  "validas": 3689,
+  "enviadas": 92,
+  "periodo_captura_s": 0.5,
+  "periodo_envio_s": 20.0,
+  "fuente": "topico",
+  "mision": "",
+  "resolucion": "1280x720",
+  "codec_video": "mp4v",
+  "fps_video": 15.0,
+  "hora_inicio_jetson": "2026-12-01 16:43:52",
+  "desfase_reloj_s": null,
+  "hora_inicio_base": null,
+  "nota_desfase": "hora de la base = t_epoch de capturas.csv + desfase_reloj_s"
+}

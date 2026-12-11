@@ -1,0 +1,116 @@
+[INFO] [1796120327.608484103] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796120551.207933692] [camara_usv1]: Nombre de la misión recibido de la base: prueba1
+[INFO] [1796120557.818261707] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796120557.821848911] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_112238_prueba1
+[INFO] [1796120557.842885251] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796120567.597139824] [camara_usv1]: Muestra 1 enviada a la base (92 KB)
+[INFO] [1796120587.610609088] [camara_usv1]: Muestra 2 enviada a la base (101 KB)
+[INFO] [1796120607.627104635] [camara_usv1]: Muestra 3 enviada a la base (104 KB)
+[INFO] [1796120627.608634606] [camara_usv1]: Muestra 4 enviada a la base (103 KB)
+[INFO] [1796120647.635502676] [camara_usv1]: Muestra 5 enviada a la base (95 KB)
+[INFO] [1796120667.598486015] [camara_usv1]: Muestra 6 enviada a la base (75 KB)
+[INFO] [1796120687.605581044] [camara_usv1]: Muestra 7 enviada a la base (90 KB)
+[INFO] [1796120707.624498893] [camara_usv1]: Muestra 8 enviada a la base (89 KB)
+[INFO] [1796120727.603390344] [camara_usv1]: Muestra 9 enviada a la base (99 KB)
+[INFO] [1796120733.408715452] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796120733.416581338] [camara_usv1]: GRABACIÓN TERMINADA: 176 s, 351 capturas (351 válidas), 9 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_112238_prueba1
+[INFO] [1796120961.958519358] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796120961.962474179] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_112922_prueba1
+[INFO] [1796120961.965349811] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796120967.625076879] [camara_usv1]: Muestra 1 enviada a la base (102 KB)
+[INFO] [1796120987.612210867] [camara_usv1]: Muestra 2 enviada a la base (100 KB)
+[INFO] [1796121007.658504339] [camara_usv1]: Muestra 3 enviada a la base (102 KB)
+[INFO] [1796121028.217731481] [camara_usv1]: Muestra 4 enviada a la base (79 KB)
+[INFO] [1796121047.614019177] [camara_usv1]: Muestra 5 enviada a la base (98 KB)
+[INFO] [1796121067.657898896] [camara_usv1]: Muestra 6 enviada a la base (90 KB)
+[INFO] [1796121087.621906380] [camara_usv1]: Muestra 7 enviada a la base (100 KB)
+[INFO] [1796121107.605984618] [camara_usv1]: Muestra 8 enviada a la base (113 KB)
+[INFO] [1796121127.624467477] [camara_usv1]: Muestra 9 enviada a la base (99 KB)
+[INFO] [1796121136.461129736] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796121136.518998919] [camara_usv1]: GRABACIÓN TERMINADA: 175 s, 349 capturas (348 válidas), 9 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_112922_prueba1
+[INFO] [1796122018.545164884] [camara_usv1]: Nombre de la misión recibido de la base: p2_t2
+[INFO] [1796122024.799649861] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796122024.803084936] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_114705_p2_t2
+[INFO] [1796122024.884250186] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796122027.603813966] [camara_usv1]: Muestra 1 enviada a la base (102 KB)
+[INFO] [1796122047.611314465] [camara_usv1]: Muestra 2 enviada a la base (95 KB)
+[INFO] [1796122067.608308393] [camara_usv1]: Muestra 3 enviada a la base (91 KB)
+[INFO] [1796122087.599371731] [camara_usv1]: Muestra 4 enviada a la base (92 KB)
+[INFO] [1796122107.595569557] [camara_usv1]: Muestra 5 enviada a la base (87 KB)
+[INFO] [1796122127.656472172] [camara_usv1]: Muestra 6 enviada a la base (99 KB)
+[INFO] [1796122147.609640827] [camara_usv1]: Muestra 7 enviada a la base (92 KB)
+[INFO] [1796122167.596658020] [camara_usv1]: Muestra 8 enviada a la base (98 KB)
+[INFO] [1796122187.615672042] [camara_usv1]: Muestra 9 enviada a la base (106 KB)
+[INFO] [1796122207.649975754] [camara_usv1]: Muestra 10 enviada a la base (110 KB)
+[INFO] [1796122227.582252906] [camara_usv1]: Muestra 11 enviada a la base (72 KB)
+[INFO] [1796122231.867131897] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796122231.888866693] [camara_usv1]: GRABACIÓN TERMINADA: 207 s, 414 capturas (414 válidas), 11 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_114705_p2_t2
+[INFO] [1796123268.356900626] [camara_usv1]: Nombre de la misión recibido de la base: p2_zigzag
+[INFO] [1796123275.029750414] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796123275.035671377] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_120756_p2_zigzag
+[INFO] [1796123275.062445399] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796123287.610083545] [camara_usv1]: Muestra 1 enviada a la base (104 KB)
+[INFO] [1796123307.613177012] [camara_usv1]: Muestra 2 enviada a la base (94 KB)
+[INFO] [1796123327.605823177] [camara_usv1]: Muestra 3 enviada a la base (97 KB)
+[INFO] [1796123347.661067385] [camara_usv1]: Muestra 4 enviada a la base (109 KB)
+[INFO] [1796123367.613361907] [camara_usv1]: Muestra 5 enviada a la base (98 KB)
+[INFO] [1796123387.609015509] [camara_usv1]: Muestra 6 enviada a la base (99 KB)
+[INFO] [1796123407.660685602] [camara_usv1]: Muestra 7 enviada a la base (114 KB)
+[INFO] [1796123427.596997040] [camara_usv1]: Muestra 8 enviada a la base (94 KB)
+[INFO] [1796123447.620902376] [camara_usv1]: Muestra 9 enviada a la base (102 KB)
+[INFO] [1796123467.609028346] [camara_usv1]: Muestra 10 enviada a la base (105 KB)
+[INFO] [1796123487.670817233] [camara_usv1]: Muestra 11 enviada a la base (97 KB)
+[INFO] [1796123507.625174197] [camara_usv1]: Muestra 12 enviada a la base (110 KB)
+[INFO] [1796123527.591500024] [camara_usv1]: Muestra 13 enviada a la base (87 KB)
+[INFO] [1796123547.593612992] [camara_usv1]: Muestra 14 enviada a la base (80 KB)
+[INFO] [1796123567.612600710] [camara_usv1]: Muestra 15 enviada a la base (110 KB)
+[INFO] [1796123587.619457805] [camara_usv1]: Muestra 16 enviada a la base (92 KB)
+[INFO] [1796123607.635770528] [camara_usv1]: Muestra 17 enviada a la base (110 KB)
+[INFO] [1796123627.614657335] [camara_usv1]: Muestra 18 enviada a la base (100 KB)
+[INFO] [1796123647.616330114] [camara_usv1]: Muestra 19 enviada a la base (108 KB)
+[INFO] [1796123667.614471988] [camara_usv1]: Muestra 20 enviada a la base (94 KB)
+[INFO] [1796123687.609541455] [camara_usv1]: Muestra 21 enviada a la base (95 KB)
+[INFO] [1796123707.612583185] [camara_usv1]: Muestra 22 enviada a la base (117 KB)
+[INFO] [1796123727.618531493] [camara_usv1]: Muestra 23 enviada a la base (103 KB)
+[INFO] [1796123747.685816822] [camara_usv1]: Muestra 24 enviada a la base (121 KB)
+[INFO] [1796123762.945062568] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796123762.951454166] [camara_usv1]: GRABACIÓN TERMINADA: 488 s, 975 capturas (975 válidas), 24 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_120756_p2_zigzag
+[INFO] [1796124787.293047051] [camara_usv1]: Nombre de la misión recibido de la base: p2_espiral
+[INFO] [1796124794.000326450] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796124794.003623680] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_123314_p2_espiral
+[INFO] [1796124794.061255652] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796124807.611276817] [camara_usv1]: Muestra 1 enviada a la base (100 KB)
+[INFO] [1796124827.586196150] [camara_usv1]: Muestra 2 enviada a la base (79 KB)
+[INFO] [1796124847.606372685] [camara_usv1]: Muestra 3 enviada a la base (106 KB)
+[INFO] [1796124867.631647980] [camara_usv1]: Muestra 4 enviada a la base (88 KB)
+[INFO] [1796124887.598361528] [camara_usv1]: Muestra 5 enviada a la base (103 KB)
+[INFO] [1796124907.588932372] [camara_usv1]: Muestra 6 enviada a la base (80 KB)
+[INFO] [1796124927.613550650] [camara_usv1]: Muestra 7 enviada a la base (70 KB)
+[INFO] [1796124947.614851642] [camara_usv1]: Muestra 8 enviada a la base (86 KB)
+[INFO] [1796124948.030644230] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796124948.050205025] [camara_usv1]: GRABACIÓN TERMINADA: 154 s, 309 capturas (308 válidas), 8 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_123314_p2_espiral
+Traceback (most recent call last):
+  File "/root/usv1_shared/camara_usv1.py", line 406, in <module>
+    main()
+  File "/root/usv1_shared/camara_usv1.py", line 396, in main
+    ex.spin()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 359, in spin
+    self._spin_once_impl()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 1009, in _spin_once_impl
+    future.result()  # raise any exceptions
+    ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 109, in result
+    raise self.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/camara_usv1.py", line 327, in capturar
+    ses['w'].writerow([n, datetime.fromtimestamp(stamp).strftime('%H:%M:%S.%f')[:-3], f'{t_rx:.3f}',
+ValueError: I/O operation on closed file.

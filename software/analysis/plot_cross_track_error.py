@@ -1,3 +1,13 @@
+"""plot_cross_track_error: figura del error transversal (M4) de una misión del lago.
+
+Lee error_transversal.csv (salida de analiza_mision.py, en <misión>/analysis/) y dibuja el error de
+cada USV frente al tiempo, con las muestras en zona de giro marcadas y el umbral de M4 (2 m).
+Fuente CMU Serif y ancho del informe; guarda <salida>.pdf y <salida>.png (300 ppp).
+
+Uso:  python3 plot_cross_track_error.py <error_transversal.csv> <salida> [ymax_m] [alto_in] [filas]
+Las figuras del informe se rehicieron después en Excel a partir de estos mismos datos
+(figures/lake_missions/data).
+"""
 import sys, csv
 import matplotlib; matplotlib.use('Agg')
 import matplotlib.pyplot as plt

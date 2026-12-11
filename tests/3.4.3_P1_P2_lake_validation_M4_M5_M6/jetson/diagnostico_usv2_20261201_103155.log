@@ -1,0 +1,51 @@
+==============================================================================
+DIAGNÓSTICO DEL USV2 — 2026-12-01 10:31:56
+==============================================================================
+== 1. DATOS DEL AUTOPILOTO (12 s) ==
+   [OK ] estado   /usv2/mavros/state                              0.9 Hz  conectado=True, modo HOLD, desarmado
+   [OK ] gps      /usv2/mavros/global_position/raw/fix            9.0 Hz  FIX, 37.475939, -5.937043
+   [OK ] gpsraw   /usv2/mavros/gpsstatus/gps1/raw                 9.0 Hz  DGPS, 18 satélites
+   [OK ] ekf      /usv2/mavros/global_position/global             9.0 Hz  FIX, 37.475938, -5.937043
+   [OK ] bateria  /usv2/mavros/battery                            9.0 Hz  8.28 V, 99 %
+   [OK ] imu      /usv2/mavros/imu/data                           9.0 Hz  |a| = 9.81 m/s² (en reposo ≈ 9,8)
+
+== 2. PARÁMETROS ==
+   MAV_SYSID          = 2           (identidad MAVLink)
+   FRAME_CLASS        = 2           (2 = barco)
+   GPS1_TYPE          = 1           (0 = sin GPS)
+   SERIAL3_PROTOCOL   = 5           (5 = GPS)
+   COMPASS_USE        = 1           (brújula 1 usada)
+   COMPASS_USE2       = 1           (brújula 2 usada)
+   BATT_MONITOR       = 21          (0 = sin medir batería)
+   BATT_CAPACITY      = 2500        (mAh)
+   BATT_LOW_VOLT      = 21.0        (V)
+   BATT_FS_LOW_ACT    = 1           (acción batería baja)
+   BATT_CRT_VOLT      = 20.0        (V)
+   BATT_FS_CRT_ACT    = 1           (acción batería crítica)
+   FS_ACTION          = 1           (acción failsafe RC/GCS)
+   FS_THR_ENABLE      = 1           (failsafe de emisora)
+   FS_GCS_ENABLE      = 0           (failsafe de GCS)
+   FS_OPTIONS         = 0           (bit 0 = actúa en HOLD)
+   FS_EKF_ACTION      = 1           (acción failsafe EKF)
+   ARMING_CHECK       = -           (comprobaciones de armado)
+   MAV_GCS_SYSID      = 255         (sysid de la GCS)
+   MAV_GCS_SYSID_HI   = 0           (rango de GCS)
+   SERIAL1_PROTOCOL   = 2           (TELEM1 (RFD900x: 2))
+   NET_ENABLE         = 1           (Ethernet activo)
+   NET_DHCP           = 0           (DHCP)
+   NET_P1_TYPE        = 1           (puerto de red 1)
+   NET_P1_PROTOCOL    = 2           (2 = MAVLink2)
+   Leídos 24/25 por /usv2/mavros/param/get_parameters  («-» = no existe en este firmware o no se ha descargado)
+
+== 3. COMANDOS SENCILLOS (sin armar ni mover motores) ==
+   [OK ] HOLD → MANUAL: confirmado en 109 ms
+   [OK ] MANUAL → HOLD (vuelta al inicial): confirmado en 106 ms
+
+== 4. PREARM (qué impediría armar) ==
+   Recogiendo mensajes del autopiloto (23 s más; repite los PreArm cada ~30 s)...
+   [OK ] ningún mensaje PreArm en 35 s
+
+== RESUMEN ==
+   Datos:      todos llegan
+   Parámetros: 24 leídos
+   Comandos:   responde

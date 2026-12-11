@@ -1,0 +1,33 @@
+[INFO] [1796120106.943215496] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796120293.405524504] [camara_usv1]: Nombre de la misión recibido de la base: p1_larga
+[INFO] [1796120299.767577736] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796120299.770374503] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_111820_p1_larga
+[INFO] [1796120299.812916700] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796120306.954239274] [camara_usv1]: Muestra 1 enviada a la base (114 KB)
+[INFO] [1796120315.879418061] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796120315.887497577] [camara_usv1]: GRABACIÓN TERMINADA: 16 s, 33 capturas (32 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_111820_p1_larga
+Traceback (most recent call last):
+  File "/root/usv1_shared/camara_usv1.py", line 406, in <module>
+    main()
+  File "/root/usv1_shared/camara_usv1.py", line 396, in main
+    ex.spin()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 359, in spin
+    self._spin_once_impl()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 1009, in _spin_once_impl
+    future.result()  # raise any exceptions
+    ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 109, in result
+    raise self.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/camara_usv1.py", line 327, in capturar
+    ses['w'].writerow([n, datetime.fromtimestamp(stamp).strftime('%H:%M:%S.%f')[:-3], f'{t_rx:.3f}',
+ValueError: I/O operation on closed file.

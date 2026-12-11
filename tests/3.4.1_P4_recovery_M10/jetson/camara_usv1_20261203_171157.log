@@ -1,0 +1,23 @@
+[INFO] [1796314320.136792831] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796314691.866359361] [camara_usv1]: Nombre de la misión recibido de la base: p4_red
+[INFO] [1796314699.361418958] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796314699.364799225] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_171819_p4_red
+[INFO] [1796314699.410279458] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796314700.140862137] [camara_usv1]: Muestra 1 enviada a la base (103 KB)
+[INFO] [1796314707.180907632] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796314707.209043615] [camara_usv1]: GRABACIÓN TERMINADA: 8 s, 16 capturas (16 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_171819_p4_red
+[INFO] [1796315130.693758650] [camara_usv1]: Nombre de la misión recibido de la base: p4_gps
+[INFO] [1796315138.319009563] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796315138.322921798] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_172538_p4_gps
+[INFO] [1796315138.348139479] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796315140.150979289] [camara_usv1]: Muestra 1 enviada a la base (101 KB)
+[INFO] [1796315160.133739265] [camara_usv1]: Muestra 2 enviada a la base (101 KB)
+[INFO] [1796315180.161315541] [camara_usv1]: Muestra 3 enviada a la base (101 KB)
+[INFO] [1796315200.148055677] [camara_usv1]: Muestra 4 enviada a la base (100 KB)
+[INFO] [1796315220.130201506] [camara_usv1]: Muestra 5 enviada a la base (100 KB)
+[INFO] [1796315240.145795082] [camara_usv1]: Muestra 6 enviada a la base (100 KB)
+[INFO] [1796315260.164205188] [camara_usv1]: Muestra 7 enviada a la base (77 KB)
+[INFO] [1796315280.129958785] [camara_usv1]: Muestra 8 enviada a la base (97 KB)
+[INFO] [1796315295.628569219] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796315295.646557724] [camara_usv1]: GRABACIÓN TERMINADA: 157 s, 315 capturas (315 válidas), 8 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_172538_p4_gps
+[INFO] [1796315509.574886426] [camara_usv1]: Nombre de la misión recibido de la base: p4_gps2

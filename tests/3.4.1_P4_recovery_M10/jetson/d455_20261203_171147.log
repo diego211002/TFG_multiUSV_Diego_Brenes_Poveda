@@ -1,0 +1,42 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-03-17-11-48-523542-diego-desktop-196
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: 🚀 Launching as Normal ROS Node
+[INFO] [realsense2_camera_node-1]: process started with pid [230]
+[realsense2_camera_node-1] [0m[INFO] [1796314309.402664489] [camera.camera]: RealSense ROS v4.59.1[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.402915003] [camera.camera]: Built with LibRealSense v2.59.1[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.402987360] [camera.camera]: Running with LibRealSense v2.59.1[0m
+[realsense2_camera_node-1]  03/12 17:11:49,405 WARNING [547666976768] (context.cpp:42) No valid configuration file found at : /root/.realsense-config.json loading defaults
+[realsense2_camera_node-1] [0m[INFO] [1796314309.477207864] [camera.camera]: Device with serial number 146222250662 was found.
+[realsense2_camera_node-1] [0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.477337210] [camera.camera]: Device with physical ID /sys/devices/70090000.xusb/usb2/2-1/2-1.3/2-1.3:1.0/video4linux/video0 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.477417693] [camera.camera]: Device with name RealSense D455 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.478662605] [camera.camera]: Device with port number 2-1.3 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.478779397] [camera.camera]: Device USB type: 3.2[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.478870559] [camera.camera]: Starting device RealSense D455 (Product ID: 0x0B5C)[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.479103674] [camera.camera]: getParameters...[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480532213] [camera.camera]: JSON file is not provided[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480615926] [camera.camera]: Device Name: RealSense D455[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480660257] [camera.camera]: Device Serial No: 146222250662[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480698180] [camera.camera]: Device physical port: /sys/devices/70090000.xusb/usb2/2-1/2-1.3/2-1.3:1.0/video4linux/video0[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480743709] [camera.camera]: Device FW version: 5.12.7.150[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480780382] [camera.camera]: Device Product ID: 0x0B5C[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.480818462] [camera.camera]: Sync Mode: Off[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.563295089] [camera.camera]: Set ROS param depth_module.depth_profile to default: 848x480x30[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.565178709] [camera.camera]: Set ROS param depth_module.infra_profile to default: 848x480x30[0m
+[realsense2_camera_node-1] [33m[WARN] [1796314309.569949985] [camera.camera]: Could not set param: rgb_camera.power_line_frequency with 3 Range: [0, 2]: parameter 'rgb_camera.power_line_frequency' could not be set: Parameter {rgb_camera.power_line_frequency} doesn't comply with integer range.[0m
+[realsense2_camera_node-1] [33m[WARN] [1796314309.583499665] [camera.camera]: re-enable the stream for the change to take effect.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.585747258] [camera.camera]: Set ROS param gyro_fps to default: 200[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.585976153] [camera.camera]: Set ROS param accel_fps to default: 63[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.597418995] [camera.camera]: Stopping Sensor: RGB Camera[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.638993359] [camera.camera]: Starting Sensor: RGB Camera[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.661483868] [camera.camera]: Open profile: stream_type: Color(0), Format: RGB8, Width: 1280, Height: 720, FPS: 15[0m
+[realsense2_camera_node-1] [0m[INFO] [1796314309.684288653] [camera.camera]: RealSense Node Is Up![0m
+[realsense2_camera_node-1] [33m[WARN] [1796314310.191190167] [camera.camera]: Frame metadata isn't available! (frame_timestamp_domain = RS2_TIMESTAMP_DOMAIN_SYSTEM_TIME)[0m
+[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[INFO] [realsense2_camera_node-1]: sending signal 'SIGINT' to process[realsense2_camera_node-1]
+[realsense2_camera_node-1] [0m[INFO] [1796315930.447580275] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[realsense2_camera_node-1] [0m[INFO] [1796315930.451051920] [camera.camera]: Stop Sensor: RGB Camera[0m
+[realsense2_camera_node-1] [0m[INFO] [1796315930.451266238] [camera.camera]: Close Sensor. [0m
+[realsense2_camera_node-1] [0m[INFO] [1796315930.460583279] [rclcpp]: signal_handler(SIGINT/SIGTERM)[0m
+[realsense2_camera_node-1] [0m[INFO] [1796315931.219282140] [camera.camera]: Close Sensor - Done. [0m
+[INFO] [realsense2_camera_node-1]: process has finished cleanly [pid 230]

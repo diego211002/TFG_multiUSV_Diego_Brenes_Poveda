@@ -1,0 +1,20 @@
+[INFO] [1796311111.308551272] [mision_usv1]: mision_usv1 iniciado: comprobando los servicios de ArduPilot...
+[INFO] [1796311112.214287304] [mision_usv1]: Servicios de ArduPilot listos (1.0 s, modo MANUAL). Esperando misiones en /usv1/mision
+[INFO] [1796311568.044081148] [mision_usv1]: Presencia del coordinador recibida: vigilancia del enlace ACTIVA (HOLD a 5 s, RTL a 30 s)
+[INFO] [1796311574.139752926] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[WARN] [1796311574.162998563] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 1, sigue en MANUAL)
+[WARN] [1796311574.685966823] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 2, sigue en MANUAL)
+[WARN] [1796311574.689018375] [mision_usv1]: Fin de la misión: no se pudo entrar en Guided: el autopiloto rechaza GUIDED (¿sin fix de GPS o EKF sin origen?)
+[WARN] [1796311581.587209750] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796311630.278811467] [mision_usv1]: Enlace con la base RECUPERADO tras 54 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796311637.258783544] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[WARN] [1796311637.281930460] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 1, sigue en MANUAL)
+[WARN] [1796311637.804668951] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 2, sigue en MANUAL)
+[WARN] [1796311637.810978597] [mision_usv1]: Fin de la misión: no se pudo entrar en Guided: el autopiloto rechaza GUIDED (¿sin fix de GPS o EKF sin origen?)
+[WARN] [1796311644.923051827] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796311835.933972949] [mision_usv1]: Enlace con la base RECUPERADO tras 196 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796311842.181940835] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[WARN] [1796311842.204641330] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 1, sigue en MANUAL)
+[WARN] [1796311842.727494330] [mision_usv1]: GUIDED: rechazado por el autopiloto (intento 2, sigue en MANUAL)
+[WARN] [1796311842.729580905] [mision_usv1]: Fin de la misión: no se pudo entrar en Guided: el autopiloto rechaza GUIDED (¿sin fix de GPS o EKF sin origen?)
+[WARN] [1796311849.961113039] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene

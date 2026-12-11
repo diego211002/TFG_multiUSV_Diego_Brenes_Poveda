@@ -1,0 +1,41 @@
+[INFO] [1796315942.641050528] [mision_usv1]: mision_usv1 iniciado: comprobando los servicios de ArduPilot...
+[INFO] [1796315945.561011614] [mision_usv1]: Servicios de ArduPilot listos (3.0 s, modo HOLD). Esperando misiones en /usv1/mision
+[INFO] [1796316112.922181996] [mision_usv1]: Presencia del coordinador recibida: vigilancia del enlace ACTIVA (HOLD a 5 s, RTL a 30 s)
+[INFO] [1796316119.395767825] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796316119.468912032] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796316119.470906309] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796316126.857511748] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (HOLD)
+[WARN] [1796316133.724256977] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796316156.984492848] [mision_usv1]: Enlace con la base RECUPERADO tras 28 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796316163.271442002] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796316163.344364375] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796316163.346332142] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796316173.367397974] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796316212.375875804] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796316212.378317619] [mision_usv1]: Fin de la misión: posición perdida durante la misión: sin datos recientes de /ap/navsat
+[WARN] [1796316219.533693837] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796316284.457415232] [mision_usv1]: Enlace con la base RECUPERADO tras 70 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796316292.262818933] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796316292.335666772] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796316292.337511396] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[INFO] [1796316292.967927102] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796316292.970473545] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796316300.100605119] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796316334.589982204] [mision_usv1]: Enlace con la base RECUPERADO tras 40 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796316341.206582124] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796316341.279982249] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796316341.281948745] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796316351.313042564] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[WARN] [1796316360.320269966] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (HOLD)
+[WARN] [1796316367.256320756] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796316501.542625497] [mision_usv1]: Enlace con la base RECUPERADO tras 139 s. El USV1 queda en HOLD: la reanudación no es automática
+[WARN] [1796316509.284420523] [mision_usv1]: Misión rechazada: sin datos recientes de /ap/navsat
+[WARN] [1796316516.574254256] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796316536.232425820] [mision_usv1]: Enlace con la base RECUPERADO tras 25 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796316542.333376369] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796316542.406696359] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796316542.409157683] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796316552.429470062] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796316564.744895254] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796316564.747190381] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796316571.321442688] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene

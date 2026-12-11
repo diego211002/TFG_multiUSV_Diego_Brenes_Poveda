@@ -1,0 +1,54 @@
+[INFO] [1796116061.527766617] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796119161.138395087] [camara_usv1]: Nombre de la misión recibido de la base: prueba0
+[INFO] [1796119167.644145179] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796119167.650413170] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_105928_prueba0
+[INFO] [1796119167.744303250] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796119181.531190165] [camara_usv1]: Muestra 1 enviada a la base (107 KB)
+[INFO] [1796119201.516767420] [camara_usv1]: Muestra 2 enviada a la base (95 KB)
+[INFO] [1796119221.502627990] [camara_usv1]: Muestra 3 enviada a la base (76 KB)
+[INFO] [1796119241.516322892] [camara_usv1]: Muestra 4 enviada a la base (67 KB)
+[INFO] [1796119261.520346911] [camara_usv1]: Muestra 5 enviada a la base (86 KB)
+[INFO] [1796119281.515769479] [camara_usv1]: Muestra 6 enviada a la base (93 KB)
+[INFO] [1796119301.530808513] [camara_usv1]: Muestra 7 enviada a la base (106 KB)
+[INFO] [1796119321.530780155] [camara_usv1]: Muestra 8 enviada a la base (107 KB)
+[INFO] [1796119341.517406931] [camara_usv1]: Muestra 9 enviada a la base (94 KB)
+[INFO] [1796119349.098042888] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796119349.105708466] [camara_usv1]: GRABACIÓN TERMINADA: 181 s, 363 capturas (363 válidas), 9 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_105928_prueba0
+[INFO] [1796119883.617724327] [camara_usv1]: Nombre de la misión recibido de la base: p1_larga
+[INFO] [1796119890.158211579] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796119890.161909422] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_111130_p1_larga
+[INFO] [1796119890.218532452] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796119901.528538277] [camara_usv1]: Muestra 1 enviada a la base (90 KB)
+[INFO] [1796119906.696555590] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796119906.705358599] [camara_usv1]: GRABACIÓN TERMINADA: 17 s, 33 capturas (33 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_111130_p1_larga
+[INFO] [1796120082.717414061] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796120082.720253291] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261201_111443_p1_larga
+[INFO] [1796120082.798228895] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796120094.965382281] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796120094.998649850] [camara_usv1]: GRABACIÓN TERMINADA: 12 s, 25 capturas (24 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261201_111443_p1_larga
+Traceback (most recent call last):
+  File "/root/usv1_shared/camara_usv1.py", line 406, in <module>
+    main()
+  File "/root/usv1_shared/camara_usv1.py", line 396, in main
+    ex.spin()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 359, in spin
+    self._spin_once_impl()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 1009, in _spin_once_impl
+    future.result()  # raise any exceptions
+    ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 109, in result
+    raise self.exception()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/task.py", line 286, in _execute_coroutine_step
+    result = coro.send(None)
+             ^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 592, in handler
+    await call_coroutine()
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 454, in _execute
+    await await_or_execute(tmr.callback)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/camara_usv1.py", line 327, in capturar
+    ses['w'].writerow([n, datetime.fromtimestamp(stamp).strftime('%H:%M:%S.%f')[:-3], f'{t_rx:.3f}',
+ValueError: I/O operation on closed file.
+The following exception was never retrieved: cannot use Destroyable because destruction was requested

@@ -1,0 +1,8 @@
+# Misión de prueba en banco (interior, SIN GPS): sirve para comprobar que el nodo
+# recibe la misión y gestiona el rechazo de Guided. Las coordenadas son de ejemplo
+# (ETSI, Sevilla); para la prueba en exterior se sustituyen por las del sitio real.
+radio_aceptacion: 3.0
+waypoints:
+  - [37.4113000, -6.0010000]
+  - [37.4114000, -6.0010000]
+  - [37.4114000, -6.0008800]

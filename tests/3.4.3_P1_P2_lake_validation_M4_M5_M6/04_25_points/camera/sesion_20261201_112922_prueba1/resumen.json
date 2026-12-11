@@ -1,0 +1,19 @@
+{
+  "sesion": "sesion_20261201_112922_prueba1",
+  "origen": "misión",
+  "duracion_s": 174.6,
+  "capturas": 349,
+  "validas": 348,
+  "enviadas": 9,
+  "periodo_captura_s": 0.5,
+  "periodo_envio_s": 20.0,
+  "fuente": "topico",
+  "mision": "prueba1",
+  "resolucion": "1280x720",
+  "codec_video": "mp4v",
+  "fps_video": 15.0,
+  "hora_inicio_jetson": "2026-12-01 11:29:21",
+  "desfase_reloj_s": 0.572,
+  "hora_inicio_base": "2026-12-01 11:29:22",
+  "nota_desfase": "hora de la base = t_epoch de capturas.csv + desfase_reloj_s"
+}

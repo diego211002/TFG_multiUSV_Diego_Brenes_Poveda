@@ -1,0 +1,16 @@
+[Unit]
+Description=USV1: contenedor ROS 2 (agente DDS, mision_usv1, eco, D455 y camara_usv1)
+After=docker.service network-online.target
+Wants=network-online.target
+Requires=docker.service
+
+[Service]
+Type=simple
+ExecStart=/home/diego/usv1_shared/arranque_usv1.sh
+ExecStop=/usr/bin/docker stop -t 25 usv1_jazzy
+Restart=on-failure
+RestartSec=10
+TimeoutStopSec=40
+
+[Install]
+WantedBy=multi-user.target

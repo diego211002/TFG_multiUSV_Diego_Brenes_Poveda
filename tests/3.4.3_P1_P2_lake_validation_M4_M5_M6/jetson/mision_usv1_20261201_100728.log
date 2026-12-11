@@ -1,0 +1,233 @@
+[INFO] [1796116050.614000541] [mision_usv1]: mision_usv1 iniciado: comprobando los servicios de ArduPilot...
+[INFO] [1796116051.535064206] [mision_usv1]: Servicios de ArduPilot listos (1.0 s, modo MANUAL). Esperando misiones en /usv1/mision
+[INFO] [1796119161.071420346] [mision_usv1]: Presencia del coordinador recibida: vigilancia del enlace ACTIVA (HOLD a 5 s, RTL a 30 s)
+[INFO] [1796119167.640287080] [mision_usv1]: Misión recibida: 7 waypoints, radio de aceptación 4.0 m
+[INFO] [1796119167.715673608] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796119167.718471737] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[INFO] [1796119174.602552957] [mision_usv1]: Waypoint 1/7 alcanzado
+[WARN] [1796119184.617441346] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119189.672669668] [mision_usv1]: Waypoint 2/7 alcanzado
+[WARN] [1796119199.680563549] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119208.188168342] [mision_usv1]: Waypoint 3/7 alcanzado
+[WARN] [1796119218.204845000] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119239.953690624] [mision_usv1]: Waypoint 4/7 alcanzado
+[WARN] [1796119249.973414877] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119257.363039982] [mision_usv1]: Waypoint 5/7 alcanzado
+[WARN] [1796119267.381794184] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119299.760082868] [mision_usv1]: Waypoint 6/7 alcanzado
+[WARN] [1796119309.812129386] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[WARN] [1796119349.088037885] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (AUTO)
+[WARN] [1796119373.693655312] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796119883.795210199] [mision_usv1]: Enlace con la base RECUPERADO tras 515 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796119890.141895695] [mision_usv1]: Misión recibida: 49 waypoints, radio de aceptación 4.0 m
+[INFO] [1796119890.215443321] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796119890.217229037] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796119900.243156653] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796119906.686764695] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796119906.688894586] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796119913.446821292] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796120075.833426960] [mision_usv1]: Enlace con la base RECUPERADO tras 167 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796120082.714742959] [mision_usv1]: Misión recibida: 49 waypoints, radio de aceptación 4.0 m
+[INFO] [1796120082.788337840] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796120082.791065349] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796120092.809668161] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120094.957272151] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796120094.959897314] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796120100.899927288] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796120293.348323775] [mision_usv1]: Enlace con la base RECUPERADO tras 198 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796120299.764056425] [mision_usv1]: Misión recibida: 49 waypoints, radio de aceptación 4.0 m
+[INFO] [1796120299.788154395] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796120299.790682981] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796120309.817773915] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120315.859755113] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796120315.862711675] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796120320.618800843] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796120551.306218434] [mision_usv1]: Enlace con la base RECUPERADO tras 236 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796120557.813632243] [mision_usv1]: Misión recibida: 7 waypoints, radio de aceptación 4.0 m
+[INFO] [1796120557.886840519] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796120557.889138584] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796120567.920213313] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120604.248173075] [mision_usv1]: Waypoint 1/7 alcanzado
+[WARN] [1796120614.266088425] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120626.199492789] [mision_usv1]: Waypoint 2/7 alcanzado
+[WARN] [1796120636.304161177] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120652.905687063] [mision_usv1]: Waypoint 3/7 alcanzado
+[WARN] [1796120662.915837303] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120698.048039009] [mision_usv1]: Waypoint 4/7 alcanzado
+[WARN] [1796120708.072205059] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120723.768529849] [mision_usv1]: Waypoint 5/7 alcanzado
+[WARN] [1796120733.393799009] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (AUTO)
+[WARN] [1796120740.323679639] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796120953.986767560] [mision_usv1]: Enlace con la base RECUPERADO tras 219 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796120961.946916358] [mision_usv1]: Misión recibida: 26 waypoints, radio de aceptación 2.5 m
+[INFO] [1796120962.070052386] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796120962.074929362] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796120972.089869101] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796120975.233017833] [mision_usv1]: Waypoint 1/26 alcanzado
+[INFO] [1796120979.902727128] [mision_usv1]: Waypoint 2/26 alcanzado
+[INFO] [1796120984.359330975] [mision_usv1]: Waypoint 3/26 alcanzado
+[INFO] [1796120991.232614895] [mision_usv1]: Waypoint 4/26 alcanzado
+[INFO] [1796120997.396918207] [mision_usv1]: Waypoint 5/26 alcanzado
+[INFO] [1796121003.269206130] [mision_usv1]: Waypoint 6/26 alcanzado
+[INFO] [1796121007.720142596] [mision_usv1]: Waypoint 7/26 alcanzado
+[INFO] [1796121013.796918225] [mision_usv1]: Waypoint 8/26 alcanzado
+[INFO] [1796121020.078613603] [mision_usv1]: Waypoint 9/26 alcanzado
+[INFO] [1796121027.688221633] [mision_usv1]: Waypoint 10/26 alcanzado
+[INFO] [1796121034.673331550] [mision_usv1]: Waypoint 11/26 alcanzado
+[INFO] [1796121041.960778428] [mision_usv1]: Waypoint 12/26 alcanzado
+[INFO] [1796121050.564065347] [mision_usv1]: Waypoint 13/26 alcanzado
+[INFO] [1796121057.358434017] [mision_usv1]: Waypoint 14/26 alcanzado
+[INFO] [1796121064.239637922] [mision_usv1]: Waypoint 15/26 alcanzado
+[INFO] [1796121070.426366347] [mision_usv1]: Waypoint 16/26 alcanzado
+[INFO] [1796121075.585021474] [mision_usv1]: Waypoint 17/26 alcanzado
+[INFO] [1796121080.546066019] [mision_usv1]: Waypoint 18/26 alcanzado
+[INFO] [1796121085.306086101] [mision_usv1]: Waypoint 19/26 alcanzado
+[INFO] [1796121091.072436151] [mision_usv1]: Waypoint 20/26 alcanzado
+[INFO] [1796121095.219337006] [mision_usv1]: Waypoint 21/26 alcanzado
+[INFO] [1796121099.475852006] [mision_usv1]: Waypoint 22/26 alcanzado
+[INFO] [1796121105.153741191] [mision_usv1]: Waypoint 23/26 alcanzado
+[WARN] [1796121115.169908101] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796121119.628204668] [mision_usv1]: Waypoint 24/26 alcanzado
+[INFO] [1796121127.723421842] [mision_usv1]: Waypoint 25/26 alcanzado
+[INFO] [1796121136.263750285] [mision_usv1]: Waypoint 26/26 alcanzado
+[INFO] [1796121136.439186620] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[ERROR] [1796121136.445422011] [mision_usv1.action_server]: Error raised in execute callback: Logger severity cannot be changed between calls.
+Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/action/server.py", line 360, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 336, in ejecutar
+    return self._ejecutar(gh)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 481, in _ejecutar
+    return self._terminar(gh, True, completados, desvios,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 346, in _terminar
+    (self.get_logger().info if exito else self.get_logger().warn)(f'Fin de la misión: {mensaje}')
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 343, in info
+    return self.log(message, LoggingSeverity.INFO, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 313, in log
+    raise ValueError('Logger severity cannot be changed between calls.')
+ValueError: Logger severity cannot be changed between calls.
+[WARN] [1796121136.452473722] [mision_usv1.action_server]: Goal state not set, assuming aborted. Goal ID: [196 169  95 249 117 247  71 247 156  21 178  76 139 114  87   5]
+[WARN] [1796121177.270087888] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796122018.622685159] [mision_usv1]: Enlace con la base RECUPERADO tras 846 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796122024.802542997] [mision_usv1]: Misión recibida: 8 waypoints, radio de aceptación 4.0 m
+[INFO] [1796122024.878765483] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796122024.880574325] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796122034.909839011] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122039.769400423] [mision_usv1]: Waypoint 1/8 alcanzado
+[WARN] [1796122049.788853951] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122063.150752125] [mision_usv1]: Waypoint 2/8 alcanzado
+[WARN] [1796122073.162273203] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122086.918920137] [mision_usv1]: Waypoint 3/8 alcanzado
+[WARN] [1796122096.943401977] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122117.461169511] [mision_usv1]: Waypoint 4/8 alcanzado
+[WARN] [1796122127.482879704] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122153.795976207] [mision_usv1]: Waypoint 5/8 alcanzado
+[WARN] [1796122163.827030492] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122181.148516293] [mision_usv1]: Waypoint 6/8 alcanzado
+[WARN] [1796122191.184608771] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122208.585419942] [mision_usv1]: Waypoint 7/8 alcanzado
+[WARN] [1796122218.607723428] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796122231.856336298] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796122231.859082139] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796122238.679699912] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796123268.379640602] [mision_usv1]: Enlace con la base RECUPERADO tras 1035 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796123275.029655360] [mision_usv1]: Misión recibida: 23 waypoints, radio de aceptación 3.0 m
+[INFO] [1796123275.108746826] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796123275.113350989] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796123285.135160452] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123285.948199921] [mision_usv1]: Waypoint 1/23 alcanzado
+[WARN] [1796123295.989146471] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123299.322916231] [mision_usv1]: Waypoint 2/23 alcanzado
+[INFO] [1796123308.941664557] [mision_usv1]: Waypoint 3/23 alcanzado
+[WARN] [1796123318.966930354] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123347.107822338] [mision_usv1]: Waypoint 4/23 alcanzado
+[WARN] [1796123357.121536850] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123375.320013344] [mision_usv1]: Waypoint 5/23 alcanzado
+[WARN] [1796123385.328230451] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123398.793105739] [mision_usv1]: Waypoint 6/23 alcanzado
+[WARN] [1796123408.815051692] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123435.122969281] [mision_usv1]: Waypoint 7/23 alcanzado
+[WARN] [1796123445.141049428] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123454.645860713] [mision_usv1]: Waypoint 8/23 alcanzado
+[WARN] [1796123464.652386704] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123482.047858047] [mision_usv1]: Waypoint 9/23 alcanzado
+[WARN] [1796123492.083714736] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123509.782835947] [mision_usv1]: Waypoint 10/23 alcanzado
+[WARN] [1796123519.805293858] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123536.307404460] [mision_usv1]: Waypoint 11/23 alcanzado
+[WARN] [1796123546.331735385] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123559.587291819] [mision_usv1]: Waypoint 12/23 alcanzado
+[WARN] [1796123569.634448611] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123588.658223248] [mision_usv1]: Waypoint 13/23 alcanzado
+[WARN] [1796123598.726082632] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123603.584835921] [mision_usv1]: Waypoint 14/23 alcanzado
+[WARN] [1796123613.628609833] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123623.561829769] [mision_usv1]: Waypoint 15/23 alcanzado
+[WARN] [1796123633.568123438] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123643.397523037] [mision_usv1]: Waypoint 16/23 alcanzado
+[WARN] [1796123653.426347357] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123661.628286678] [mision_usv1]: Waypoint 17/23 alcanzado
+[INFO] [1796123668.510704737] [mision_usv1]: Waypoint 18/23 alcanzado
+[WARN] [1796123678.536571547] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123691.087337717] [mision_usv1]: Waypoint 19/23 alcanzado
+[WARN] [1796123701.122266759] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123714.603810238] [mision_usv1]: Waypoint 20/23 alcanzado
+[WARN] [1796123724.650417506] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123727.893652449] [mision_usv1]: Waypoint 21/23 alcanzado
+[WARN] [1796123737.914816142] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123748.767182573] [mision_usv1]: Waypoint 22/23 alcanzado
+[WARN] [1796123758.795205012] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796123762.748751093] [mision_usv1]: Waypoint 23/23 alcanzado
+[INFO] [1796123762.922229986] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[ERROR] [1796123762.926061841] [mision_usv1.action_server]: Error raised in execute callback: Logger severity cannot be changed between calls.
+Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/action/server.py", line 360, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 336, in ejecutar
+    return self._ejecutar(gh)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 481, in _ejecutar
+    return self._terminar(gh, True, completados, desvios,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 346, in _terminar
+    (self.get_logger().info if exito else self.get_logger().warn)(f'Fin de la misión: {mensaje}')
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 343, in info
+    return self.log(message, LoggingSeverity.INFO, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/impl/rcutils_logger.py", line 313, in log
+    raise ValueError('Logger severity cannot be changed between calls.')
+ValueError: Logger severity cannot be changed between calls.
+[WARN] [1796123762.937950017] [mision_usv1.action_server]: Goal state not set, assuming aborted. Goal ID: [179  54  51   4 128  26  72 220 164 174   7 227  49  48  87  89]
+[WARN] [1796123947.722296938] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796124787.245583247] [mision_usv1]: Enlace con la base RECUPERADO tras 845 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796124793.988534982] [mision_usv1]: Misión recibida: 9 waypoints, radio de aceptación 3.0 m
+[INFO] [1796124794.062456131] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796124794.064318515] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796124804.088653978] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124807.332663099] [mision_usv1]: Waypoint 1/9 alcanzado
+[INFO] [1796124814.918127150] [mision_usv1]: Waypoint 2/9 alcanzado
+[WARN] [1796124824.931437811] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124829.590845004] [mision_usv1]: Waypoint 3/9 alcanzado
+[WARN] [1796124839.602277534] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124844.353099704] [mision_usv1]: Waypoint 4/9 alcanzado
+[WARN] [1796124854.365871552] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124859.232990975] [mision_usv1]: Waypoint 5/9 alcanzado
+[WARN] [1796124869.269299713] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124877.976026828] [mision_usv1]: Waypoint 6/9 alcanzado
+[WARN] [1796124888.008720268] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796124908.764045015] [mision_usv1]: Waypoint 7/9 alcanzado
+[INFO] [1796124916.847944506] [mision_usv1]: Waypoint 8/9 alcanzado
+[WARN] [1796124926.882400790] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[WARN] [1796124948.020775033] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (AUTO)
+[WARN] [1796124994.844056269] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene

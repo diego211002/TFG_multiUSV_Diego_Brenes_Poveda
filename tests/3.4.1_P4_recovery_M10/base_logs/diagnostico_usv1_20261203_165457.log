@@ -1,0 +1,25 @@
+==============================================================================
+DIAGNÓSTICO DEL USV1 — 2026-12-03 16:54:58
+==============================================================================
+== 1. DATOS DEL AUTOPILOTO (12 s) ==
+   [OK ] estado   /ap/status                                      1.8 Hz  modo MANUAL, desarmado
+   [OK ] gps      /ap/navsat                                      4.6 Hz  FIX, 37.411358, -6.003163
+   [OK ] ekf      /ap/geopose/filtered                           26.2 Hz  37.411358, -6.003164
+   [OK ] bateria  /ap/battery                                     2.8 Hz  7.62 V, 100 %
+   [OK ] imu      /ap/imu/experimental/data                     134.6 Hz  |a| = 9.84 m/s² (en reposo ≈ 9,8)
+   [OK ] reloj    /ap/time                                       77.1 Hz  2026-12-03 16:55:10 (hora del autopiloto)
+
+== 2. PARÁMETROS ==
+   [NO ] /ap/get_parameters no respondió en 8 s
+
+== 3. COMANDOS SENCILLOS (sin armar ni mover motores) ==
+   [OK ] MANUAL → HOLD: confirmado en 125 ms
+   [OK ] HOLD → MANUAL (vuelta al inicial): confirmado en 96 ms
+
+== 4. PREARM (qué impediría armar) ==
+   [OK ] PreArm superado: Vehicle is Armable
+
+== RESUMEN ==
+   Datos:      todos llegan
+   Parámetros: no legibles por ROS 2 (usar Mission Planner)
+   Comandos:   responde

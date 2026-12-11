@@ -1,0 +1,70 @@
+==============================================================================
+PRUEBA 1 (SECCIÓN 3.4.1): CICLO DE ARRANQUE Y RESPUESTA A COMANDOS (M1)
+==============================================================================
+Inicio:          2026-11-18 18:35:29
+Última escritura:2026-11-18 18:44:15
+Equipo base:     DESKTOP-472QV02
+Nota:            OFICIAL M1 USV2: banco interior, sin hélices, Pixhawk 2 por Ethernet + radio (Bullet 2), MAVROS en la base, apagado por <método>
+
+Vehículo:        USV2 (MAVROS)
+
+DEFINICIÓN DEL CICLO (opción A: reinicio del autopiloto)
+  1. Arranque USV2: apagado y encendido del Pixhawk 2 (MAVROS en marcha en la base).
+  2. Comunicación autopiloto - ROS 2, medida desde que el operador indica el encendido:
+     USV2: recepción de /usv2/mavros/state con connected=True y COMMAND_ACK del autopiloto a un
+     comando sin efecto (MAV_CMD_REQUEST_MESSAGE de SYS_STATUS), repetido cada 1 s (MAVLink + MAVROS).
+     Se registra también el tiempo hasta la conexión de MAVROS (t_telemetría).
+  3. Comando de prueba: HOLD, confirmado en el estado publicado por el vehículo
+     (máx. 5 s).
+  Falla de arranque si la comunicación no se recupera en 120 s.
+  Criterio de aceptación (Tabla 3.2 y Sección 3.4.1): tasa de éxito ≥ 90 % (ideal ≥ 95 %),
+  n = 50 ciclos en total, 25 por vehículo.
+  Sin armar el vehículo y sin hélices.
+
+1. RESULTADOS POR CICLO
+  Ciclo     Hora  USV2 t_com(s)  conf(ms)   res. 
+      1 18:35:31            6.9        20  ÉXITO 
+      2 18:35:52            6.6        20  ÉXITO 
+      3 18:36:13            7.3        40  ÉXITO 
+      4 18:36:33            6.4        30  ÉXITO 
+      5 18:36:54           12.7        40  ÉXITO 
+      6 18:37:27            8.1        18  ÉXITO 
+      7 18:37:49            9.1        40  ÉXITO 
+      8 18:38:11            6.9        20  ÉXITO 
+      9 18:38:31           13.7        21  ÉXITO 
+     10 18:38:57            7.8        24  ÉXITO 
+     11 18:39:16            7.8        22  ÉXITO 
+     12 18:39:38            8.2        20  ÉXITO 
+     13 18:39:57            8.1        11  ÉXITO 
+     14 18:40:15            8.7        22  ÉXITO 
+     15 18:40:33            9.0        38  ÉXITO 
+     16 18:40:51            8.1        20  ÉXITO 
+     17 18:41:08            8.5        18  ÉXITO 
+     18 18:41:31            8.2        27  ÉXITO 
+     19 18:41:53            8.2        33  ÉXITO 
+     20 18:42:15            8.2        24  ÉXITO 
+     21 18:42:35            8.2        20  ÉXITO 
+     22 18:42:55            7.6        18  ÉXITO 
+     23 18:43:13           13.4        20  ÉXITO 
+     24 18:43:37            8.2        18  ÉXITO 
+     25 18:43:55            8.0        20  ÉXITO 
+
+2. RESUMEN POR VEHÍCULO
+  USV2 (MAVROS): ciclos 25, éxitos 25, fallas 0, tasa de éxito 100.0 % -> cumple el ideal (≥95 %)
+    Tiempo hasta la primera telemetría [s]:  media 7.7  desv 0.7  mín 6.3  mediana 8.0  máx 8.6
+    Tiempo hasta comunicación con ROS 2 [s]: media 8.6  desv 1.9  mín 6.4  mediana 8.2  máx 13.7
+    Tiempo de confirmación del comando [ms]: media 24  desv 8  mín 11  mediana 20  máx 40
+    Modo tras el arranque: MANUAL
+
+3. RESULTADO GLOBAL
+  Ensayos: 25 (objetivo 25)   éxitos: 25   tasa de éxito: 100.0 %
+  M1: CUMPLE el valor marginal (≥90 %); cumple el valor ideal (≥95 %).
+  La tasa global de M1 se obtiene combinando este registro con el del otro vehículo (50 ensayos).
+
+Registro detallado: m1_usv2_20261118_193528.csv
+
+4. ENTORNO
+  Imagen base:  base_jazzy_ap sha256:b7f597ed5025adc5690
+  Ruta USV2:    192.168.1.0/24 dev eth0 scope link src 192.168.1.10 
+192.168.1.0/24 dev eth0 proto kernel scope link metric 281 
+  WSL kernel:   6.18.33.2-microsoft-standard-WSL2

@@ -1,0 +1,86 @@
+==============================================================================
+PRUEBA 1 (SECCIÓN 3.4.1): CICLO DE ARRANQUE Y RESPUESTA A COMANDOS (M1)
+==============================================================================
+Inicio:          2026-11-18 12:01:47
+Última escritura:2026-11-18 12:17:27
+Equipo base:     DESKTOP-472QV02
+Nota:            OFICIAL M1 USV1: banco interior, sin hélices, USB desconectado en la Jetson (~5 s), supervisor del agente v3, agente Micro-XRCE-DDS v2.4.3, Jetson Nano
+
+Vehículo:        USV1 (DDS)
+
+DEFINICIÓN DEL CICLO (opción A: reinicio del autopiloto)
+  1. Arranque USV1: desconexión y conexión del USB del Pixhawk 1 (agente Micro-XRCE-DDS en
+     marcha en la Jetson; el USB alimenta el Pixhawk 1).
+  2. Comunicación autopiloto - ROS 2, medida desde que el operador indica el encendido:
+     USV1: recepción de /ap/status y respuesta del servicio /ap/mode_switch a una consulta
+     de comprobación sin efecto (cambio al modo actual), repetida cada 1 s hasta que responde (DDS).
+     Se registra también el tiempo hasta la primera telemetría (t_telemetría).
+  3. Comando de prueba: HOLD, confirmado en el estado publicado por el vehículo
+     (máx. 5 s).
+  Falla de arranque si la comunicación no se recupera en 120 s.
+  Diagnóstico automático (USV1): si hay telemetría pero el servicio no responde en 10 s,
+  se llama al servicio desde un proceso nuevo (ros2 service call) y se recrea el cliente del nodo.
+  ÉXITO* = el servicio solo respondió tras recrear el cliente (no cuenta como éxito estricto).
+  Criterio de aceptación (Tabla 3.2 y Sección 3.4.1): tasa de éxito ≥ 90 % (ideal ≥ 95 %),
+  n = 50 ciclos en total, 25 por vehículo.
+  Sin armar el vehículo y sin hélices.
+
+1. RESULTADOS POR CICLO
+  Ciclo     Hora  USV1 t_com(s)  conf(ms)   res. 
+      1 12:01:48           16.7       114  ÉXITO 
+      2 12:02:15           12.4        35  ÉXITO 
+      3 12:02:42            9.4        71  ÉXITO 
+      4 12:03:06           15.9        59  ÉXITO 
+      5 12:03:39           15.0        61  ÉXITO 
+      6 12:04:08           11.4         -  FALLA 
+      7 12:04:37           14.3        74  ÉXITO 
+      8 12:05:10           17.8        52  ÉXITO 
+      9 12:05:43           12.4        96  ÉXITO 
+     10 12:06:14           16.9        53  ÉXITO 
+     11 12:06:50           82.8      1342 ÉXITO* 
+     12 12:08:31            7.9        27  ÉXITO 
+     13 12:08:55           12.0         -  FALLA 
+     14 12:09:30            8.5        55  ÉXITO 
+     15 12:09:52            9.8        90  ÉXITO 
+     16 12:10:18           13.4        48  ÉXITO 
+     17 12:10:48           93.2        99 ÉXITO* 
+     18 12:12:44            9.4        32  ÉXITO 
+     19 12:13:12            9.2       108  ÉXITO 
+     20 12:13:41           37.9        52 ÉXITO* 
+     21 12:14:38            9.0         -  FALLA 
+     22 12:15:06           34.1        26 ÉXITO* 
+     23 12:16:01            9.4        82  ÉXITO 
+     24 12:16:29            7.9        60  ÉXITO 
+     25 12:16:59            9.1        69  ÉXITO 
+
+2. RESUMEN POR VEHÍCULO
+  USV1 (DDS): ciclos 25, éxitos 18, fallas 7, tasa de éxito 72.0 % -> NO cumple (<90 %)
+    De las fallas, 4 se recuperaron recreando el cliente (ÉXITO*): tasa con esa mitigación 88.0 %
+    Diagnóstico con proceso nuevo: 0 de 4 casos respondió el servicio
+    Tiempo hasta la primera telemetría [s]:  media 11.7  desv 3.0  mín 7.9  mediana 11.3  máx 17.7
+    Tiempo hasta comunicación con ROS 2 [s]: media 19.8  desv 21.4  mín 7.9  mediana 12.4  máx 93.2
+    Tiempo de confirmación del comando [ms]: media 123  desv 267  mín 26  mediana 61  máx 1342
+    Modo tras el arranque: MANUAL
+    Falla en el ciclo 6: comando no confirmado en 5 s
+    Falla en el ciclo 11: el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde
+    Falla en el ciclo 13: comando no confirmado en 5 s
+    Falla en el ciclo 17: el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde
+    Falla en el ciclo 20: el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde
+    Falla en el ciclo 21: sin respuesta del servicio
+    Falla en el ciclo 22: el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde
+
+3. RESULTADO GLOBAL
+  Ensayos: 25 (objetivo 25)   éxitos: 18   tasa de éxito: 72.0 %
+  M1: NO CUMPLE el valor marginal (≥90 %); no cumple el valor ideal (≥95 %).
+  La tasa global de M1 se obtiene combinando este registro con el del otro vehículo (50 ensayos).
+
+Registro detallado: m1_usv1_20261118_130146.csv
+
+4. ENTORNO
+  Imagen base:  base_jazzy_ap sha256:b7f597ed5025adc5690
+  Ruta USV2:    192.168.1.0/24 dev eth0 scope link src 192.168.1.10 
+192.168.1.0/24 dev eth0 proto kernel scope link metric 281 
+  WSL kernel:   6.18.33.2-microsoft-standard-WSL2
+
+
+Se toma en cuenta un 88% de la prueba como exito. 

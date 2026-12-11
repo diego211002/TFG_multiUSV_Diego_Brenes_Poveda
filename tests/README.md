@@ -2,6 +2,8 @@
 
 One folder per test of Section 3.4 of the thesis. Results are reported in Chapter 6.
 
+The images and videos of the camera sessions (`camera/` folders) are not stored in git because of their size; they are on [Google Drive](https://drive.google.com/drive/folders/1DNkKxq_EGXwWeSH2zebhGAa2oxsYjBRR?usp=sharing), in the same folder structure.
+
 | Folder | Test | Metrics | Report section |
 |---|---|---|---|
 | `3.4.1_P1_startup_M1` | Start-up cycle and command response (25 cycles per vehicle, bench) | M1 | 6.2.1 |

@@ -1,0 +1,70 @@
+[INFO] [1796313187.714443320] [mision_usv1]: mision_usv1 iniciado: comprobando los servicios de ArduPilot...
+[INFO] [1796313190.633151593] [mision_usv1]: Servicios de ArduPilot listos (3.0 s, modo MANUAL). Esperando misiones en /usv1/mision
+[INFO] [1796313381.306175461] [mision_usv1]: Presencia del coordinador recibida: vigilancia del enlace ACTIVA (HOLD a 5 s, RTL a 30 s)
+[WARN] [1796313449.370929743] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796313641.179555065] [mision_usv1]: Enlace con la base RECUPERADO tras 197 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796313647.352401275] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796313647.425921022] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796313647.428179645] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796313657.446930257] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[WARN] [1796313859.870906110] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (AUTO)
+[WARN] [1796313867.037592312] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador con el USV1 en AUTO -> HOLD
+[INFO] [1796313867.119595323] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796313867.122880571] [mision_usv1]: VIGILANCIA: HOLD aplicado (5.2 s desde la última presencia). RTL a los 30 s si no vuelve el enlace
+[WARN] [1796313891.968463302] [mision_usv1]: VIGILANCIA: el modo ha cambiado a MANUAL (operador o autopiloto): no se aplica RTL
+[INFO] [1796313894.380080774] [mision_usv1]: Enlace con la base RECUPERADO tras 32 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796313901.240650720] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796313901.314014616] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796313901.316678261] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796313905.873395793] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (AUTO)
+[WARN] [1796313912.829064761] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador con el USV1 en AUTO -> HOLD
+[INFO] [1796313912.902176187] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796313912.904465467] [mision_usv1]: VIGILANCIA: HOLD aplicado (5.2 s desde la última presencia). RTL a los 30 s si no vuelve el enlace
+[WARN] [1796313937.771356813] [mision_usv1]: VIGILANCIA: el modo ha cambiado a MANUAL (operador o autopiloto): no se aplica RTL
+[INFO] [1796313956.999628607] [mision_usv1]: Enlace con la base RECUPERADO tras 49 s. El USV1 queda en MANUAL: la reanudación no es automática
+[INFO] [1796313963.300080450] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796313963.325854790] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796313963.328111336] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796313973.359287327] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796313975.350578698] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796313975.353014496] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796313982.256045394] [mision_usv1]: VIGILANCIA: 5.0 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796314074.445151357] [mision_usv1]: Enlace con la base RECUPERADO tras 97 s. El USV1 queda en AUTO: la reanudación no es automática
+[INFO] [1796314081.329119880] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796314081.404849233] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796314081.406513424] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796314085.556552878] [mision_usv1]: Fin de la misión: modo cambiado desde fuera de la misión (MANUAL)
+[WARN] [1796314092.680873374] [mision_usv1]: VIGILANCIA: 5.2 s sin presencia del coordinador; el USV1 está en MANUAL: no se interviene
+[INFO] [1796314128.760796445] [mision_usv1]: Enlace con la base RECUPERADO tras 41 s. El USV1 queda en AUTO: la reanudación no es automática
+[INFO] [1796314136.379826855] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796314136.502635095] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796314136.504565902] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796314146.538836595] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[INFO] [1796314147.066045195] [mision_usv1]: HOLD confirmado en /ap/status (intento 1)
+[WARN] [1796314147.068276576] [mision_usv1]: Fin de la misión: misión cancelada
+[WARN] [1796314153.817962014] [mision_usv1]: VIGILANCIA: 5.1 s sin presencia del coordinador; el USV1 está en HOLD: no se interviene
+[INFO] [1796314208.525134355] [mision_usv1]: Enlace con la base RECUPERADO tras 60 s. El USV1 queda en HOLD: la reanudación no es automática
+[INFO] [1796314215.459125128] [mision_usv1]: Misión recibida: 5 waypoints, radio de aceptación 4.0 m
+[INFO] [1796314215.533240100] [mision_usv1]: GUIDED confirmado en /ap/status (intento 1)
+[INFO] [1796314215.535328753] [mision_usv1]: El USV1 ya estaba armado (lo armó el coordinador): se continúa
+[WARN] [1796314225.559219672] [mision_usv1]: El autopiloto no confirma el objetivo en /ap/goal_lla tras 10 s (se sigue enviando)
+[ERROR] [1796314230.561604202] [mision_usv1.action_server]: Error raised in execute callback: Failed to publish feedback with an action server: feedback publisher is invalid, at ./src/rcl_action/action_server.c:1004
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+Traceback (most recent call last):
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/action/server.py", line 360, in _execute_goal
+    execute_result = await await_or_execute(execute_callback, goal_handle)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/executors.py", line 115, in await_or_execute
+    return callback(*args)
+           ^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 336, in ejecutar
+    return self._ejecutar(gh)
+           ^^^^^^^^^^^^^^^^^^
+  File "/root/usv1_shared/mision_usv1.py", line 460, in _ejecutar
+    gh.publish_feedback(fb)
+  File "/opt/ros/jazzy/lib/python3.12/site-packages/rclpy/action/server.py", line 157, in publish_feedback
+    self._action_server._handle.publish_feedback(feedback_message)
+rclpy._rclpy_pybind11.RCLError: Failed to publish feedback with an action server: feedback publisher is invalid, at ./src/rcl_action/action_server.c:1004
+[WARN] [1796314230.677676280] [mision_usv1.action_server]: Goal state not set, assuming aborted. Goal ID: [248 121  65 167 176 137  79 103 170 160  91  74  47 154 221  44]
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423
+The following exception was never retrieved: Failed get goal status array: feedback publisher is invalid, at ./src/rcl_action/action_server.c:1004

@@ -1,0 +1,2 @@
+[INFO] [1796124960.959882095] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796124962.100277660] [camara_usv1]: Nombre de la misión recibido de la base: p2_espiral

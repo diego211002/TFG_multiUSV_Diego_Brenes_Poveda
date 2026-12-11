@@ -1,0 +1,34 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-03-15-54-58-160086-diego-desktop-198
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [launch.user]: 🚀 Launching as Normal ROS Node
+[INFO] [realsense2_camera_node-1]: process started with pid [241]
+[realsense2_camera_node-1] [0m[INFO] [1796309699.034265993] [camera.camera]: RealSense ROS v4.59.1[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.034558651] [camera.camera]: Built with LibRealSense v2.59.1[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.034631933] [camera.camera]: Running with LibRealSense v2.59.1[0m
+[realsense2_camera_node-1]  03/12 15:54:59,036 WARNING [547784286208] (context.cpp:42) No valid configuration file found at : /root/.realsense-config.json loading defaults
+[realsense2_camera_node-1] [0m[INFO] [1796309699.110723006] [camera.camera]: Device with serial number 146222250662 was found.
+[realsense2_camera_node-1] [0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.110843163] [camera.camera]: Device with physical ID /sys/devices/70090000.xusb/usb2/2-1/2-1.3/2-1.3:1.0/video4linux/video0 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.110984518] [camera.camera]: Device with name RealSense D455 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.111715094] [camera.camera]: Device with port number 2-1.3 was found.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.112076867] [camera.camera]: Device USB type: 3.2[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.112146242] [camera.camera]: Starting device RealSense D455 (Product ID: 0x0B5C)[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.112350930] [camera.camera]: getParameters...[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113606509] [camera.camera]: JSON file is not provided[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113677759] [camera.camera]: Device Name: RealSense D455[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113724426] [camera.camera]: Device Serial No: 146222250662[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113763176] [camera.camera]: Device physical port: /sys/devices/70090000.xusb/usb2/2-1/2-1.3/2-1.3:1.0/video4linux/video0[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113815260] [camera.camera]: Device FW version: 5.12.7.150[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113851510] [camera.camera]: Device Product ID: 0x0B5C[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.113885000] [camera.camera]: Sync Mode: Off[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.156246285] [camera.camera]: Set ROS param depth_module.depth_profile to default: 848x480x30[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.157838167] [camera.camera]: Set ROS param depth_module.infra_profile to default: 848x480x30[0m
+[realsense2_camera_node-1] [33m[WARN] [1796309699.162686887] [camera.camera]: Could not set param: rgb_camera.power_line_frequency with 3 Range: [0, 2]: parameter 'rgb_camera.power_line_frequency' could not be set: Parameter {rgb_camera.power_line_frequency} doesn't comply with integer range.[0m
+[realsense2_camera_node-1] [33m[WARN] [1796309699.176837837] [camera.camera]: re-enable the stream for the change to take effect.[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.179270035] [camera.camera]: Set ROS param gyro_fps to default: 200[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.179489828] [camera.camera]: Set ROS param accel_fps to default: 63[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.190822275] [camera.camera]: Stopping Sensor: RGB Camera[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.215711711] [camera.camera]: Starting Sensor: RGB Camera[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.227450983] [camera.camera]: Open profile: stream_type: Color(0), Format: RGB8, Width: 1280, Height: 720, FPS: 15[0m
+[realsense2_camera_node-1] [0m[INFO] [1796309699.250309159] [camera.camera]: RealSense Node Is Up![0m
+[realsense2_camera_node-1] [33m[WARN] [1796309699.756809733] [camera.camera]: Frame metadata isn't available! (frame_timestamp_domain = RS2_TIMESTAMP_DOMAIN_SYSTEM_TIME)[0m

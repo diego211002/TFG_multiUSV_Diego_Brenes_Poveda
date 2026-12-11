@@ -1,0 +1,26 @@
+ciclo,vehiculo,hora,t_telemetria_s,t_comunicacion_s,modo_tras_arranque,t_servicio_ms,servicio_ok,t_confirmacion_ms,resultado,detalle,diag_proceso_nuevo,cliente_recreado
+1,USV1,12:01:48,16.7,16.72,MANUAL,21.0,True,114.4,EXITO,,,False
+2,USV1,12:02:15,12.37,12.4,MANUAL,23.1,True,35.2,EXITO,,,False
+3,USV1,12:02:42,9.39,9.4,MANUAL,17.7,True,70.9,EXITO,,,False
+4,USV1,12:03:06,15.89,15.91,MANUAL,12.5,True,59.4,EXITO,,,False
+5,USV1,12:03:39,14.98,14.99,MANUAL,13.1,True,61.4,EXITO,,,False
+6,USV1,12:04:08,11.32,11.36,MANUAL,14.8,True,,FALLA,comando no confirmado en 5 s,,False
+7,USV1,12:04:37,14.27,14.3,MANUAL,13.2,True,73.6,EXITO,,,False
+8,USV1,12:05:10,17.72,17.75,MANUAL,13.3,True,51.7,EXITO,,,False
+9,USV1,12:05:43,12.34,12.36,MANUAL,18.2,True,96.4,EXITO,,,False
+10,USV1,12:06:14,16.87,16.89,MANUAL,12.4,True,53.2,EXITO,,,False
+11,USV1,12:06:50,9.88,82.76,MANUAL,,,1341.7,EXITO_CLIENTE_RECREADO,el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde,no responde,True
+12,USV1,12:08:31,7.89,7.91,MANUAL,21.9,True,27.4,EXITO,,,False
+13,USV1,12:08:55,11.93,11.96,MANUAL,15.5,True,,FALLA,comando no confirmado en 5 s,,False
+14,USV1,12:09:30,8.45,8.47,MANUAL,22.5,True,54.8,EXITO,,,False
+15,USV1,12:09:52,9.78,9.8,MANUAL,18.8,True,89.7,EXITO,,,False
+16,USV1,12:10:18,13.34,13.38,MANUAL,18.4,True,47.7,EXITO,,,False
+17,USV1,12:10:48,13.77,93.19,MANUAL,17.8,True,99.1,EXITO_CLIENTE_RECREADO,el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde,no responde,True
+18,USV1,12:12:44,9.34,9.36,MANUAL,21.2,True,32.4,EXITO,,,False
+19,USV1,12:13:12,9.18,9.21,MANUAL,22.5,True,108.2,EXITO,,,False
+20,USV1,12:13:41,12.58,37.89,MANUAL,16.9,True,52.0,EXITO_CLIENTE_RECREADO,el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde,no responde,True
+21,USV1,12:14:38,9.0,9.03,MANUAL,,,,FALLA,sin respuesta del servicio,,False
+22,USV1,12:15:06,8.77,34.06,MANUAL,19.7,True,25.9,EXITO_CLIENTE_RECREADO,el servicio solo respondió tras recrear el cliente; proceso nuevo: no responde,no responde,True
+23,USV1,12:16:01,9.42,9.43,MANUAL,16.8,True,82.5,EXITO,,,False
+24,USV1,12:16:29,7.89,7.92,MANUAL,13.1,True,59.8,EXITO,,,False
+25,USV1,12:16:59,9.03,9.05,MANUAL,12.8,True,69.1,EXITO,,,False

@@ -1,0 +1,1037 @@
+[INFO] [launch]: All log files can be found below /root/.ros/log/2026-12-03-14-56-04-476145-DESKTOP-472QV02-161
+[INFO] [launch]: Default logging verbosity is set to INFO
+[INFO] [mavros_node-1]: process started with pid [176]
+[mavros_node-1] [INFO] [1796309764.858455039] [usv2.mavros_node]: Starting mavros_node container
+[mavros_node-1] [INFO] [1796309764.858539620] [usv2.mavros_node]: FCU URL: udp://0.0.0.0:14550@
+[mavros_node-1] [INFO] [1796309764.858547557] [usv2.mavros_node]: GCS URL: 
+[mavros_node-1] [INFO] [1796309764.858550780] [usv2.mavros_node]: UAS Prefix: /uas2
+[mavros_node-1] [INFO] [1796309764.858553780] [usv2.mavros_node]: Starting mavros router node
+[mavros_node-1] [INFO] [1796309764.872730090] [usv2.mavros_router]: Built-in SIMD instructions: SSE, SSE2
+[mavros_node-1] [INFO] [1796309764.872794110] [usv2.mavros_router]: Built-in MAVLink package version: 2026.9.9
+[mavros_node-1] [INFO] [1796309764.872804597] [usv2.mavros_router]: Known MAVLink dialects: common ardupilotmega ASLUAV AVSSUAS all csAirLink cubepilot development icarous loweheiser marsh paparazzi standard stemstudios storm32 uAvionix
+[mavros_node-1] [INFO] [1796309764.872808526] [usv2.mavros_router]: MAVROS Router started
+[mavros_node-1] [INFO] [1796309764.873023517] [usv2.mavros_node]: Starting mavros uas node
+[mavros_node-1] [INFO] [1796309764.918014999] [usv2.mavros_router]: Requested to add endpoint: type: 0, url: udp://0.0.0.0:14550@
+[mavros_node-1] [INFO] [1796309764.918084656] [usv2.mavros_router]: Endpoint link[1000] created
+[mavros_node-1] [INFO] [1796309764.920614959] [usv2.mavros_router]: link[1000] opened successfully
+[mavros_node-1] [INFO] [1796309764.920705668] [usv2.mavros_router]: Requested to add endpoint: type: 2, url: /uas2
+[mavros_node-1] [INFO] [1796309764.920728924] [usv2.mavros_router]: Endpoint link[1001] created
+[mavros_node-1] [INFO] [1796309764.925826362] [usv2.mavros_router]: link[1001] opened successfully
+[mavros_node-1] [WARN] [1796309764.927912538] [usv2.mavros]: plugin_denylist pattern 'image_pub' does not match any declared plugin
+[mavros_node-1] [WARN] [1796309764.927993676] [usv2.mavros]: plugin_denylist pattern 'vision_speed_estimate' does not match any declared plugin
+[mavros_node-1] [INFO] [1796309764.928014569] [usv2.mavros]: Plugin actuator_control ignored
+[mavros_node-1] [INFO] [1796309764.927926831] [usv2.mavros]: UAS Executor started, threads: 4
+[mavros_node-1] [INFO] [1796309764.965053267] [usv2.mavros]: Plugin adsb created
+[mavros_node-1] [INFO] [1796309764.965119951] [usv2.mavros]: Plugin adsb initialized
+[mavros_node-1] [INFO] [1796309764.965130758] [usv2.mavros]: Plugin altitude ignored
+[mavros_node-1] [INFO] [1796309764.971743976] [usv2.mavros]: Plugin cam_imu_sync created
+[mavros_node-1] [INFO] [1796309764.971813528] [usv2.mavros]: Plugin cam_imu_sync initialized
+[mavros_node-1] [INFO] [1796309764.977723293] [usv2.mavros]: Plugin camera created
+[mavros_node-1] [INFO] [1796309764.977802766] [usv2.mavros]: Plugin camera initialized
+[mavros_node-1] [INFO] [1796309764.983775209] [usv2.mavros]: Plugin cellular_status created
+[mavros_node-1] [INFO] [1796309764.983835905] [usv2.mavros]: Plugin cellular_status initialized
+[mavros_node-1] [INFO] [1796309765.012546708] [usv2.mavros]: Plugin command created
+[mavros_node-1] [INFO] [1796309765.012620172] [usv2.mavros]: Plugin command initialized
+[mavros_node-1] [INFO] [1796309765.019167972] [usv2.mavros]: Plugin companion_process_status created
+[mavros_node-1] [INFO] [1796309765.019230764] [usv2.mavros]: Plugin companion_process_status initialized
+[mavros_node-1] [INFO] [1796309765.019255640] [usv2.mavros]: Plugin debug_value ignored
+[mavros_node-1] [INFO] [1796309765.027070359] [usv2.mavros.distance_sensor]: DS: rangefinder_pub: Loading config: id: 0
+[mavros_node-1] frame_id: lidar
+[mavros_node-1] field_of_view: 0.0
+[mavros_node-1] send_tf: false
+[mavros_node-1] sensor_position: {x: 0.0, y: 0.0, z: -0.1}
+[mavros_node-1] [INFO] [1796309765.030300858] [usv2.mavros.distance_sensor]: DS: rangefinder_sub: Loading config: subscriber: true
+[mavros_node-1] id: 1
+[mavros_node-1] orientation: PITCH_270
+[mavros_node-1] [INFO] [1796309765.030864793] [usv2.mavros]: Plugin distance_sensor created
+[mavros_node-1] [INFO] [1796309765.030910327] [usv2.mavros]: Plugin distance_sensor initialized
+[mavros_node-1] [INFO] [1796309765.040203982] [usv2.mavros]: Plugin esc_status created
+[mavros_node-1] [INFO] [1796309765.040276746] [usv2.mavros]: Plugin esc_status initialized
+[mavros_node-1] [INFO] [1796309765.050981478] [usv2.mavros]: Plugin esc_telemetry created
+[mavros_node-1] [INFO] [1796309765.051054376] [usv2.mavros]: Plugin esc_telemetry initialized
+[mavros_node-1] [INFO] [1796309765.061968102] [usv2.mavros]: Plugin fake_gps created
+[mavros_node-1] [INFO] [1796309765.062021083] [usv2.mavros]: Plugin fake_gps initialized
+[mavros_node-1] [INFO] [1796309765.062028712] [usv2.mavros]: Plugin ftp ignored
+[mavros_node-1] [INFO] [1796309765.072552133] [usv2.mavros]: Plugin geofence created
+[mavros_node-1] [INFO] [1796309765.072631442] [usv2.mavros]: Plugin geofence initialized
+[mavros_node-1] [INFO] [1796309765.088565121] [usv2.mavros]: Plugin gimbal_control created
+[mavros_node-1] [INFO] [1796309765.088680578] [usv2.mavros]: Plugin gimbal_control initialized
+[mavros_node-1] [INFO] [1796309765.107214651] [usv2.mavros]: Plugin global_position created
+[mavros_node-1] [INFO] [1796309765.107320004] [usv2.mavros]: Plugin global_position initialized
+[mavros_node-1] [INFO] [1796309765.117693271] [usv2.mavros]: Plugin gps_input created
+[mavros_node-1] [INFO] [1796309765.117744704] [usv2.mavros]: Plugin gps_input initialized
+[mavros_node-1] [INFO] [1796309765.129471071] [usv2.mavros]: Plugin gps_rtk created
+[mavros_node-1] [INFO] [1796309765.129542180] [usv2.mavros]: Plugin gps_rtk initialized
+[mavros_node-1] [INFO] [1796309765.139842205] [usv2.mavros]: Plugin gps_status created
+[mavros_node-1] [INFO] [1796309765.139995781] [usv2.mavros]: Plugin gps_status initialized
+[mavros_node-1] [INFO] [1796309765.150935595] [usv2.mavros]: Plugin guided_target created
+[mavros_node-1] [INFO] [1796309765.151001837] [usv2.mavros]: Plugin guided_target initialized
+[mavros_node-1] [INFO] [1796309765.151009949] [usv2.mavros]: Plugin hil ignored
+[mavros_node-1] [INFO] [1796309765.165004506] [usv2.mavros]: Plugin home_position created
+[mavros_node-1] [INFO] [1796309765.165073083] [usv2.mavros]: Plugin home_position initialized
+[mavros_node-1] [INFO] [1796309765.179821116] [usv2.mavros]: Plugin imu created
+[mavros_node-1] [INFO] [1796309765.179899631] [usv2.mavros]: Plugin imu initialized
+[mavros_node-1] [INFO] [1796309765.193592072] [usv2.mavros]: Plugin landing_target created
+[mavros_node-1] [INFO] [1796309765.193660991] [usv2.mavros]: Plugin landing_target initialized
+[mavros_node-1] [INFO] [1796309765.210398383] [usv2.mavros]: Plugin local_position created
+[mavros_node-1] [INFO] [1796309765.210472867] [usv2.mavros]: Plugin local_position initialized
+[mavros_node-1] [INFO] [1796309765.227242692] [usv2.mavros]: Plugin log_transfer created
+[mavros_node-1] [INFO] [1796309765.227338525] [usv2.mavros]: Plugin log_transfer initialized
+[mavros_node-1] [INFO] [1796309765.278244941] [usv2.mavros]: Plugin mag_calibration_status created
+[mavros_node-1] [INFO] [1796309765.278340789] [usv2.mavros]: Plugin mag_calibration_status initialized
+[mavros_node-1] [INFO] [1796309765.331115844] [usv2.mavros]: Plugin manual_control created
+[mavros_node-1] [INFO] [1796309765.331195325] [usv2.mavros]: Plugin manual_control initialized
+[mavros_node-1] [INFO] [1796309765.357285254] [usv2.mavros]: Plugin mocap_pose_estimate created
+[mavros_node-1] [INFO] [1796309765.357434455] [usv2.mavros]: Plugin mocap_pose_estimate initialized
+[mavros_node-1] [INFO] [1796309765.387098313] [usv2.mavros]: Plugin mount_control created
+[mavros_node-1] [INFO] [1796309765.387184295] [usv2.mavros]: Plugin mount_control initialized
+[mavros_node-1] [INFO] [1796309765.414185593] [usv2.mavros]: Plugin nav_controller_output created
+[mavros_node-1] [INFO] [1796309765.414258012] [usv2.mavros]: Plugin nav_controller_output initialized
+[mavros_node-1] [INFO] [1796309765.440858366] [usv2.mavros]: Plugin obstacle_distance created
+[mavros_node-1] [INFO] [1796309765.440913943] [usv2.mavros]: Plugin obstacle_distance initialized
+[mavros_node-1] [INFO] [1796309765.472689000] [usv2.mavros]: Plugin obstacle_distance_3d created
+[mavros_node-1] [INFO] [1796309765.472754479] [usv2.mavros]: Plugin obstacle_distance_3d initialized
+[mavros_node-1] [INFO] [1796309765.506470685] [usv2.mavros]: Plugin odometry created
+[mavros_node-1] [INFO] [1796309765.506564492] [usv2.mavros]: Plugin odometry initialized
+[mavros_node-1] [INFO] [1796309765.539898241] [usv2.mavros]: Plugin onboard_computer_status created
+[mavros_node-1] [INFO] [1796309765.539963665] [usv2.mavros]: Plugin onboard_computer_status initialized
+[mavros_node-1] [INFO] [1796309765.580446086] [usv2.mavros]: Plugin open_drone_id created
+[mavros_node-1] [INFO] [1796309765.580529845] [usv2.mavros]: Plugin open_drone_id initialized
+[mavros_node-1] [INFO] [1796309765.621840260] [usv2.mavros]: Plugin optical_flow created
+[mavros_node-1] [INFO] [1796309765.621933241] [usv2.mavros]: Plugin optical_flow initialized
+[mavros_node-1] [INFO] [1796309765.656898003] [usv2.mavros]: Plugin param created
+[mavros_node-1] [INFO] [1796309765.656979926] [usv2.mavros]: Plugin param initialized
+[mavros_node-1] [INFO] [1796309765.691269807] [usv2.mavros]: Plugin play_tune created
+[mavros_node-1] [INFO] [1796309765.691341960] [usv2.mavros]: Plugin play_tune initialized
+[mavros_node-1] [INFO] [1796309765.691355400] [usv2.mavros]: Plugin px4flow ignored
+[mavros_node-1] [INFO] [1796309765.723728925] [usv2.mavros_router]: link[1000] detected remote address 2.1
+[mavros_node-1] [INFO] [1796309765.737148617] [usv2.mavros]: Plugin rallypoint created
+[mavros_node-1] [INFO] [1796309765.737264552] [usv2.mavros]: Plugin rallypoint initialized
+[mavros_node-1] [INFO] [1796309765.776512023] [usv2.mavros]: Plugin rangefinder created
+[mavros_node-1] [INFO] [1796309765.776606481] [usv2.mavros]: Plugin rangefinder initialized
+[mavros_node-1] [INFO] [1796309765.818691487] [usv2.mavros]: Plugin rc_io created
+[mavros_node-1] [INFO] [1796309765.818851729] [usv2.mavros]: Plugin rc_io initialized
+[mavros_node-1] [INFO] [1796309765.859578007] [usv2.mavros]: Plugin setpoint_accel created
+[mavros_node-1] [INFO] [1796309765.859657755] [usv2.mavros]: Plugin setpoint_accel initialized
+[mavros_node-1] [INFO] [1796309765.907737920] [usv2.mavros]: Plugin setpoint_attitude created
+[mavros_node-1] [INFO] [1796309765.907809261] [usv2.mavros]: Plugin setpoint_attitude initialized
+[mavros_node-1] [INFO] [1796309765.958640775] [usv2.mavros]: Plugin setpoint_position created
+[mavros_node-1] [INFO] [1796309765.958741081] [usv2.mavros]: Plugin setpoint_position initialized
+[mavros_node-1] [INFO] [1796309766.007729019] [usv2.mavros]: Plugin setpoint_raw created
+[mavros_node-1] [INFO] [1796309766.007838812] [usv2.mavros]: Plugin setpoint_raw initialized
+[mavros_node-1] [INFO] [1796309766.055642620] [usv2.mavros]: Plugin setpoint_trajectory created
+[mavros_node-1] [INFO] [1796309766.055734972] [usv2.mavros]: Plugin setpoint_trajectory initialized
+[mavros_node-1] [INFO] [1796309766.093660988] [usv2.mavros]: Plugin setpoint_velocity created
+[mavros_node-1] [INFO] [1796309766.093729956] [usv2.mavros]: Plugin setpoint_velocity initialized
+[mavros_node-1] [INFO] [1796309766.141079408] [usv2.mavros]: Plugin sim_state created
+[mavros_node-1] [INFO] [1796309766.141161895] [usv2.mavros]: Plugin sim_state initialized
+[mavros_node-1] [INFO] [1796309766.206725144] [usv2.mavros]: Plugin sys_status created
+[mavros_node-1] [INFO] [1796309766.206829696] [usv2.mavros]: Plugin sys_status initialized
+[mavros_node-1] [INFO] [1796309766.247089376] [usv2.mavros.time]: TM: Timesync mode: MAVLINK
+[mavros_node-1] [INFO] [1796309766.254050532] [usv2.mavros]: Plugin sys_time created
+[mavros_node-1] [INFO] [1796309766.254115827] [usv2.mavros]: Plugin sys_time initialized
+[mavros_node-1] [INFO] [1796309766.298692555] [usv2.mavros]: Plugin tdr_radio created
+[mavros_node-1] [INFO] [1796309766.298765069] [usv2.mavros]: Plugin tdr_radio initialized
+[mavros_node-1] [INFO] [1796309766.348763096] [usv2.mavros]: Plugin terrain created
+[mavros_node-1] [INFO] [1796309766.348861868] [usv2.mavros]: Plugin terrain initialized
+[mavros_node-1] [INFO] [1796309766.398656816] [usv2.mavros]: Plugin trajectory created
+[mavros_node-1] [INFO] [1796309766.398789274] [usv2.mavros]: Plugin trajectory initialized
+[mavros_node-1] [INFO] [1796309766.446483248] [usv2.mavros]: Plugin tunnel created
+[mavros_node-1] [INFO] [1796309766.446561633] [usv2.mavros]: Plugin tunnel initialized
+[mavros_node-1] [INFO] [1796309766.490332894] [usv2.mavros]: Plugin vfr_hud created
+[mavros_node-1] [INFO] [1796309766.490413312] [usv2.mavros]: Plugin vfr_hud initialized
+[mavros_node-1] [INFO] [1796309766.490423860] [usv2.mavros]: Plugin vibration ignored
+[mavros_node-1] [INFO] [1796309766.581044596] [usv2.mavros]: Plugin vision_pose created
+[mavros_node-1] [INFO] [1796309766.581116747] [usv2.mavros]: Plugin vision_pose initialized
+[mavros_node-1] [INFO] [1796309766.650639090] [usv2.mavros]: Plugin vision_speed created
+[mavros_node-1] [INFO] [1796309766.650734020] [usv2.mavros]: Plugin vision_speed initialized
+[mavros_node-1] [INFO] [1796309766.716128702] [usv2.mavros]: Plugin waypoint created
+[mavros_node-1] [INFO] [1796309766.716266904] [usv2.mavros]: Plugin waypoint initialized
+[mavros_node-1] [INFO] [1796309766.716279368] [usv2.mavros]: Plugin wheel_odometry ignored
+[mavros_node-1] [INFO] [1796309766.764201628] [usv2.mavros]: Plugin wind_estimation created
+[mavros_node-1] [INFO] [1796309766.764284238] [usv2.mavros]: Plugin wind_estimation initialized
+[mavros_node-1] [INFO] [1796309766.770114549] [usv2.mavros]: Built-in SIMD instructions: SSE, SSE2
+[mavros_node-1] [INFO] [1796309766.770182085] [usv2.mavros]: Built-in MAVLink package version: 2026.9.9
+[mavros_node-1] [INFO] [1796309766.770187380] [usv2.mavros]: Known MAVLink dialects: common ardupilotmega ASLUAV AVSSUAS all csAirLink cubepilot development icarous loweheiser marsh paparazzi standard stemstudios storm32 uAvionix
+[mavros_node-1] [INFO] [1796309766.770191909] [usv2.mavros]: MAVROS UAS via /uas2 started. MY ID 2.191, TARGET ID 2.1
+[mavros_node-1] [INFO] [1796309766.848479570] [usv2.mavros_router]: link[1001] detected remote address 2.191
+[mavros_node-1] [WARN] [1796309767.291945175] [usv2.mavros.cmd]: CMD: Unexpected command 512, result 0
+[mavros_node-1] [INFO] [1796309767.292143308] [usv2.mavros.geofence]: GF: Using MISSION_ITEM_INT
+[mavros_node-1] [INFO] [1796309767.292197749] [usv2.mavros.rallypoint]: RP: Using MISSION_ITEM_INT
+[mavros_node-1] [INFO] [1796309767.292206736] [usv2.mavros.mission]: WP: Using MISSION_ITEM_INT
+[mavros_node-1] [INFO] [1796309767.292212612] [usv2.mavros.sys]: VER: 2.1: Capabilities         0x000000000000f1ef
+[mavros_node-1] [INFO] [1796309767.292219473] [usv2.mavros.sys]: VER: 2.1: Flight software:     040702ff (3736353337376266)
+[mavros_node-1] [INFO] [1796309767.292237945] [usv2.mavros.sys]: VER: 2.1: Middleware software: 00000000 (0000000000000000)
+[mavros_node-1] [INFO] [1796309767.292241807] [usv2.mavros.sys]: VER: 2.1: OS software:         00000000 (6633383933303164)
+[mavros_node-1] [INFO] [1796309767.292244873] [usv2.mavros.sys]: VER: 2.1: Board hardware:      00350000
+[mavros_node-1] [INFO] [1796309767.292247888] [usv2.mavros.sys]: VER: 2.1: VID/PID:             1209:5740
+[mavros_node-1] [INFO] [1796309767.292251435] [usv2.mavros.sys]: VER: 2.1: UID:                 0000000000000000
+[mavros_node-1] [INFO] [1796309767.791735255] [usv2.mavros]: CON: Got HEARTBEAT, connected. FCU: ArduPilot
+[mavros_node-1] [INFO] [1796309767.792059415] [usv2.mavros.mission]: WP: detected enable_partial_push: 1
+[mavros_node-1] [INFO] [1796309767.792797989] [usv2.mavros.rc]: RC_CHANNELS message detected!
+[mavros_node-1] [INFO] [1796309767.802704631] [usv2.mavros.imu]: IMU: Raw IMU message used.
+[mavros_node-1] [WARN] [1796309768.453479674] [usv2.mavros.time]: TM: RTT too high for timesync: 204.59 ms.
+[mavros_usv2.sh] MAVROS conectado (1.6 s)
+[mavros_node-1] [WARN] [1796309769.920964918] [usv2.mavros.time]: TM: RTT too high for timesync: 272.20 ms.
+[mavros_usv2.sh] Autopiloto aceptando comandos (COMMAND_ACK recibido)
+[mavros_node-1] [WARN] [1796309770.017499601] [usv2.mavros.sys]: VER: broadcast request timeout, retries left 4
+[mavros_node-1] [INFO] [1796309770.297525812] [usv2.mavros.sys]: VER: 2.1: Capabilities         0x000000000000f1ef
+[mavros_node-1] [INFO] [1796309770.297622035] [usv2.mavros.sys]: VER: 2.1: Flight software:     040702ff (fb773567)
+[mavros_node-1] [INFO] [1796309770.297631553] [usv2.mavros.sys]: VER: 2.1: Middleware software: 00000000 (        )
+[mavros_node-1] [INFO] [1796309770.297636002] [usv2.mavros.sys]: VER: 2.1: OS software:         00000000 (d103983f	@W�)
+[mavros_node-1] [INFO] [1796309770.297640169] [usv2.mavros.sys]: VER: 2.1: Board hardware:      00350000
+[mavros_node-1] [INFO] [1796309770.297644741] [usv2.mavros.sys]: VER: 2.1: VID/PID:             1209:5740
+[mavros_node-1] [INFO] [1796309770.297649436] [usv2.mavros.sys]: VER: 2.1: UID:                 0000000000000000
+[mavros_node-1] [WARN] [1796309770.879058842] [usv2.mavros.time]: TM: RTT too high for timesync: 30.03 ms.
+[mavros_node-1] [WARN] [1796309771.981527769] [usv2.mavros.time]: TM: RTT too high for timesync: 32.01 ms.
+[mavros_node-1] [WARN] [1796309773.082971999] [usv2.mavros.time]: TM: RTT too high for timesync: 34.13 ms.
+[mavros_node-1] [WARN] [1796309774.171886294] [usv2.mavros.time]: TM: RTT too high for timesync: 23.73 ms.
+[mavros_node-1] [WARN] [1796309775.279250161] [usv2.mavros.time]: TM: RTT too high for timesync: 31.11 ms.
+[mavros_usv2.sh] Tasa medida 1.2 Hz tras el intento 1: se vuelve a pedir
+[mavros_node-1] [WARN] [1796309776.383911851] [usv2.mavros.time]: TM: RTT too high for timesync: 35.00 ms.
+[mavros_node-1] [WARN] [1796309777.482147349] [usv2.mavros.time]: TM: RTT too high for timesync: 32.54 ms.
+[mavros_node-1] [INFO] [1796309777.815580354] [usv2.mavros.sys]: FCU: ArduRover V4.7.2 (fb773567)
+[mavros_node-1] [INFO] [1796309777.815848544] [usv2.mavros.sys]: FCU: ChibiOS: d103983f
+[mavros_node-1] [INFO] [1796309777.815965999] [usv2.mavros.sys]: FCU: Pixhawk6X 00380035 31325101 39313731
+[mavros_node-1] [INFO] [1796309777.816038562] [usv2.mavros.sys]: FCU: IOMCU: 410 2003 412FC231
+[mavros_node-1] [INFO] [1796309777.816172337] [usv2.mavros.sys]: FCU: RCOut: PWM:1-16
+[mavros_node-1] [INFO] [1796309777.816391481] [usv2.mavros.sys]: FCU: IMU0: fast hi-res sampling 2.0kHz/2.0kHz
+[mavros_node-1] [INFO] [1796309777.816466889] [usv2.mavros.sys]: FCU: IMU2: normal sampling 1.6kHz/1.6kHz
+[mavros_node-1] [WARN] [1796309778.572678734] [usv2.mavros.time]: TM: RTT too high for timesync: 23.65 ms.
+[mavros_node-1] [WARN] [1796309779.676455772] [usv2.mavros.time]: TM: RTT too high for timesync: 27.28 ms.
+[mavros_node-1] [WARN] [1796309780.784413866] [usv2.mavros.time]: TM: RTT too high for timesync: 36.28 ms.
+[mavros_node-1] [WARN] [1796309781.864764673] [usv2.mavros.time]: TM: RTT too high for timesync: 15.46 ms.
+[mavros_usv2.sh] Tasa medida 4.6 Hz tras el intento 2: se vuelve a pedir
+[mavros_node-1] [INFO] [1796309782.848954167] [usv2.mavros.mission]: WP: item #0  F:0 C: 16 p: 0 0 0 0 x: 37.41138 y: -6.003179 z: 18.35
+[mavros_node-1] [INFO] [1796309782.869290502] [usv2.mavros.mission]: WP: item #1  F:3 C: 16 p: 0 0 0 0 x: 37.47601 y: -5.937095 z: 100
+[mavros_node-1] [INFO] [1796309782.887694231] [usv2.mavros.mission]: WP: item #2  F:3 C: 16 p: 0 0 0 0 x: 37.47605 y: -5.937102 z: 100
+[mavros_node-1] [INFO] [1796309782.906335344] [usv2.mavros.mission]: WP: item #3  F:3 C: 16 p: 0 0 0 0 x: 37.47607 y: -5.937142 z: 100
+[mavros_node-1] [INFO] [1796309782.926985259] [usv2.mavros.mission]: WP: item #4  F:3 C: 16 p: 0 0 0 0 x: 37.47607 y: -5.937217 z: 100
+[mavros_node-1] [INFO] [1796309782.951860721] [usv2.mavros.mission]: WP: item #5  F:3 C: 16 p: 0 0 0 0 x: 37.47604 y: -5.937273 z: 100
+[mavros_node-1] [WARN] [1796309782.968185314] [usv2.mavros.time]: TM: RTT too high for timesync: 19.36 ms.
+[mavros_node-1] [INFO] [1796309782.968368425] [usv2.mavros.mission]: WP: item #6  F:3 C: 16 p: 0 0 0 0 x: 37.47601 y: -5.937328 z: 100
+[mavros_node-1] [INFO] [1796309782.992082138] [usv2.mavros.mission]: WP: item #7  F:3 C: 16 p: 0 0 0 0 x: 37.47598 y: -5.937375 z: 100
+[mavros_node-1] [INFO] [1796309783.007214803] [usv2.mavros.mission]: WP: item #8  F:3 C: 16 p: 0 0 0 0 x: 37.47593 y: -5.93739 z: 100
+[mavros_node-1] [INFO] [1796309783.029001475] [usv2.mavros.mission]: WP: item #9  F:3 C: 16 p: 0 0 0 0 x: 37.47587 y: -5.937369 z: 100
+[mavros_node-1] [INFO] [1796309783.049721853] [usv2.mavros.mission]: WP: item #10  F:3 C: 16 p: 0 0 0 0 x: 37.47583 y: -5.937308 z: 100
+[mavros_node-1] [INFO] [1796309783.070623998] [usv2.mavros.mission]: WP: item #11  F:3 C: 16 p: 0 0 0 0 x: 37.47581 y: -5.937232 z: 100
+[mavros_node-1] [INFO] [1796309783.092100174] [usv2.mavros.mission]: WP: item #12  F:3 C: 16 p: 0 0 0 0 x: 37.4758 y: -5.937146 z: 100
+[mavros_node-1] [INFO] [1796309783.108618936] [usv2.mavros.mission]: WP: item #13  F:3 C: 16 p: 0 0 0 0 x: 37.47579 y: -5.937051 z: 100
+[mavros_node-1] [INFO] [1796309783.128961943] [usv2.mavros.mission]: WP: item #14  F:3 C: 16 p: 0 0 0 0 x: 37.47578 y: -5.936972 z: 100
+[mavros_node-1] [INFO] [1796309783.149592061] [usv2.mavros.mission]: WP: item #15  F:3 C: 16 p: 0 0 0 0 x: 37.47575 y: -5.936914 z: 100
+[mavros_node-1] [INFO] [1796309783.172088241] [usv2.mavros.mission]: WP: item #16  F:3 C: 16 p: 0 0 0 0 x: 37.4757 y: -5.936913 z: 100
+[mavros_node-1] [INFO] [1796309783.188397143] [usv2.mavros.mission]: WP: item #17  F:3 C: 16 p: 0 0 0 0 x: 37.47565 y: -5.936944 z: 100
+[mavros_node-1] [INFO] [1796309783.210505815] [usv2.mavros.mission]: WP: item #18  F:3 C: 16 p: 0 0 0 0 x: 37.47564 y: -5.937001 z: 100
+[mavros_node-1] [INFO] [1796309783.229555629] [usv2.mavros.mission]: WP: item #19  F:3 C: 16 p: 0 0 0 0 x: 37.47565 y: -5.937056 z: 100
+[mavros_node-1] [INFO] [1796309783.248070931] [usv2.mavros.mission]: WP: item #20  F:3 C: 16 p: 0 0 0 0 x: 37.47568 y: -5.937117 z: 100
+[mavros_node-1] [INFO] [1796309783.272252094] [usv2.mavros.mission]: WP: item #21  F:3 C: 16 p: 0 0 0 0 x: 37.47569 y: -5.937157 z: 100
+[mavros_node-1] [INFO] [1796309783.288738382] [usv2.mavros.mission]: WP: item #22  F:3 C: 16 p: 0 0 0 0 x: 37.47571 y: -5.937197 z: 100
+[mavros_node-1] [INFO] [1796309783.307583331] [usv2.mavros.mission]: WP: item #23  F:3 C: 16 p: 0 0 0 0 x: 37.47576 y: -5.937243 z: 100
+[mavros_node-1] [INFO] [1796309783.332139606] [usv2.mavros.mission]: WP: item #24  F:3 C: 16 p: 0 0 0 0 x: 37.47588 y: -5.937263 z: 100
+[mavros_node-1] [INFO] [1796309783.350536023] [usv2.mavros.mission]: WP: item #25  F:3 C: 16 p: 0 0 0 0 x: 37.47595 y: -5.937237 z: 100
+[mavros_node-1] [INFO] [1796309783.373002923] [usv2.mavros.mission]: WP: item #26  F:3 C: 16 p: 0 0 0 0 x: 37.47599 y: -5.937141 z: 100
+[mavros_node-1] [INFO] [1796309783.373139613] [usv2.mavros.mission]: WP: mission received
+[mavros_node-1] [WARN] [1796309784.071388435] [usv2.mavros.time]: TM: RTT too high for timesync: 22.23 ms.
+[mavros_node-1] [WARN] [1796309785.178030368] [usv2.mavros.time]: TM: RTT too high for timesync: 28.95 ms.
+[mavros_node-1] [WARN] [1796309786.277464255] [usv2.mavros.time]: TM: RTT too high for timesync: 28.74 ms.
+[mavros_node-1] [WARN] [1796309787.378877563] [usv2.mavros.time]: TM: RTT too high for timesync: 29.92 ms.
+[mavros_node-1] [INFO] [1796309787.822641495] [usv2.mavros.rallypoint]: RP: mission received
+[mavros_usv2.sh] Tasa medida 3.2 Hz tras el intento 3: se vuelve a pedir
+[mavros_usv2.sh] AVISO: no se pudo verificar la tasa MAVLink de 10 Hz
+[mavros_node-1] [WARN] [1796309788.482208443] [usv2.mavros.time]: TM: RTT too high for timesync: 33.17 ms.
+[mavros_node-1] [WARN] [1796309789.584337566] [usv2.mavros.time]: TM: RTT too high for timesync: 35.74 ms.
+[mavros_node-1] [WARN] [1796309790.667203361] [usv2.mavros.time]: TM: RTT too high for timesync: 18.78 ms.
+[mavros_node-1] [WARN] [1796309791.782495262] [usv2.mavros.time]: TM: RTT too high for timesync: 34.26 ms.
+[mavros_node-1] [INFO] [1796309792.810356818] [usv2.mavros.geofence]: GF: mission received
+[mavros_node-1] [WARN] [1796309792.867498624] [usv2.mavros.time]: TM: RTT too high for timesync: 18.41 ms.
+[mavros_node-1] [WARN] [1796309793.977707523] [usv2.mavros.time]: TM: RTT too high for timesync: 29.28 ms.
+[mavros_node-1] [WARN] [1796309795.065622798] [usv2.mavros.time]: TM: RTT too high for timesync: 16.46 ms.
+[mavros_node-1] [WARN] [1796309795.703472073] [usv2.mavros.param]: PR: Param STAT_RUNTIME (65535/1009): 85298 different index: 889/1009
+[mavros_node-1] [WARN] [1796309796.167631294] [usv2.mavros.time]: TM: RTT too high for timesync: 18.74 ms.
+[mavros_node-1] [WARN] [1796309797.268864211] [usv2.mavros.time]: TM: RTT too high for timesync: 19.38 ms.
+[mavros_node-1] [INFO] [1796309798.082396104] [usv2.mavros.param]: PR: parameters list received
+[mavros_node-1] [WARN] [1796309798.381116800] [usv2.mavros.time]: TM: RTT too high for timesync: 32.34 ms.
+[mavros_node-1] [WARN] [1796309799.472121557] [usv2.mavros.time]: TM: RTT too high for timesync: 23.01 ms.
+[mavros_node-1] [WARN] [1796309800.579179793] [usv2.mavros.time]: TM: RTT too high for timesync: 31.17 ms.
+[mavros_node-1] [WARN] [1796309801.665104070] [usv2.mavros.time]: TM: RTT too high for timesync: 14.91 ms.
+[mavros_node-1] [WARN] [1796309802.770990120] [usv2.mavros.time]: TM: RTT too high for timesync: 22.21 ms.
+[mavros_node-1] [WARN] [1796309803.868759914] [usv2.mavros.time]: TM: RTT too high for timesync: 19.93 ms.
+[mavros_node-1] [WARN] [1796309804.984110938] [usv2.mavros.time]: TM: RTT too high for timesync: 35.86 ms.
+[mavros_node-1] [WARN] [1796309806.075736172] [usv2.mavros.time]: TM: RTT too high for timesync: 27.71 ms.
+[mavros_node-1] [WARN] [1796309807.185097244] [usv2.mavros.time]: TM: RTT too high for timesync: 36.30 ms.
+[mavros_node-1] [WARN] [1796309808.277242985] [usv2.mavros.time]: TM: RTT too high for timesync: 28.60 ms.
+[mavros_node-1] [WARN] [1796309809.372130135] [usv2.mavros.time]: TM: RTT too high for timesync: 22.88 ms.
+[mavros_node-1] [WARN] [1796309810.476634082] [usv2.mavros.time]: TM: RTT too high for timesync: 27.70 ms.
+[mavros_node-1] [WARN] [1796309811.580269439] [usv2.mavros.time]: TM: RTT too high for timesync: 30.82 ms.
+[mavros_node-1] [WARN] [1796309812.666678257] [usv2.mavros.time]: TM: RTT too high for timesync: 18.54 ms.
+[mavros_node-1] [WARN] [1796309813.775180172] [usv2.mavros.time]: TM: RTT too high for timesync: 26.24 ms.
+[mavros_node-1] [WARN] [1796309814.877071629] [usv2.mavros.time]: TM: RTT too high for timesync: 28.14 ms.
+[mavros_node-1] [WARN] [1796309815.977109761] [usv2.mavros.time]: TM: RTT too high for timesync: 28.13 ms.
+[mavros_node-1] [WARN] [1796309817.074203400] [usv2.mavros.time]: TM: RTT too high for timesync: 26.17 ms.
+[mavros_node-1] [WARN] [1796309818.179047202] [usv2.mavros.time]: TM: RTT too high for timesync: 29.53 ms.
+[mavros_node-1] [WARN] [1796309819.278085825] [usv2.mavros.time]: TM: RTT too high for timesync: 29.54 ms.
+[mavros_node-1] [WARN] [1796309820.386309279] [usv2.mavros.time]: TM: RTT too high for timesync: 37.32 ms.
+[mavros_node-1] [WARN] [1796309821.465581272] [usv2.mavros.time]: TM: RTT too high for timesync: 17.15 ms.
+[mavros_node-1] [WARN] [1796309822.565499833] [usv2.mavros.time]: TM: RTT too high for timesync: 15.89 ms.
+[mavros_node-1] [WARN] [1796309823.682066845] [usv2.mavros.time]: TM: RTT too high for timesync: 33.12 ms.
+[mavros_node-1] [WARN] [1796309824.777879248] [usv2.mavros.time]: TM: RTT too high for timesync: 28.80 ms.
+[mavros_node-1] [WARN] [1796309825.874813156] [usv2.mavros.time]: TM: RTT too high for timesync: 26.59 ms.
+[mavros_node-1] [WARN] [1796309826.968262718] [usv2.mavros.time]: TM: RTT too high for timesync: 19.14 ms.
+[mavros_node-1] [WARN] [1796309828.070923649] [usv2.mavros.time]: TM: RTT too high for timesync: 21.93 ms.
+[mavros_node-1] [WARN] [1796309829.171538838] [usv2.mavros.time]: TM: RTT too high for timesync: 22.10 ms.
+[mavros_node-1] [WARN] [1796309830.281011627] [usv2.mavros.time]: TM: RTT too high for timesync: 32.83 ms.
+[mavros_node-1] [WARN] [1796309831.372334577] [usv2.mavros.time]: TM: RTT too high for timesync: 23.59 ms.
+[mavros_node-1] [WARN] [1796309832.475111596] [usv2.mavros.time]: TM: RTT too high for timesync: 25.24 ms.
+[mavros_node-1] [WARN] [1796309833.567933972] [usv2.mavros.time]: TM: RTT too high for timesync: 18.37 ms.
+[mavros_node-1] [WARN] [1796309834.675610856] [usv2.mavros.time]: TM: RTT too high for timesync: 26.58 ms.
+[mavros_node-1] [WARN] [1796309835.770885206] [usv2.mavros.time]: TM: RTT too high for timesync: 22.71 ms.
+[mavros_node-1] [WARN] [1796309836.886992366] [usv2.mavros.time]: TM: RTT too high for timesync: 37.40 ms.
+[mavros_node-1] [WARN] [1796309837.977653219] [usv2.mavros.time]: TM: RTT too high for timesync: 28.11 ms.
+[mavros_node-1] [WARN] [1796309839.070145550] [usv2.mavros.time]: TM: RTT too high for timesync: 21.31 ms.
+[mavros_node-1] [WARN] [1796309840.171432833] [usv2.mavros.time]: TM: RTT too high for timesync: 23.12 ms.
+[mavros_node-1] [WARN] [1796309841.274470867] [usv2.mavros.time]: TM: RTT too high for timesync: 26.13 ms.
+[mavros_node-1] [WARN] [1796309842.367859549] [usv2.mavros.time]: TM: RTT too high for timesync: 18.45 ms.
+[mavros_node-1] [WARN] [1796309843.475274406] [usv2.mavros.time]: TM: RTT too high for timesync: 26.37 ms.
+[mavros_node-1] [WARN] [1796309844.578869382] [usv2.mavros.time]: TM: RTT too high for timesync: 29.58 ms.
+[mavros_node-1] [WARN] [1796309845.685313463] [usv2.mavros.time]: TM: RTT too high for timesync: 36.06 ms.
+[mavros_node-1] [WARN] [1796309846.772723827] [usv2.mavros.time]: TM: RTT too high for timesync: 23.60 ms.
+[mavros_node-1] [WARN] [1796309847.875687721] [usv2.mavros.time]: TM: RTT too high for timesync: 26.73 ms.
+[mavros_node-1] [WARN] [1796309848.970053609] [usv2.mavros.time]: TM: RTT too high for timesync: 20.49 ms.
+[mavros_node-1] [WARN] [1796309850.068436234] [usv2.mavros.time]: TM: RTT too high for timesync: 20.37 ms.
+[mavros_node-1] [WARN] [1796309851.172363725] [usv2.mavros.time]: TM: RTT too high for timesync: 23.61 ms.
+[mavros_node-1] [WARN] [1796309852.270530098] [usv2.mavros.time]: TM: RTT too high for timesync: 22.08 ms.
+[mavros_node-1] [WARN] [1796309853.371468666] [usv2.mavros.time]: TM: RTT too high for timesync: 22.48 ms.
+[mavros_node-1] [WARN] [1796309854.473585202] [usv2.mavros.time]: TM: RTT too high for timesync: 24.86 ms.
+[mavros_node-1] [WARN] [1796309855.569918540] [usv2.mavros.time]: TM: RTT too high for timesync: 20.31 ms.
+[mavros_node-1] [WARN] [1796309856.662088964] [usv2.mavros.time]: TM: RTT too high for timesync: 13.95 ms.
+[mavros_node-1] [WARN] [1796309857.775425562] [usv2.mavros.time]: TM: RTT too high for timesync: 26.06 ms.
+[mavros_node-1] [WARN] [1796309858.875043921] [usv2.mavros.time]: TM: RTT too high for timesync: 26.32 ms.
+[mavros_node-1] [WARN] [1796309859.963714925] [usv2.mavros.time]: TM: RTT too high for timesync: 14.80 ms.
+[mavros_node-1] [WARN] [1796309861.082282876] [usv2.mavros.time]: TM: RTT too high for timesync: 33.40 ms.
+[mavros_node-1] [WARN] [1796309862.169592512] [usv2.mavros.time]: TM: RTT too high for timesync: 21.30 ms.
+[mavros_node-1] [WARN] [1796309863.275002963] [usv2.mavros.time]: TM: RTT too high for timesync: 26.95 ms.
+[mavros_node-1] [WARN] [1796309864.373746360] [usv2.mavros.time]: TM: RTT too high for timesync: 24.64 ms.
+[mavros_node-1] [WARN] [1796309865.463779195] [usv2.mavros.time]: TM: RTT too high for timesync: 14.98 ms.
+[mavros_node-1] [WARN] [1796309867.403321013] [usv2.mavros.time]: TM: RTT too high for timesync: 154.96 ms.
+[mavros_node-1] [WARN] [1796309870.363358325] [usv2.mavros.time]: TM: RTT too high for timesync: 314.42 ms.
+[mavros_node-1] [WARN] [1796309871.324453018] [usv2.mavros.time]: TM: RTT too high for timesync: 75.69 ms.
+[mavros_node-1] [WARN] [1796309872.382269790] [usv2.mavros.time]: TM: RTT too high for timesync: 34.00 ms.
+[mavros_node-1] [WARN] [1796309873.483991298] [usv2.mavros.time]: TM: RTT too high for timesync: 33.94 ms.
+[mavros_node-1] [WARN] [1796309874.578095278] [usv2.mavros.time]: TM: RTT too high for timesync: 29.35 ms.
+[mavros_node-1] [WARN] [1796309875.673469370] [usv2.mavros.time]: TM: RTT too high for timesync: 24.62 ms.
+[mavros_node-1] [WARN] [1796309876.771848152] [usv2.mavros.time]: TM: RTT too high for timesync: 23.04 ms.
+[mavros_node-1] [WARN] [1796309877.865519232] [usv2.mavros.time]: TM: RTT too high for timesync: 16.74 ms.
+[mavros_node-1] [WARN] [1796309878.976643524] [usv2.mavros.time]: TM: RTT too high for timesync: 27.65 ms.
+[mavros_node-1] [WARN] [1796309880.072216870] [usv2.mavros.time]: TM: RTT too high for timesync: 24.07 ms.
+[mavros_node-1] [WARN] [1796309881.182576231] [usv2.mavros.time]: TM: RTT too high for timesync: 33.41 ms.
+[mavros_node-1] [WARN] [1796309882.270531630] [usv2.mavros.time]: TM: RTT too high for timesync: 22.01 ms.
+[mavros_node-1] [WARN] [1796309883.383329344] [usv2.mavros.time]: TM: RTT too high for timesync: 34.52 ms.
+[mavros_node-1] [WARN] [1796309884.475565203] [usv2.mavros.time]: TM: RTT too high for timesync: 26.22 ms.
+[mavros_node-1] [WARN] [1796309885.583888901] [usv2.mavros.time]: TM: RTT too high for timesync: 34.82 ms.
+[mavros_node-1] [WARN] [1796309886.672338821] [usv2.mavros.time]: TM: RTT too high for timesync: 22.88 ms.
+[mavros_node-1] [WARN] [1796309887.780681705] [usv2.mavros.time]: TM: RTT too high for timesync: 31.58 ms.
+[mavros_node-1] [WARN] [1796309888.873652859] [usv2.mavros.time]: TM: RTT too high for timesync: 24.86 ms.
+[mavros_node-1] [WARN] [1796309889.982320035] [usv2.mavros.time]: TM: RTT too high for timesync: 33.47 ms.
+[mavros_node-1] [WARN] [1796309891.074940175] [usv2.mavros.time]: TM: RTT too high for timesync: 26.04 ms.
+[mavros_node-1] [WARN] [1796309892.183111749] [usv2.mavros.time]: TM: RTT too high for timesync: 32.82 ms.
+[mavros_node-1] [WARN] [1796309893.269146181] [usv2.mavros.time]: TM: RTT too high for timesync: 21.14 ms.
+[mavros_node-1] [WARN] [1796309894.379794236] [usv2.mavros.time]: TM: RTT too high for timesync: 30.28 ms.
+[mavros_node-1] [WARN] [1796309895.479145820] [usv2.mavros.time]: TM: RTT too high for timesync: 29.99 ms.
+[mavros_node-1] [WARN] [1796309896.583696921] [usv2.mavros.time]: TM: RTT too high for timesync: 35.72 ms.
+[mavros_node-1] [WARN] [1796309897.678722200] [usv2.mavros.time]: TM: RTT too high for timesync: 30.62 ms.
+[mavros_node-1] [WARN] [1796309898.769636104] [usv2.mavros.time]: TM: RTT too high for timesync: 20.02 ms.
+[mavros_node-1] [WARN] [1796309899.880564974] [usv2.mavros.time]: TM: RTT too high for timesync: 31.44 ms.
+[mavros_node-1] [WARN] [1796309900.967182114] [usv2.mavros.time]: TM: RTT too high for timesync: 18.89 ms.
+[mavros_node-1] [WARN] [1796309902.073476901] [usv2.mavros.time]: TM: RTT too high for timesync: 24.29 ms.
+[mavros_node-1] [WARN] [1796309903.176925247] [usv2.mavros.time]: TM: RTT too high for timesync: 28.17 ms.
+[mavros_node-1] [WARN] [1796309904.277704994] [usv2.mavros.time]: TM: RTT too high for timesync: 28.99 ms.
+[mavros_node-1] [WARN] [1796309905.375250568] [usv2.mavros.time]: TM: RTT too high for timesync: 24.97 ms.
+[mavros_node-1] [WARN] [1796309906.474674668] [usv2.mavros.time]: TM: RTT too high for timesync: 25.23 ms.
+[mavros_node-1] [WARN] [1796309907.570835870] [usv2.mavros.time]: TM: RTT too high for timesync: 21.79 ms.
+[mavros_node-1] [WARN] [1796309908.667153957] [usv2.mavros.time]: TM: RTT too high for timesync: 18.34 ms.
+[mavros_node-1] [WARN] [1796309909.785026819] [usv2.mavros.time]: TM: RTT too high for timesync: 35.55 ms.
+[mavros_node-1] [WARN] [1796309910.874345298] [usv2.mavros.time]: TM: RTT too high for timesync: 25.54 ms.
+[mavros_node-1] [WARN] [1796309911.970806984] [usv2.mavros.time]: TM: RTT too high for timesync: 21.64 ms.
+[mavros_node-1] [WARN] [1796309913.080814152] [usv2.mavros.time]: TM: RTT too high for timesync: 32.08 ms.
+[mavros_node-1] [WARN] [1796309914.174662491] [usv2.mavros.time]: TM: RTT too high for timesync: 25.44 ms.
+[mavros_node-1] [WARN] [1796309915.266747082] [usv2.mavros.time]: TM: RTT too high for timesync: 18.31 ms.
+[mavros_node-1] [WARN] [1796309916.373659518] [usv2.mavros.time]: TM: RTT too high for timesync: 24.46 ms.
+[mavros_node-1] [WARN] [1796309917.468450243] [usv2.mavros.time]: TM: RTT too high for timesync: 19.35 ms.
+[mavros_node-1] [WARN] [1796309918.574286157] [usv2.mavros.time]: TM: RTT too high for timesync: 26.21 ms.
+[mavros_node-1] [WARN] [1796309919.668379255] [usv2.mavros.time]: TM: RTT too high for timesync: 18.15 ms.
+[mavros_node-1] [WARN] [1796309920.777862152] [usv2.mavros.time]: TM: RTT too high for timesync: 28.38 ms.
+[mavros_node-1] [WARN] [1796309921.868504335] [usv2.mavros.time]: TM: RTT too high for timesync: 19.71 ms.
+[mavros_node-1] [WARN] [1796309922.977985782] [usv2.mavros.time]: TM: RTT too high for timesync: 28.79 ms.
+[mavros_node-1] [WARN] [1796309924.071133339] [usv2.mavros.time]: TM: RTT too high for timesync: 22.43 ms.
+[mavros_node-1] [WARN] [1796309925.165561092] [usv2.mavros.time]: TM: RTT too high for timesync: 16.23 ms.
+[mavros_node-1] [WARN] [1796309926.522288691] [usv2.mavros.time]: TM: RTT too high for timesync: 72.95 ms.
+[mavros_node-1] [WARN] [1796309927.789282672] [usv2.mavros.time]: TM: RTT too high for timesync: 140.46 ms.
+[mavros_node-1] [WARN] [1796309928.770228061] [usv2.mavros.time]: TM: RTT too high for timesync: 20.25 ms.
+[mavros_node-1] [WARN] [1796309929.868303586] [usv2.mavros.time]: TM: RTT too high for timesync: 19.18 ms.
+[mavros_node-1] [WARN] [1796309930.985085065] [usv2.mavros.time]: TM: RTT too high for timesync: 36.28 ms.
+[mavros_node-1] [WARN] [1796309932.068508608] [usv2.mavros.time]: TM: RTT too high for timesync: 19.42 ms.
+[mavros_node-1] [WARN] [1796309933.178384297] [usv2.mavros.time]: TM: RTT too high for timesync: 29.13 ms.
+[mavros_node-1] [WARN] [1796309934.283533098] [usv2.mavros.time]: TM: RTT too high for timesync: 33.82 ms.
+[mavros_node-1] [WARN] [1796309935.363856605] [usv2.mavros.time]: TM: RTT too high for timesync: 14.84 ms.
+[mavros_node-1] [WARN] [1796309936.468773147] [usv2.mavros.time]: TM: RTT too high for timesync: 20.79 ms.
+[mavros_node-1] [WARN] [1796309937.565597989] [usv2.mavros.time]: TM: RTT too high for timesync: 17.38 ms.
+[mavros_node-1] [WARN] [1796309938.662289333] [usv2.mavros.time]: TM: RTT too high for timesync: 14.28 ms.
+[mavros_node-1] [WARN] [1796309939.778669911] [usv2.mavros.time]: TM: RTT too high for timesync: 29.75 ms.
+[mavros_node-1] [WARN] [1796309940.876544142] [usv2.mavros.time]: TM: RTT too high for timesync: 27.36 ms.
+[mavros_node-1] [WARN] [1796309941.968736678] [usv2.mavros.time]: TM: RTT too high for timesync: 19.41 ms.
+[mavros_node-1] [WARN] [1796309943.065001230] [usv2.mavros.time]: TM: RTT too high for timesync: 16.17 ms.
+[mavros_node-1] [WARN] [1796309944.179181662] [usv2.mavros.time]: TM: RTT too high for timesync: 30.35 ms.
+[mavros_node-1] [WARN] [1796309945.270269002] [usv2.mavros.time]: TM: RTT too high for timesync: 22.21 ms.
+[mavros_node-1] [WARN] [1796309946.382035502] [usv2.mavros.time]: TM: RTT too high for timesync: 33.98 ms.
+[mavros_node-1] [WARN] [1796309947.471157389] [usv2.mavros.time]: TM: RTT too high for timesync: 22.00 ms.
+[mavros_node-1] [WARN] [1796309948.582070985] [usv2.mavros.time]: TM: RTT too high for timesync: 33.36 ms.
+[mavros_node-1] [WARN] [1796309949.674402828] [usv2.mavros.time]: TM: RTT too high for timesync: 25.32 ms.
+[mavros_node-1] [WARN] [1796309950.781040218] [usv2.mavros.time]: TM: RTT too high for timesync: 31.84 ms.
+[mavros_node-1] [WARN] [1796309951.870624509] [usv2.mavros.time]: TM: RTT too high for timesync: 22.05 ms.
+[mavros_node-1] [WARN] [1796309952.981526171] [usv2.mavros.time]: TM: RTT too high for timesync: 32.97 ms.
+[mavros_node-1] [WARN] [1796309954.072423339] [usv2.mavros.time]: TM: RTT too high for timesync: 23.33 ms.
+[mavros_node-1] [WARN] [1796309955.185390024] [usv2.mavros.time]: TM: RTT too high for timesync: 36.58 ms.
+[mavros_node-1] [WARN] [1796309956.277053513] [usv2.mavros.time]: TM: RTT too high for timesync: 28.51 ms.
+[mavros_node-1] [WARN] [1796309957.378030859] [usv2.mavros.time]: TM: RTT too high for timesync: 28.68 ms.
+[mavros_node-1] [WARN] [1796309958.470169977] [usv2.mavros.time]: TM: RTT too high for timesync: 20.98 ms.
+[mavros_node-1] [WARN] [1796309959.570720222] [usv2.mavros.time]: TM: RTT too high for timesync: 21.12 ms.
+[mavros_node-1] [WARN] [1796309960.673910466] [usv2.mavros.time]: TM: RTT too high for timesync: 24.45 ms.
+[mavros_node-1] [WARN] [1796309961.767117663] [usv2.mavros.time]: TM: RTT too high for timesync: 19.08 ms.
+[mavros_node-1] [WARN] [1796309962.881107060] [usv2.mavros.time]: TM: RTT too high for timesync: 32.11 ms.
+[mavros_node-1] [WARN] [1796309963.974115539] [usv2.mavros.time]: TM: RTT too high for timesync: 25.37 ms.
+[mavros_node-1] [WARN] [1796309965.077140639] [usv2.mavros.time]: TM: RTT too high for timesync: 27.92 ms.
+[mavros_node-1] [WARN] [1796309966.183577444] [usv2.mavros.time]: TM: RTT too high for timesync: 35.44 ms.
+[mavros_node-1] [WARN] [1796309967.266918884] [usv2.mavros.time]: TM: RTT too high for timesync: 18.25 ms.
+[mavros_node-1] [WARN] [1796309968.367485841] [usv2.mavros.time]: TM: RTT too high for timesync: 19.40 ms.
+[mavros_node-1] [WARN] [1796309969.484627777] [usv2.mavros.time]: TM: RTT too high for timesync: 36.32 ms.
+[mavros_node-1] [WARN] [1796309970.581602863] [usv2.mavros.time]: TM: RTT too high for timesync: 32.31 ms.
+[mavros_node-1] [WARN] [1796309971.678201260] [usv2.mavros.time]: TM: RTT too high for timesync: 28.81 ms.
+[mavros_node-1] [WARN] [1796309972.772544524] [usv2.mavros.time]: TM: RTT too high for timesync: 23.72 ms.
+[mavros_node-1] [WARN] [1796309973.866778080] [usv2.mavros.time]: TM: RTT too high for timesync: 18.00 ms.
+[mavros_node-1] [WARN] [1796309974.979766281] [usv2.mavros.time]: TM: RTT too high for timesync: 29.49 ms.
+[mavros_node-1] [WARN] [1796309976.071137528] [usv2.mavros.time]: TM: RTT too high for timesync: 22.04 ms.
+[mavros_node-1] [WARN] [1796309977.164730667] [usv2.mavros.time]: TM: RTT too high for timesync: 15.42 ms.
+[mavros_node-1] [WARN] [1796309978.280372391] [usv2.mavros.time]: TM: RTT too high for timesync: 31.60 ms.
+[mavros_node-1] [WARN] [1796309979.375955738] [usv2.mavros.time]: TM: RTT too high for timesync: 26.80 ms.
+[mavros_node-1] [WARN] [1796309980.469204466] [usv2.mavros.time]: TM: RTT too high for timesync: 20.45 ms.
+[mavros_node-1] [INFO] [1796309980.982889820] [usv2.mavros.sys]: FCU: Throttle armed
+[mavros_node-1] [WARN] [1796309981.581570579] [usv2.mavros.time]: TM: RTT too high for timesync: 31.94 ms.
+[mavros_node-1] [WARN] [1796309982.666180577] [usv2.mavros.time]: TM: RTT too high for timesync: 17.47 ms.
+[mavros_node-1] [INFO] [1796309983.068163501] [usv2.mavros.sys]: FCU: Throttle disarmed
+[mavros_node-1] [WARN] [1796309983.782426745] [usv2.mavros.time]: TM: RTT too high for timesync: 33.50 ms.
+[mavros_node-1] [WARN] [1796309984.873075572] [usv2.mavros.time]: TM: RTT too high for timesync: 24.35 ms.
+[mavros_node-1] [WARN] [1796309985.982481576] [usv2.mavros.time]: TM: RTT too high for timesync: 33.18 ms.
+[mavros_node-1] [WARN] [1796309987.074338613] [usv2.mavros.time]: TM: RTT too high for timesync: 25.53 ms.
+[mavros_node-1] [WARN] [1796309988.182816833] [usv2.mavros.time]: TM: RTT too high for timesync: 33.98 ms.
+[mavros_node-1] [WARN] [1796309989.285398962] [usv2.mavros.time]: TM: RTT too high for timesync: 37.17 ms.
+[mavros_node-1] [WARN] [1796309990.384065995] [usv2.mavros.time]: TM: RTT too high for timesync: 34.84 ms.
+[mavros_node-1] [WARN] [1796309991.472813379] [usv2.mavros.time]: TM: RTT too high for timesync: 23.21 ms.
+[mavros_node-1] [WARN] [1796309992.577964175] [usv2.mavros.time]: TM: RTT too high for timesync: 28.57 ms.
+[mavros_node-1] [WARN] [1796309993.677204978] [usv2.mavros.time]: TM: RTT too high for timesync: 28.18 ms.
+[mavros_node-1] [WARN] [1796309994.773046764] [usv2.mavros.time]: TM: RTT too high for timesync: 24.26 ms.
+[mavros_node-1] [WARN] [1796309995.866934778] [usv2.mavros.time]: TM: RTT too high for timesync: 18.05 ms.
+[mavros_node-1] [WARN] [1796309996.982296377] [usv2.mavros.time]: TM: RTT too high for timesync: 33.44 ms.
+[mavros_node-1] [WARN] [1796309998.067498500] [usv2.mavros.time]: TM: RTT too high for timesync: 18.51 ms.
+[mavros_node-1] [WARN] [1796309999.172463178] [usv2.mavros.time]: TM: RTT too high for timesync: 23.44 ms.
+[mavros_node-1] [WARN] [1796310000.273409434] [usv2.mavros.time]: TM: RTT too high for timesync: 24.32 ms.
+[mavros_node-1] [WARN] [1796310001.372433442] [usv2.mavros.time]: TM: RTT too high for timesync: 23.49 ms.
+[mavros_node-1] [WARN] [1796310002.476118006] [usv2.mavros.time]: TM: RTT too high for timesync: 27.17 ms.
+[mavros_node-1] [WARN] [1796310003.569996242] [usv2.mavros.time]: TM: RTT too high for timesync: 21.08 ms.
+[mavros_node-1] [WARN] [1796310004.665502215] [usv2.mavros.time]: TM: RTT too high for timesync: 15.79 ms.
+[mavros_node-1] [WARN] [1796310005.783369502] [usv2.mavros.time]: TM: RTT too high for timesync: 34.31 ms.
+[mavros_node-1] [WARN] [1796310006.878490213] [usv2.mavros.time]: TM: RTT too high for timesync: 29.67 ms.
+[mavros_node-1] [WARN] [1796310007.967726520] [usv2.mavros.time]: TM: RTT too high for timesync: 18.69 ms.
+[mavros_node-1] [WARN] [1796310009.081453046] [usv2.mavros.time]: TM: RTT too high for timesync: 32.56 ms.
+[mavros_node-1] [WARN] [1796310010.175176302] [usv2.mavros.time]: TM: RTT too high for timesync: 26.21 ms.
+[mavros_node-1] [WARN] [1796310011.263736125] [usv2.mavros.time]: TM: RTT too high for timesync: 15.38 ms.
+[mavros_node-1] [WARN] [1796310012.376726638] [usv2.mavros.time]: TM: RTT too high for timesync: 27.72 ms.
+[mavros_node-1] [WARN] [1796310013.467475327] [usv2.mavros.time]: TM: RTT too high for timesync: 18.66 ms.
+[mavros_node-1] [WARN] [1796310014.578187866] [usv2.mavros.time]: TM: RTT too high for timesync: 29.46 ms.
+[mavros_node-1] [WARN] [1796310015.669182373] [usv2.mavros.time]: TM: RTT too high for timesync: 20.24 ms.
+[mavros_node-1] [WARN] [1796310016.776752466] [usv2.mavros.time]: TM: RTT too high for timesync: 27.40 ms.
+[mavros_node-1] [WARN] [1796310017.870239087] [usv2.mavros.time]: TM: RTT too high for timesync: 21.32 ms.
+[mavros_node-1] [WARN] [1796310018.977614021] [usv2.mavros.time]: TM: RTT too high for timesync: 28.45 ms.
+[mavros_node-1] [WARN] [1796310020.068517850] [usv2.mavros.time]: TM: RTT too high for timesync: 19.35 ms.
+[mavros_node-1] [WARN] [1796310021.177247361] [usv2.mavros.time]: TM: RTT too high for timesync: 28.36 ms.
+[mavros_node-1] [WARN] [1796310022.265554503] [usv2.mavros.time]: TM: RTT too high for timesync: 16.13 ms.
+[mavros_node-1] [WARN] [1796310023.374617692] [usv2.mavros.time]: TM: RTT too high for timesync: 25.65 ms.
+[mavros_node-1] [WARN] [1796310024.465361323] [usv2.mavros.time]: TM: RTT too high for timesync: 15.70 ms.
+[mavros_node-1] [WARN] [1796310025.578288163] [usv2.mavros.time]: TM: RTT too high for timesync: 29.49 ms.
+[mavros_node-1] [WARN] [1796310026.671694695] [usv2.mavros.time]: TM: RTT too high for timesync: 23.29 ms.
+[mavros_node-1] [WARN] [1796310027.783226543] [usv2.mavros.time]: TM: RTT too high for timesync: 33.91 ms.
+[mavros_node-1] [WARN] [1796310028.876346934] [usv2.mavros.time]: TM: RTT too high for timesync: 27.51 ms.
+[mavros_node-1] [WARN] [1796310029.973397588] [usv2.mavros.time]: TM: RTT too high for timesync: 24.41 ms.
+[mavros_node-1] [WARN] [1796310031.082320161] [usv2.mavros.time]: TM: RTT too high for timesync: 33.92 ms.
+[mavros_node-1] [WARN] [1796310032.178710658] [usv2.mavros.time]: TM: RTT too high for timesync: 30.65 ms.
+[mavros_node-1] [WARN] [1796310033.271388233] [usv2.mavros.time]: TM: RTT too high for timesync: 22.41 ms.
+[mavros_node-1] [WARN] [1796310034.371991685] [usv2.mavros.time]: TM: RTT too high for timesync: 23.86 ms.
+[mavros_node-1] [WARN] [1796310035.468575402] [usv2.mavros.time]: TM: RTT too high for timesync: 19.84 ms.
+[mavros_node-1] [WARN] [1796310036.990906970] [usv2.mavros.time]: TM: RTT too high for timesync: 21.41 ms.
+[mavros_node-1] [WARN] [1796310038.100691305] [usv2.mavros.time]: TM: RTT too high for timesync: 30.96 ms.
+[mavros_node-1] [WARN] [1796310039.190043018] [usv2.mavros.time]: TM: RTT too high for timesync: 20.90 ms.
+[mavros_node-1] [WARN] [1796310040.300937603] [usv2.mavros.time]: TM: RTT too high for timesync: 31.78 ms.
+[mavros_node-1] [WARN] [1796310041.404676775] [usv2.mavros.time]: TM: RTT too high for timesync: 35.53 ms.
+[mavros_node-1] [WARN] [1796310042.489418238] [usv2.mavros.time]: TM: RTT too high for timesync: 20.44 ms.
+[mavros_node-1] [WARN] [1796310043.593289233] [usv2.mavros.time]: TM: RTT too high for timesync: 23.91 ms.
+[mavros_node-1] [WARN] [1796310044.699800196] [usv2.mavros.time]: TM: RTT too high for timesync: 30.42 ms.
+[mavros_node-1] [WARN] [1796310045.802234918] [usv2.mavros.time]: TM: RTT too high for timesync: 32.17 ms.
+[mavros_node-1] [WARN] [1796310046.886698349] [usv2.mavros.time]: TM: RTT too high for timesync: 16.70 ms.
+[mavros_node-1] [WARN] [1796310047.990862014] [usv2.mavros.time]: TM: RTT too high for timesync: 22.29 ms.
+[mavros_node-1] [WARN] [1796310049.103913557] [usv2.mavros.time]: TM: RTT too high for timesync: 33.62 ms.
+[mavros_node-1] [WARN] [1796310050.189366581] [usv2.mavros.time]: TM: RTT too high for timesync: 20.44 ms.
+[mavros_node-1] [WARN] [1796310051.291488817] [usv2.mavros.time]: TM: RTT too high for timesync: 21.84 ms.
+[mavros_node-1] [WARN] [1796310052.394427445] [usv2.mavros.time]: TM: RTT too high for timesync: 24.72 ms.
+[mavros_node-1] [WARN] [1796310053.497757956] [usv2.mavros.time]: TM: RTT too high for timesync: 28.63 ms.
+[mavros_node-1] [WARN] [1796310054.585421501] [usv2.mavros.time]: TM: RTT too high for timesync: 15.42 ms.
+[mavros_node-1] [WARN] [1796310055.696965732] [usv2.mavros.time]: TM: RTT too high for timesync: 28.04 ms.
+[mavros_node-1] [WARN] [1796310056.786694767] [usv2.mavros.time]: TM: RTT too high for timesync: 17.31 ms.
+[mavros_node-1] [WARN] [1796310057.893509400] [usv2.mavros.time]: TM: RTT too high for timesync: 24.85 ms.
+[mavros_node-1] [WARN] [1796310059.004517372] [usv2.mavros.time]: TM: RTT too high for timesync: 34.98 ms.
+[mavros_node-1] [WARN] [1796310060.093722380] [usv2.mavros.time]: TM: RTT too high for timesync: 25.09 ms.
+[mavros_node-1] [WARN] [1796310061.201554642] [usv2.mavros.time]: TM: RTT too high for timesync: 31.59 ms.
+[mavros_node-1] [WARN] [1796310062.287580337] [usv2.mavros.time]: TM: RTT too high for timesync: 19.03 ms.
+[mavros_node-1] [WARN] [1796310063.400209049] [usv2.mavros.time]: TM: RTT too high for timesync: 31.69 ms.
+[mavros_node-1] [WARN] [1796310064.486769032] [usv2.mavros.time]: TM: RTT too high for timesync: 17.22 ms.
+[mavros_node-1] [WARN] [1796310065.585765304] [usv2.mavros.time]: TM: RTT too high for timesync: 17.16 ms.
+[mavros_node-1] [WARN] [1796310066.689106246] [usv2.mavros.time]: TM: RTT too high for timesync: 20.12 ms.
+[mavros_node-1] [WARN] [1796310067.786026589] [usv2.mavros.time]: TM: RTT too high for timesync: 16.26 ms.
+[mavros_node-1] [WARN] [1796310068.888981104] [usv2.mavros.time]: TM: RTT too high for timesync: 19.43 ms.
+[mavros_node-1] [WARN] [1796310070.426648910] [usv2.mavros.time]: TM: RTT too high for timesync: 14.93 ms.
+[mavros_node-1] [WARN] [1796310071.527237775] [usv2.mavros.time]: TM: RTT too high for timesync: 15.53 ms.
+[mavros_node-1] [WARN] [1796310072.630889159] [usv2.mavros.time]: TM: RTT too high for timesync: 19.93 ms.
+[mavros_node-1] [WARN] [1796310073.739417828] [usv2.mavros.time]: TM: RTT too high for timesync: 28.40 ms.
+[mavros_node-1] [WARN] [1796310074.827405760] [usv2.mavros.time]: TM: RTT too high for timesync: 15.16 ms.
+[mavros_node-1] [WARN] [1796310075.939740851] [usv2.mavros.time]: TM: RTT too high for timesync: 28.14 ms.
+[mavros_node-1] [WARN] [1796310077.026954171] [usv2.mavros.time]: TM: RTT too high for timesync: 14.98 ms.
+[mavros_node-1] [WARN] [1796310078.139664718] [usv2.mavros.time]: TM: RTT too high for timesync: 28.02 ms.
+[mavros_node-1] [WARN] [1796310079.245159802] [usv2.mavros.time]: TM: RTT too high for timesync: 33.39 ms.
+[mavros_node-1] [WARN] [1796310080.338432839] [usv2.mavros.time]: TM: RTT too high for timesync: 26.30 ms.
+[mavros_node-1] [WARN] [1796310081.448951642] [usv2.mavros.time]: TM: RTT too high for timesync: 37.24 ms.
+[mavros_node-1] [WARN] [1796310082.534789430] [usv2.mavros.time]: TM: RTT too high for timesync: 22.63 ms.
+[mavros_node-1] [WARN] [1796310083.645776622] [usv2.mavros.time]: TM: RTT too high for timesync: 33.91 ms.
+[mavros_node-1] [WARN] [1796310084.731918521] [usv2.mavros.time]: TM: RTT too high for timesync: 19.86 ms.
+[mavros_node-1] [WARN] [1796310085.846309696] [usv2.mavros.time]: TM: RTT too high for timesync: 34.29 ms.
+[mavros_node-1] [WARN] [1796310086.933163075] [usv2.mavros.time]: TM: RTT too high for timesync: 21.13 ms.
+[mavros_node-1] [WARN] [1796310088.042619223] [usv2.mavros.time]: TM: RTT too high for timesync: 30.89 ms.
+[mavros_node-1] [WARN] [1796310089.131988962] [usv2.mavros.time]: TM: RTT too high for timesync: 20.68 ms.
+[mavros_node-1] [WARN] [1796310090.241118323] [usv2.mavros.time]: TM: RTT too high for timesync: 29.50 ms.
+[mavros_node-1] [WARN] [1796310091.347538311] [usv2.mavros.time]: TM: RTT too high for timesync: 35.60 ms.
+[mavros_node-1] [WARN] [1796310092.436152777] [usv2.mavros.time]: TM: RTT too high for timesync: 24.41 ms.
+[mavros_node-1] [WARN] [1796310093.546676130] [usv2.mavros.time]: TM: RTT too high for timesync: 34.79 ms.
+[mavros_node-1] [WARN] [1796310094.633204474] [usv2.mavros.time]: TM: RTT too high for timesync: 20.97 ms.
+[mavros_node-1] [WARN] [1796310095.745666886] [usv2.mavros.time]: TM: RTT too high for timesync: 33.60 ms.
+[mavros_node-1] [WARN] [1796310096.829381597] [usv2.mavros.time]: TM: RTT too high for timesync: 17.79 ms.
+[mavros_node-1] [WARN] [1796310097.937345289] [usv2.mavros.time]: TM: RTT too high for timesync: 26.35 ms.
+[mavros_node-1] [WARN] [1796310099.029554938] [usv2.mavros.time]: TM: RTT too high for timesync: 17.69 ms.
+[mavros_node-1] [WARN] [1796310100.133102656] [usv2.mavros.time]: TM: RTT too high for timesync: 21.78 ms.
+[mavros_node-1] [WARN] [1796310101.245352362] [usv2.mavros.time]: TM: RTT too high for timesync: 33.80 ms.
+[mavros_node-1] [WARN] [1796310102.342956091] [usv2.mavros.time]: TM: RTT too high for timesync: 31.69 ms.
+[mavros_node-1] [WARN] [1796310103.432190530] [usv2.mavros.time]: TM: RTT too high for timesync: 20.28 ms.
+[mavros_node-1] [WARN] [1796310104.532945876] [usv2.mavros.time]: TM: RTT too high for timesync: 21.81 ms.
+[mavros_node-1] [WARN] [1796310105.629450423] [usv2.mavros.time]: TM: RTT too high for timesync: 17.55 ms.
+[mavros_node-1] [WARN] [1796310106.746563032] [usv2.mavros.time]: TM: RTT too high for timesync: 34.47 ms.
+[mavros_node-1] [WARN] [1796310107.833555693] [usv2.mavros.time]: TM: RTT too high for timesync: 22.65 ms.
+[mavros_node-1] [WARN] [1796310108.944760797] [usv2.mavros.time]: TM: RTT too high for timesync: 33.08 ms.
+[mavros_node-1] [WARN] [1796310110.025281291] [usv2.mavros.time]: TM: RTT too high for timesync: 14.30 ms.
+[mavros_node-1] [WARN] [1796310111.128476600] [usv2.mavros.time]: TM: RTT too high for timesync: 16.83 ms.
+[mavros_node-1] [WARN] [1796310112.231502795] [usv2.mavros.time]: TM: RTT too high for timesync: 19.40 ms.
+[mavros_node-1] [WARN] [1796310113.326720755] [usv2.mavros.time]: TM: RTT too high for timesync: 14.78 ms.
+[mavros_node-1] [WARN] [1796310114.448709427] [usv2.mavros.time]: TM: RTT too high for timesync: 35.70 ms.
+[mavros_node-1] [WARN] [1796310115.545387808] [usv2.mavros.time]: TM: RTT too high for timesync: 34.38 ms.
+[mavros_node-1] [WARN] [1796310115.778073687] [usv2.mavros.sys]: New subscription discovered on topic '/usv2/mavros/statustext/recv', requesting incompatible QoS. No messages will be sent to it. Last incompatible policy: RELIABILITY_QOS_POLICY
+[mavros_node-1] [WARN] [1796310116.637529993] [usv2.mavros.time]: TM: RTT too high for timesync: 26.56 ms.
+[mavros_node-1] [WARN] [1796310117.728950831] [usv2.mavros.time]: TM: RTT too high for timesync: 16.73 ms.
+[mavros_node-1] [WARN] [1796310118.846174351] [usv2.mavros.time]: TM: RTT too high for timesync: 34.17 ms.
+[mavros_node-1] [WARN] [1796310119.934374739] [usv2.mavros.time]: TM: RTT too high for timesync: 22.76 ms.
+[mavros_node-1] [WARN] [1796310121.027488636] [usv2.mavros.time]: TM: RTT too high for timesync: 15.44 ms.
+[mavros_node-1] [WARN] [1796310122.139785286] [usv2.mavros.time]: TM: RTT too high for timesync: 27.85 ms.
+[mavros_node-1] [WARN] [1796310123.230923340] [usv2.mavros.time]: TM: RTT too high for timesync: 19.29 ms.
+[mavros_node-1] [WARN] [1796310124.342586712] [usv2.mavros.time]: TM: RTT too high for timesync: 30.46 ms.
+[mavros_node-1] [WARN] [1796310125.429115998] [usv2.mavros.time]: TM: RTT too high for timesync: 17.27 ms.
+[mavros_node-1] [WARN] [1796310126.537497810] [usv2.mavros.time]: TM: RTT too high for timesync: 26.54 ms.
+[mavros_node-1] [WARN] [1796310126.942912585] [usv2.mavros.param]: PR: Failed to get parameter type: ARMING_CHECK
+[mavros_node-1] [WARN] [1796310127.629602861] [usv2.mavros.time]: TM: RTT too high for timesync: 17.75 ms.
+[mavros_node-1] [WARN] [1796310128.734333165] [usv2.mavros.time]: TM: RTT too high for timesync: 21.87 ms.
+[mavros_node-1] [WARN] [1796310129.823702585] [usv2.mavros.time]: TM: RTT too high for timesync: 12.00 ms.
+[mavros_node-1] [WARN] [1796310130.936927794] [usv2.mavros.time]: TM: RTT too high for timesync: 24.99 ms.
+[mavros_node-1] [WARN] [1796310132.045686785] [usv2.mavros.time]: TM: RTT too high for timesync: 34.30 ms.
+[mavros_node-1] [WARN] [1796310133.134184201] [usv2.mavros.time]: TM: RTT too high for timesync: 22.80 ms.
+[mavros_node-1] [WARN] [1796310134.236985576] [usv2.mavros.time]: TM: RTT too high for timesync: 25.79 ms.
+[mavros_node-1] [WARN] [1796310135.349594796] [usv2.mavros.time]: TM: RTT too high for timesync: 37.17 ms.
+[mavros_node-1] [WARN] [1796310136.430301448] [usv2.mavros.time]: TM: RTT too high for timesync: 18.50 ms.
+[mavros_node-1] [WARN] [1796310137.533110226] [usv2.mavros.time]: TM: RTT too high for timesync: 22.26 ms.
+[mavros_node-1] [WARN] [1796310138.636447163] [usv2.mavros.time]: TM: RTT too high for timesync: 24.67 ms.
+[mavros_node-1] [WARN] [1796310139.749247001] [usv2.mavros.time]: TM: RTT too high for timesync: 38.18 ms.
+[mavros_node-1] [WARN] [1796310140.837441346] [usv2.mavros.time]: TM: RTT too high for timesync: 26.45 ms.
+[mavros_node-1] [WARN] [1796310141.946560164] [usv2.mavros.time]: TM: RTT too high for timesync: 34.59 ms.
+[mavros_node-1] [WARN] [1796310143.031960116] [usv2.mavros.time]: TM: RTT too high for timesync: 21.15 ms.
+[mavros_node-1] [WARN] [1796310144.136797039] [usv2.mavros.time]: TM: RTT too high for timesync: 25.34 ms.
+[mavros_node-1] [WARN] [1796310145.235495256] [usv2.mavros.time]: TM: RTT too high for timesync: 23.64 ms.
+[mavros_node-1] [WARN] [1796310146.334484069] [usv2.mavros.time]: TM: RTT too high for timesync: 22.31 ms.
+[mavros_node-1] [WARN] [1796310147.434800836] [usv2.mavros.time]: TM: RTT too high for timesync: 23.81 ms.
+[mavros_node-1] [WARN] [1796310148.527599175] [usv2.mavros.time]: TM: RTT too high for timesync: 16.37 ms.
+[mavros_node-1] [WARN] [1796310149.641220709] [usv2.mavros.time]: TM: RTT too high for timesync: 27.76 ms.
+[mavros_node-1] [WARN] [1796310150.740805925] [usv2.mavros.time]: TM: RTT too high for timesync: 30.00 ms.
+[mavros_node-1] [WARN] [1796310151.824199599] [usv2.mavros.time]: TM: RTT too high for timesync: 12.71 ms.
+[mavros_node-1] [WARN] [1796310152.945276904] [usv2.mavros.time]: TM: RTT too high for timesync: 33.60 ms.
+[mavros_node-1] [WARN] [1796310154.034562186] [usv2.mavros.time]: TM: RTT too high for timesync: 22.76 ms.
+[mavros_node-1] [WARN] [1796310155.145392158] [usv2.mavros.time]: TM: RTT too high for timesync: 33.86 ms.
+[mavros_node-1] [WARN] [1796310156.239500839] [usv2.mavros.time]: TM: RTT too high for timesync: 27.49 ms.
+[mavros_node-1] [WARN] [1796310157.326708091] [usv2.mavros.time]: TM: RTT too high for timesync: 15.10 ms.
+[mavros_node-1] [WARN] [1796310158.439864990] [usv2.mavros.time]: TM: RTT too high for timesync: 27.76 ms.
+[mavros_node-1] [WARN] [1796310159.550270720] [usv2.mavros.time]: TM: RTT too high for timesync: 38.51 ms.
+[mavros_node-1] [WARN] [1796310160.636303157] [usv2.mavros.time]: TM: RTT too high for timesync: 24.58 ms.
+[mavros_node-1] [WARN] [1796310161.748906222] [usv2.mavros.time]: TM: RTT too high for timesync: 36.60 ms.
+[mavros_node-1] [WARN] [1796310162.838585354] [usv2.mavros.time]: TM: RTT too high for timesync: 26.10 ms.
+[mavros_node-1] [WARN] [1796310163.946551101] [usv2.mavros.time]: TM: RTT too high for timesync: 34.44 ms.
+[mavros_node-1] [WARN] [1796310165.035741986] [usv2.mavros.time]: TM: RTT too high for timesync: 23.92 ms.
+[mavros_node-1] [WARN] [1796310166.145286487] [usv2.mavros.time]: TM: RTT too high for timesync: 33.82 ms.
+[mavros_node-1] [WARN] [1796310167.245301662] [usv2.mavros.time]: TM: RTT too high for timesync: 33.59 ms.
+[mavros_node-1] [WARN] [1796310168.341370239] [usv2.mavros.time]: TM: RTT too high for timesync: 29.52 ms.
+[mavros_node-1] [WARN] [1796310169.450681502] [usv2.mavros.time]: TM: RTT too high for timesync: 39.62 ms.
+[mavros_node-1] [WARN] [1796310170.529981179] [usv2.mavros.time]: TM: RTT too high for timesync: 17.94 ms.
+[mavros_node-1] [WARN] [1796310171.626850852] [usv2.mavros.time]: TM: RTT too high for timesync: 16.03 ms.
+[mavros_node-1] [WARN] [1796310172.748014336] [usv2.mavros.time]: TM: RTT too high for timesync: 35.81 ms.
+[mavros_node-1] [WARN] [1796310173.836183133] [usv2.mavros.time]: TM: RTT too high for timesync: 24.00 ms.
+[mavros_node-1] [WARN] [1796310174.941847235] [usv2.mavros.time]: TM: RTT too high for timesync: 29.40 ms.
+[mavros_node-1] [WARN] [1796310176.028600875] [usv2.mavros.time]: TM: RTT too high for timesync: 17.39 ms.
+[mavros_node-1] [WARN] [1796310177.137338837] [usv2.mavros.time]: TM: RTT too high for timesync: 26.11 ms.
+[mavros_node-1] [WARN] [1796310178.235597876] [usv2.mavros.time]: TM: RTT too high for timesync: 23.52 ms.
+[mavros_node-1] [WARN] [1796310179.335620774] [usv2.mavros.time]: TM: RTT too high for timesync: 23.54 ms.
+[mavros_node-1] [WARN] [1796310180.433177927] [usv2.mavros.time]: TM: RTT too high for timesync: 21.50 ms.
+[mavros_node-1] [WARN] [1796310181.531141579] [usv2.mavros.time]: TM: RTT too high for timesync: 18.90 ms.
+[mavros_node-1] [WARN] [1796310182.642378264] [usv2.mavros.time]: TM: RTT too high for timesync: 29.71 ms.
+[mavros_node-1] [WARN] [1796310183.740063080] [usv2.mavros.time]: TM: RTT too high for timesync: 28.83 ms.
+[mavros_node-1] [WARN] [1796310184.832015757] [usv2.mavros.time]: TM: RTT too high for timesync: 19.81 ms.
+[mavros_node-1] [WARN] [1796310185.947428570] [usv2.mavros.time]: TM: RTT too high for timesync: 35.99 ms.
+[mavros_node-1] [WARN] [1796310187.039125292] [usv2.mavros.time]: TM: RTT too high for timesync: 27.00 ms.
+[mavros_node-1] [WARN] [1796310188.128393975] [usv2.mavros.time]: TM: RTT too high for timesync: 16.87 ms.
+[mavros_node-1] [WARN] [1796310189.238153803] [usv2.mavros.time]: TM: RTT too high for timesync: 26.49 ms.
+[mavros_node-1] [WARN] [1796310190.330424055] [usv2.mavros.time]: TM: RTT too high for timesync: 18.45 ms.
+[mavros_node-1] [WARN] [1796310191.440875417] [usv2.mavros.time]: TM: RTT too high for timesync: 28.71 ms.
+[mavros_node-1] [WARN] [1796310192.530421711] [usv2.mavros.time]: TM: RTT too high for timesync: 18.77 ms.
+[mavros_node-1] [WARN] [1796310193.640372301] [usv2.mavros.time]: TM: RTT too high for timesync: 29.21 ms.
+[mavros_node-1] [WARN] [1796310194.729922275] [usv2.mavros.time]: TM: RTT too high for timesync: 18.31 ms.
+[mavros_node-1] [WARN] [1796310195.837905957] [usv2.mavros.time]: TM: RTT too high for timesync: 26.97 ms.
+[mavros_node-1] [WARN] [1796310196.929861926] [usv2.mavros.time]: TM: RTT too high for timesync: 17.90 ms.
+[mavros_node-1] [WARN] [1796310198.037126366] [usv2.mavros.time]: TM: RTT too high for timesync: 25.10 ms.
+[mavros_node-1] [WARN] [1796310199.134170887] [usv2.mavros.time]: TM: RTT too high for timesync: 23.10 ms.
+[mavros_node-1] [WARN] [1796310200.245712162] [usv2.mavros.time]: TM: RTT too high for timesync: 33.86 ms.
+[mavros_node-1] [WARN] [1796310201.333266958] [usv2.mavros.time]: TM: RTT too high for timesync: 22.37 ms.
+[mavros_node-1] [WARN] [1796310202.435567615] [usv2.mavros.time]: TM: RTT too high for timesync: 23.94 ms.
+[mavros_node-1] [WARN] [1796310203.529464891] [usv2.mavros.time]: TM: RTT too high for timesync: 18.52 ms.
+[mavros_node-1] [WARN] [1796310204.645295325] [usv2.mavros.time]: TM: RTT too high for timesync: 33.55 ms.
+[mavros_node-1] [WARN] [1796310205.740867871] [usv2.mavros.time]: TM: RTT too high for timesync: 28.88 ms.
+[mavros_node-1] [WARN] [1796310206.841170112] [usv2.mavros.time]: TM: RTT too high for timesync: 29.17 ms.
+[mavros_node-1] [WARN] [1796310207.949084735] [usv2.mavros.time]: TM: RTT too high for timesync: 37.12 ms.
+[mavros_node-1] [WARN] [1796310209.032426817] [usv2.mavros.time]: TM: RTT too high for timesync: 21.39 ms.
+[mavros_node-1] [WARN] [1796310210.132410881] [usv2.mavros.time]: TM: RTT too high for timesync: 20.84 ms.
+[mavros_node-1] [WARN] [1796310211.228041966] [usv2.mavros.time]: TM: RTT too high for timesync: 15.34 ms.
+[mavros_node-1] [WARN] [1796310212.346612229] [usv2.mavros.time]: TM: RTT too high for timesync: 35.22 ms.
+[mavros_node-1] [WARN] [1796310213.445839979] [usv2.mavros.time]: TM: RTT too high for timesync: 34.19 ms.
+[mavros_node-1] [WARN] [1796310214.539288750] [usv2.mavros.time]: TM: RTT too high for timesync: 27.60 ms.
+[mavros_node-1] [WARN] [1796310215.631869887] [usv2.mavros.time]: TM: RTT too high for timesync: 19.98 ms.
+[mavros_node-1] [WARN] [1796310216.745424135] [usv2.mavros.time]: TM: RTT too high for timesync: 33.85 ms.
+[mavros_node-1] [WARN] [1796310217.839824483] [usv2.mavros.time]: TM: RTT too high for timesync: 27.99 ms.
+[mavros_node-1] [WARN] [1796310218.931468340] [usv2.mavros.time]: TM: RTT too high for timesync: 19.68 ms.
+[mavros_node-1] [WARN] [1796310220.041040086] [usv2.mavros.time]: TM: RTT too high for timesync: 28.99 ms.
+[mavros_node-1] [WARN] [1796310221.133049690] [usv2.mavros.time]: TM: RTT too high for timesync: 21.52 ms.
+[mavros_node-1] [WARN] [1796310222.238187201] [usv2.mavros.time]: TM: RTT too high for timesync: 26.49 ms.
+[mavros_node-1] [WARN] [1796310223.330022330] [usv2.mavros.time]: TM: RTT too high for timesync: 18.57 ms.
+[mavros_node-1] [WARN] [1796310224.448242045] [usv2.mavros.time]: TM: RTT too high for timesync: 35.72 ms.
+[mavros_node-1] [WARN] [1796310225.533154515] [usv2.mavros.time]: TM: RTT too high for timesync: 21.44 ms.
+[mavros_node-1] [WARN] [1796310226.638401790] [usv2.mavros.time]: TM: RTT too high for timesync: 27.57 ms.
+[mavros_node-1] [WARN] [1796310227.731928625] [usv2.mavros.time]: TM: RTT too high for timesync: 19.91 ms.
+[mavros_node-1] [WARN] [1796310228.841161678] [usv2.mavros.time]: TM: RTT too high for timesync: 29.22 ms.
+[mavros_node-1] [WARN] [1796310229.927540767] [usv2.mavros.time]: TM: RTT too high for timesync: 15.64 ms.
+[mavros_node-1] [WARN] [1796310231.038927169] [usv2.mavros.time]: TM: RTT too high for timesync: 27.94 ms.
+[mavros_node-1] [WARN] [1796310232.130834274] [usv2.mavros.time]: TM: RTT too high for timesync: 19.18 ms.
+[mavros_node-1] [WARN] [1796310233.240532951] [usv2.mavros.time]: TM: RTT too high for timesync: 28.81 ms.
+[mavros_node-1] [WARN] [1796310234.342432234] [usv2.mavros.time]: TM: RTT too high for timesync: 30.87 ms.
+[mavros_node-1] [WARN] [1796310235.434366995] [usv2.mavros.time]: TM: RTT too high for timesync: 22.38 ms.
+[mavros_node-1] [WARN] [1796310236.530842683] [usv2.mavros.time]: TM: RTT too high for timesync: 20.04 ms.
+[mavros_node-1] [WARN] [1796310237.640717799] [usv2.mavros.time]: TM: RTT too high for timesync: 29.16 ms.
+[mavros_node-1] [WARN] [1796310238.750449901] [usv2.mavros.time]: TM: RTT too high for timesync: 38.41 ms.
+[mavros_node-1] [WARN] [1796310239.833166261] [usv2.mavros.time]: TM: RTT too high for timesync: 22.29 ms.
+[mavros_node-1] [WARN] [1796310240.937102214] [usv2.mavros.time]: TM: RTT too high for timesync: 25.53 ms.
+[mavros_node-1] [WARN] [1796310242.033126795] [usv2.mavros.time]: TM: RTT too high for timesync: 21.13 ms.
+[mavros_node-1] [WARN] [1796310243.133133691] [usv2.mavros.time]: TM: RTT too high for timesync: 21.21 ms.
+[mavros_node-1] [WARN] [1796310244.228779304] [usv2.mavros.time]: TM: RTT too high for timesync: 17.91 ms.
+[mavros_node-1] [WARN] [1796310245.342949075] [usv2.mavros.time]: TM: RTT too high for timesync: 31.39 ms.
+[mavros_node-1] [WARN] [1796310246.441899658] [usv2.mavros.time]: TM: RTT too high for timesync: 30.37 ms.
+[mavros_node-1] [WARN] [1796310247.534813205] [usv2.mavros.time]: TM: RTT too high for timesync: 22.87 ms.
+[mavros_node-1] [WARN] [1796310248.643690952] [usv2.mavros.time]: TM: RTT too high for timesync: 32.12 ms.
+[mavros_node-1] [WARN] [1796310249.738262228] [usv2.mavros.time]: TM: RTT too high for timesync: 26.49 ms.
+[mavros_node-1] [WARN] [1796310250.826180268] [usv2.mavros.time]: TM: RTT too high for timesync: 14.56 ms.
+[mavros_node-1] [WARN] [1796310251.937925443] [usv2.mavros.time]: TM: RTT too high for timesync: 26.03 ms.
+[mavros_node-1] [WARN] [1796310253.027206011] [usv2.mavros.time]: TM: RTT too high for timesync: 15.40 ms.
+[mavros_node-1] [WARN] [1796310254.138757287] [usv2.mavros.time]: TM: RTT too high for timesync: 27.18 ms.
+[mavros_node-1] [WARN] [1796310255.231680250] [usv2.mavros.time]: TM: RTT too high for timesync: 19.79 ms.
+[mavros_node-1] [WARN] [1796310256.339361961] [usv2.mavros.time]: TM: RTT too high for timesync: 27.64 ms.
+[mavros_node-1] [WARN] [1796310257.427188338] [usv2.mavros.time]: TM: RTT too high for timesync: 16.17 ms.
+[mavros_node-1] [WARN] [1796310258.537004486] [usv2.mavros.time]: TM: RTT too high for timesync: 25.07 ms.
+[mavros_node-1] [WARN] [1796310259.647034864] [usv2.mavros.time]: TM: RTT too high for timesync: 35.93 ms.
+[mavros_node-1] [WARN] [1796310260.734257760] [usv2.mavros.time]: TM: RTT too high for timesync: 22.38 ms.
+[mavros_node-1] [WARN] [1796310261.847233060] [usv2.mavros.time]: TM: RTT too high for timesync: 35.48 ms.
+[mavros_node-1] [WARN] [1796310262.932376993] [usv2.mavros.time]: TM: RTT too high for timesync: 20.60 ms.
+[mavros_node-1] [WARN] [1796310264.032258940] [usv2.mavros.time]: TM: RTT too high for timesync: 20.55 ms.
+[mavros_node-1] [WARN] [1796310265.141983812] [usv2.mavros.time]: TM: RTT too high for timesync: 30.76 ms.
+[mavros_node-1] [WARN] [1796310266.229771231] [usv2.mavros.time]: TM: RTT too high for timesync: 18.21 ms.
+[mavros_node-1] [WARN] [1796310267.330881645] [usv2.mavros.time]: TM: RTT too high for timesync: 19.74 ms.
+[mavros_node-1] [WARN] [1796310268.431270920] [usv2.mavros.time]: TM: RTT too high for timesync: 19.94 ms.
+[mavros_node-1] [WARN] [1796310269.549029003] [usv2.mavros.time]: TM: RTT too high for timesync: 36.98 ms.
+[mavros_node-1] [WARN] [1796310270.634804640] [usv2.mavros.time]: TM: RTT too high for timesync: 22.74 ms.
+[mavros_node-1] [WARN] [1796310271.747582669] [usv2.mavros.time]: TM: RTT too high for timesync: 36.60 ms.
+[mavros_node-1] [WARN] [1796310272.848664000] [usv2.mavros.time]: TM: RTT too high for timesync: 36.70 ms.
+[mavros_node-1] [WARN] [1796310273.932183041] [usv2.mavros.time]: TM: RTT too high for timesync: 20.38 ms.
+[mavros_node-1] [WARN] [1796310275.029147404] [usv2.mavros.time]: TM: RTT too high for timesync: 17.07 ms.
+[mavros_node-1] [WARN] [1796310276.130877907] [usv2.mavros.time]: TM: RTT too high for timesync: 19.10 ms.
+[mavros_node-1] [WARN] [1796310277.229560223] [usv2.mavros.time]: TM: RTT too high for timesync: 17.91 ms.
+[mavros_node-1] [WARN] [1796310278.345162118] [usv2.mavros.time]: TM: RTT too high for timesync: 33.94 ms.
+[mavros_node-1] [WARN] [1796310279.437751535] [usv2.mavros.time]: TM: RTT too high for timesync: 25.63 ms.
+[mavros_node-1] [WARN] [1796310280.537176214] [usv2.mavros.time]: TM: RTT too high for timesync: 24.86 ms.
+[mavros_node-1] [WARN] [1796310281.625841878] [usv2.mavros.time]: TM: RTT too high for timesync: 13.90 ms.
+[mavros_node-1] [WARN] [1796310282.739644210] [usv2.mavros.time]: TM: RTT too high for timesync: 28.08 ms.
+[mavros_node-1] [WARN] [1796310283.834273488] [usv2.mavros.time]: TM: RTT too high for timesync: 22.39 ms.
+[mavros_node-1] [WARN] [1796310284.944115574] [usv2.mavros.time]: TM: RTT too high for timesync: 31.93 ms.
+[mavros_node-1] [WARN] [1796310286.034999259] [usv2.mavros.time]: TM: RTT too high for timesync: 23.40 ms.
+[mavros_node-1] [WARN] [1796310287.142564467] [usv2.mavros.time]: TM: RTT too high for timesync: 31.73 ms.
+[mavros_node-1] [WARN] [1796310288.235248609] [usv2.mavros.time]: TM: RTT too high for timesync: 23.67 ms.
+[mavros_node-1] [WARN] [1796310289.347500981] [usv2.mavros.time]: TM: RTT too high for timesync: 36.47 ms.
+[mavros_node-1] [WARN] [1796310290.437414221] [usv2.mavros.time]: TM: RTT too high for timesync: 25.29 ms.
+[mavros_node-1] [WARN] [1796310291.547133448] [usv2.mavros.time]: TM: RTT too high for timesync: 36.02 ms.
+[mavros_node-1] [WARN] [1796310292.638785327] [usv2.mavros.time]: TM: RTT too high for timesync: 26.19 ms.
+[mavros_node-1] [WARN] [1796310293.744162784] [usv2.mavros.time]: TM: RTT too high for timesync: 31.86 ms.
+[mavros_node-1] [WARN] [1796310294.834138304] [usv2.mavros.time]: TM: RTT too high for timesync: 21.44 ms.
+[mavros_node-1] [WARN] [1796310295.943518122] [usv2.mavros.time]: TM: RTT too high for timesync: 31.95 ms.
+[mavros_node-1] [WARN] [1796310297.037568836] [usv2.mavros.time]: TM: RTT too high for timesync: 26.68 ms.
+[mavros_node-1] [WARN] [1796310298.141829019] [usv2.mavros.time]: TM: RTT too high for timesync: 30.47 ms.
+[mavros_node-1] [WARN] [1796310299.246735026] [usv2.mavros.time]: TM: RTT too high for timesync: 35.95 ms.
+[mavros_node-1] [WARN] [1796310300.345198717] [usv2.mavros.time]: TM: RTT too high for timesync: 33.15 ms.
+[mavros_node-1] [WARN] [1796310301.438588161] [usv2.mavros.time]: TM: RTT too high for timesync: 26.98 ms.
+[mavros_node-1] [WARN] [1796310302.530734409] [usv2.mavros.time]: TM: RTT too high for timesync: 19.56 ms.
+[mavros_node-1] [WARN] [1796310303.637540571] [usv2.mavros.time]: TM: RTT too high for timesync: 25.01 ms.
+[mavros_node-1] [WARN] [1796310304.748081370] [usv2.mavros.time]: TM: RTT too high for timesync: 36.18 ms.
+[mavros_node-1] [WARN] [1796310305.828692649] [usv2.mavros.time]: TM: RTT too high for timesync: 17.82 ms.
+[mavros_node-1] [WARN] [1796310306.932021812] [usv2.mavros.time]: TM: RTT too high for timesync: 20.12 ms.
+[mavros_node-1] [WARN] [1796310308.032250294] [usv2.mavros.time]: TM: RTT too high for timesync: 21.34 ms.
+[mavros_node-1] [WARN] [1796310309.127239318] [usv2.mavros.time]: TM: RTT too high for timesync: 15.31 ms.
+[mavros_node-1] [WARN] [1796310310.246056046] [usv2.mavros.time]: TM: RTT too high for timesync: 33.64 ms.
+[mavros_node-1] [WARN] [1796310311.342487054] [usv2.mavros.time]: TM: RTT too high for timesync: 30.86 ms.
+[mavros_node-1] [WARN] [1796310312.434957690] [usv2.mavros.time]: TM: RTT too high for timesync: 22.97 ms.
+[mavros_node-1] [WARN] [1796310313.530449341] [usv2.mavros.time]: TM: RTT too high for timesync: 19.12 ms.
+[mavros_node-1] [WARN] [1796310314.641945451] [usv2.mavros.time]: TM: RTT too high for timesync: 29.90 ms.
+[mavros_node-1] [WARN] [1796310315.735692335] [usv2.mavros.time]: TM: RTT too high for timesync: 23.60 ms.
+[mavros_node-1] [WARN] [1796310316.843878450] [usv2.mavros.time]: TM: RTT too high for timesync: 31.74 ms.
+[mavros_node-1] [WARN] [1796310317.934378542] [usv2.mavros.time]: TM: RTT too high for timesync: 22.25 ms.
+[mavros_node-1] [WARN] [1796310319.046802599] [usv2.mavros.time]: TM: RTT too high for timesync: 34.26 ms.
+[mavros_node-1] [WARN] [1796310320.138282864] [usv2.mavros.time]: TM: RTT too high for timesync: 26.18 ms.
+[mavros_node-1] [WARN] [1796310321.248534349] [usv2.mavros.time]: TM: RTT too high for timesync: 35.21 ms.
+[mavros_node-1] [WARN] [1796310322.337964255] [usv2.mavros.time]: TM: RTT too high for timesync: 26.31 ms.
+[mavros_node-1] [WARN] [1796310323.448968215] [usv2.mavros.time]: TM: RTT too high for timesync: 36.70 ms.
+[mavros_node-1] [WARN] [1796310324.537928863] [usv2.mavros.time]: TM: RTT too high for timesync: 25.72 ms.
+[mavros_node-1] [WARN] [1796310325.645198699] [usv2.mavros.time]: TM: RTT too high for timesync: 33.11 ms.
+[mavros_node-1] [WARN] [1796310326.733437383] [usv2.mavros.time]: TM: RTT too high for timesync: 21.19 ms.
+[mavros_node-1] [WARN] [1796310327.844599910] [usv2.mavros.time]: TM: RTT too high for timesync: 32.76 ms.
+[mavros_node-1] [WARN] [1796310328.930211203] [usv2.mavros.time]: TM: RTT too high for timesync: 18.32 ms.
+[mavros_node-1] [WARN] [1796310330.042362232] [usv2.mavros.time]: TM: RTT too high for timesync: 31.48 ms.
+[mavros_node-1] [WARN] [1796310331.145400653] [usv2.mavros.time]: TM: RTT too high for timesync: 34.13 ms.
+[mavros_node-1] [WARN] [1796310332.243431248] [usv2.mavros.time]: TM: RTT too high for timesync: 31.27 ms.
+[mavros_node-1] [WARN] [1796310333.341848682] [usv2.mavros.time]: TM: RTT too high for timesync: 30.48 ms.
+[mavros_node-1] [WARN] [1796310334.434325742] [usv2.mavros.time]: TM: RTT too high for timesync: 21.82 ms.
+[mavros_node-1] [WARN] [1796310335.545410069] [usv2.mavros.time]: TM: RTT too high for timesync: 34.53 ms.
+[mavros_node-1] [WARN] [1796310336.627943607] [usv2.mavros.time]: TM: RTT too high for timesync: 16.86 ms.
+[mavros_node-1] [WARN] [1796310337.735593229] [usv2.mavros.time]: TM: RTT too high for timesync: 24.10 ms.
+[mavros_node-1] [WARN] [1796310338.836085413] [usv2.mavros.time]: TM: RTT too high for timesync: 25.13 ms.
+[mavros_node-1] [WARN] [1796310339.935165793] [usv2.mavros.time]: TM: RTT too high for timesync: 24.19 ms.
+[mavros_node-1] [WARN] [1796310341.033510862] [usv2.mavros.time]: TM: RTT too high for timesync: 22.13 ms.
+[mavros_node-1] [WARN] [1796310342.126776926] [usv2.mavros.time]: TM: RTT too high for timesync: 15.87 ms.
+[mavros_node-1] [WARN] [1796310343.247419541] [usv2.mavros.time]: TM: RTT too high for timesync: 35.86 ms.
+[mavros_node-1] [WARN] [1796310344.339913778] [usv2.mavros.time]: TM: RTT too high for timesync: 28.49 ms.
+[mavros_node-1] [WARN] [1796310345.430551970] [usv2.mavros.time]: TM: RTT too high for timesync: 18.40 ms.
+[mavros_node-1] [WARN] [1796310346.545158230] [usv2.mavros.time]: TM: RTT too high for timesync: 34.12 ms.
+[mavros_node-1] [WARN] [1796310347.637484547] [usv2.mavros.time]: TM: RTT too high for timesync: 25.60 ms.
+[mavros_node-1] [WARN] [1796310348.739394776] [usv2.mavros.time]: TM: RTT too high for timesync: 27.69 ms.
+[mavros_node-1] [WARN] [1796310349.843306050] [usv2.mavros.time]: TM: RTT too high for timesync: 31.61 ms.
+[mavros_node-1] [WARN] [1796310350.929701379] [usv2.mavros.time]: TM: RTT too high for timesync: 18.10 ms.
+[mavros_node-1] [WARN] [1796310352.039709664] [usv2.mavros.time]: TM: RTT too high for timesync: 27.80 ms.
+[mavros_node-1] [WARN] [1796310353.130488392] [usv2.mavros.time]: TM: RTT too high for timesync: 18.94 ms.
+[mavros_node-1] [WARN] [1796310354.244333281] [usv2.mavros.time]: TM: RTT too high for timesync: 31.95 ms.
+[mavros_node-1] [WARN] [1796310355.335618008] [usv2.mavros.time]: TM: RTT too high for timesync: 23.07 ms.
+[mavros_node-1] [WARN] [1796310356.440662854] [usv2.mavros.time]: TM: RTT too high for timesync: 28.43 ms.
+[mavros_node-1] [WARN] [1796310357.528471382] [usv2.mavros.time]: TM: RTT too high for timesync: 17.14 ms.
+[mavros_node-1] [WARN] [1796310358.647568585] [usv2.mavros.time]: TM: RTT too high for timesync: 36.69 ms.
+[mavros_node-1] [WARN] [1796310359.728455094] [usv2.mavros.time]: TM: RTT too high for timesync: 16.34 ms.
+[mavros_node-1] [WARN] [1796310360.830512906] [usv2.mavros.time]: TM: RTT too high for timesync: 19.34 ms.
+[mavros_node-1] [WARN] [1796310361.946646169] [usv2.mavros.time]: TM: RTT too high for timesync: 35.35 ms.
+[mavros_node-1] [WARN] [1796310363.028255535] [usv2.mavros.time]: TM: RTT too high for timesync: 17.28 ms.
+[mavros_node-1] [WARN] [1796310364.130760541] [usv2.mavros.time]: TM: RTT too high for timesync: 19.41 ms.
+[mavros_node-1] [WARN] [1796310365.245806932] [usv2.mavros.time]: TM: RTT too high for timesync: 33.54 ms.
+[mavros_node-1] [WARN] [1796310366.342867366] [usv2.mavros.time]: TM: RTT too high for timesync: 30.83 ms.
+[mavros_node-1] [WARN] [1796310367.430963414] [usv2.mavros.time]: TM: RTT too high for timesync: 20.16 ms.
+[mavros_node-1] [WARN] [1796310368.538382123] [usv2.mavros.time]: TM: RTT too high for timesync: 25.98 ms.
+[mavros_node-1] [WARN] [1796310369.643485352] [usv2.mavros.time]: TM: RTT too high for timesync: 31.79 ms.
+[mavros_node-1] [WARN] [1796310370.746046508] [usv2.mavros.time]: TM: RTT too high for timesync: 35.06 ms.
+[mavros_node-1] [WARN] [1796310371.841579214] [usv2.mavros.time]: TM: RTT too high for timesync: 29.85 ms.
+[mavros_node-1] [WARN] [1796310372.939774408] [usv2.mavros.time]: TM: RTT too high for timesync: 27.74 ms.
+[mavros_node-1] [WARN] [1796310374.038343261] [usv2.mavros.time]: TM: RTT too high for timesync: 27.20 ms.
+[mavros_node-1] [WARN] [1796310375.137288239] [usv2.mavros.time]: TM: RTT too high for timesync: 25.90 ms.
+[mavros_node-1] [WARN] [1796310376.231461407] [usv2.mavros.time]: TM: RTT too high for timesync: 19.13 ms.
+[mavros_node-1] [WARN] [1796310377.342676484] [usv2.mavros.time]: TM: RTT too high for timesync: 30.23 ms.
+[mavros_node-1] [WARN] [1796310378.449811432] [usv2.mavros.time]: TM: RTT too high for timesync: 38.97 ms.
+[mavros_node-1] [WARN] [1796310379.529252622] [usv2.mavros.time]: TM: RTT too high for timesync: 18.11 ms.
+[mavros_node-1] [WARN] [1796310380.639264400] [usv2.mavros.time]: TM: RTT too high for timesync: 26.83 ms.
+[mavros_node-1] [WARN] [1796310381.737321681] [usv2.mavros.time]: TM: RTT too high for timesync: 25.34 ms.
+[mavros_node-1] [WARN] [1796310382.841672446] [usv2.mavros.time]: TM: RTT too high for timesync: 29.90 ms.
+[mavros_node-1] [WARN] [1796310383.932781708] [usv2.mavros.time]: TM: RTT too high for timesync: 20.91 ms.
+[mavros_node-1] [WARN] [1796310385.040045244] [usv2.mavros.time]: TM: RTT too high for timesync: 28.02 ms.
+[mavros_node-1] [WARN] [1796310386.134466480] [usv2.mavros.time]: TM: RTT too high for timesync: 23.23 ms.
+[mavros_node-1] [WARN] [1796310387.245375151] [usv2.mavros.time]: TM: RTT too high for timesync: 33.39 ms.
+[mavros_node-1] [WARN] [1796310388.335476277] [usv2.mavros.time]: TM: RTT too high for timesync: 24.27 ms.
+[mavros_node-1] [WARN] [1796310389.441110095] [usv2.mavros.time]: TM: RTT too high for timesync: 30.14 ms.
+[mavros_node-1] [WARN] [1796310390.531869204] [usv2.mavros.time]: TM: RTT too high for timesync: 19.66 ms.
+[mavros_node-1] [WARN] [1796310391.648954605] [usv2.mavros.time]: TM: RTT too high for timesync: 37.30 ms.
+[mavros_node-1] [WARN] [1796310392.739959553] [usv2.mavros.time]: TM: RTT too high for timesync: 27.96 ms.
+[mavros_node-1] [WARN] [1796310393.833100622] [usv2.mavros.time]: TM: RTT too high for timesync: 22.19 ms.
+[mavros_node-1] [WARN] [1796310394.938911078] [usv2.mavros.time]: TM: RTT too high for timesync: 26.58 ms.
+[mavros_node-1] [WARN] [1796310396.039510525] [usv2.mavros.time]: TM: RTT too high for timesync: 27.55 ms.
+[mavros_node-1] [WARN] [1796310397.134334372] [usv2.mavros.time]: TM: RTT too high for timesync: 22.98 ms.
+[mavros_node-1] [WARN] [1796310398.244572730] [usv2.mavros.time]: TM: RTT too high for timesync: 33.62 ms.
+[mavros_node-1] [WARN] [1796310399.338283544] [usv2.mavros.time]: TM: RTT too high for timesync: 25.68 ms.
+[mavros_node-1] [WARN] [1796310400.441163199] [usv2.mavros.time]: TM: RTT too high for timesync: 29.76 ms.
+[mavros_node-1] [WARN] [1796310401.550521330] [usv2.mavros.time]: TM: RTT too high for timesync: 39.72 ms.
+[mavros_node-1] [WARN] [1796310402.626723079] [usv2.mavros.time]: TM: RTT too high for timesync: 14.98 ms.
+[mavros_node-1] [WARN] [1796310403.728890620] [usv2.mavros.time]: TM: RTT too high for timesync: 17.09 ms.
+[mavros_node-1] [WARN] [1796310404.848178820] [usv2.mavros.time]: TM: RTT too high for timesync: 37.10 ms.
+[mavros_node-1] [WARN] [1796310405.945696093] [usv2.mavros.time]: TM: RTT too high for timesync: 34.81 ms.
+[mavros_node-1] [WARN] [1796310407.039563800] [usv2.mavros.time]: TM: RTT too high for timesync: 27.31 ms.
+[mavros_node-1] [WARN] [1796310408.135951770] [usv2.mavros.time]: TM: RTT too high for timesync: 25.06 ms.
+[mavros_node-1] [WARN] [1796310409.229354502] [usv2.mavros.time]: TM: RTT too high for timesync: 17.71 ms.
+[mavros_node-1] [WARN] [1796310410.342893706] [usv2.mavros.time]: TM: RTT too high for timesync: 31.61 ms.
+[mavros_node-1] [WARN] [1796310411.435354105] [usv2.mavros.time]: TM: RTT too high for timesync: 22.94 ms.
+[mavros_node-1] [WARN] [1796310412.545644741] [usv2.mavros.time]: TM: RTT too high for timesync: 34.12 ms.
+[mavros_node-1] [WARN] [1796310413.635424848] [usv2.mavros.time]: TM: RTT too high for timesync: 23.87 ms.
+[mavros_node-1] [WARN] [1796310414.751903485] [usv2.mavros.time]: TM: RTT too high for timesync: 40.27 ms.
+[mavros_node-1] [WARN] [1796310415.840063152] [usv2.mavros.time]: TM: RTT too high for timesync: 28.49 ms.
+[mavros_node-1] [WARN] [1796310416.950067379] [usv2.mavros.time]: TM: RTT too high for timesync: 38.03 ms.
+[mavros_node-1] [WARN] [1796310418.041011800] [usv2.mavros.time]: TM: RTT too high for timesync: 29.43 ms.
+[mavros_node-1] [WARN] [1796310419.129510058] [usv2.mavros.time]: TM: RTT too high for timesync: 18.20 ms.
+[mavros_node-1] [WARN] [1796310420.237160929] [usv2.mavros.time]: TM: RTT too high for timesync: 25.24 ms.
+[mavros_node-1] [WARN] [1796310421.326047228] [usv2.mavros.time]: TM: RTT too high for timesync: 15.24 ms.
+[mavros_node-1] [WARN] [1796310422.435562334] [usv2.mavros.time]: TM: RTT too high for timesync: 24.63 ms.
+[mavros_node-1] [WARN] [1796310423.545520770] [usv2.mavros.time]: TM: RTT too high for timesync: 34.73 ms.
+[mavros_node-1] [WARN] [1796310424.641222356] [usv2.mavros.time]: TM: RTT too high for timesync: 29.25 ms.
+[mavros_node-1] [WARN] [1796310425.736908436] [usv2.mavros.time]: TM: RTT too high for timesync: 25.81 ms.
+[mavros_node-1] [WARN] [1796310426.846788754] [usv2.mavros.time]: TM: RTT too high for timesync: 34.66 ms.
+[mavros_node-1] [WARN] [1796310427.930055293] [usv2.mavros.time]: TM: RTT too high for timesync: 17.96 ms.
+[mavros_node-1] [WARN] [1796310429.031572168] [usv2.mavros.time]: TM: RTT too high for timesync: 20.56 ms.
+[mavros_node-1] [WARN] [1796310430.147265116] [usv2.mavros.time]: TM: RTT too high for timesync: 35.53 ms.
+[mavros_node-1] [WARN] [1796310431.235818944] [usv2.mavros.time]: TM: RTT too high for timesync: 24.07 ms.
+[mavros_node-1] [WARN] [1796310432.348096294] [usv2.mavros.time]: TM: RTT too high for timesync: 37.16 ms.
+[mavros_node-1] [WARN] [1796310433.433761149] [usv2.mavros.time]: TM: RTT too high for timesync: 22.69 ms.
+[mavros_node-1] [WARN] [1796310434.539963697] [usv2.mavros.time]: TM: RTT too high for timesync: 27.76 ms.
+[mavros_node-1] [WARN] [1796310435.639761769] [usv2.mavros.time]: TM: RTT too high for timesync: 27.98 ms.
+[mavros_node-1] [WARN] [1796310436.740536631] [usv2.mavros.time]: TM: RTT too high for timesync: 28.20 ms.
+[mavros_node-1] [WARN] [1796310437.839700273] [usv2.mavros.time]: TM: RTT too high for timesync: 27.79 ms.
+[mavros_node-1] [WARN] [1796310438.936362218] [usv2.mavros.time]: TM: RTT too high for timesync: 25.34 ms.
+[mavros_node-1] [WARN] [1796310440.030012962] [usv2.mavros.time]: TM: RTT too high for timesync: 17.46 ms.
+[mavros_node-1] [WARN] [1796310441.147003399] [usv2.mavros.time]: TM: RTT too high for timesync: 36.05 ms.
+[mavros_node-1] [WARN] [1796310442.239517842] [usv2.mavros.time]: TM: RTT too high for timesync: 27.17 ms.
+[mavros_node-1] [WARN] [1796310443.333043713] [usv2.mavros.time]: TM: RTT too high for timesync: 21.06 ms.
+[mavros_node-1] [WARN] [1796310444.446863074] [usv2.mavros.time]: TM: RTT too high for timesync: 35.73 ms.
+[mavros_node-1] [WARN] [1796310445.534267966] [usv2.mavros.time]: TM: RTT too high for timesync: 22.51 ms.
+[mavros_node-1] [WARN] [1796310446.645135615] [usv2.mavros.time]: TM: RTT too high for timesync: 33.36 ms.
+[mavros_node-1] [WARN] [1796310447.740140666] [usv2.mavros.time]: TM: RTT too high for timesync: 28.13 ms.
+[mavros_node-1] [WARN] [1796310449.040562221] [usv2.mavros.time]: TM: RTT too high for timesync: 128.17 ms.
+[mavros_node-1] [WARN] [1796310450.685171292] [usv2.mavros.time]: TM: RTT too high for timesync: 73.06 ms.
+[mavros_node-1] [WARN] [1796310452.433652216] [usv2.mavros.time]: TM: RTT too high for timesync: 221.86 ms.
+[mavros_node-1] [WARN] [1796310453.901301727] [usv2.mavros.time]: TM: RTT too high for timesync: 89.36 ms.
+[mavros_node-1] [WARN] [1796310454.931902850] [usv2.mavros.time]: TM: RTT too high for timesync: 21.02 ms.
+[mavros_node-1] [WARN] [1796310456.043309856] [usv2.mavros.time]: TM: RTT too high for timesync: 31.63 ms.
+[mavros_node-1] [WARN] [1796310457.135366030] [usv2.mavros.time]: TM: RTT too high for timesync: 24.57 ms.
+[mavros_node-1] [WARN] [1796310458.250392753] [usv2.mavros.time]: TM: RTT too high for timesync: 39.16 ms.
+[mavros_node-1] [WARN] [1796310459.335871334] [usv2.mavros.time]: TM: RTT too high for timesync: 24.15 ms.
+[mavros_node-1] [WARN] [1796310460.441330169] [usv2.mavros.time]: TM: RTT too high for timesync: 29.44 ms.
+[mavros_node-1] [WARN] [1796310461.535303973] [usv2.mavros.time]: TM: RTT too high for timesync: 22.73 ms.
+[mavros_node-1] [WARN] [1796310462.630548883] [usv2.mavros.time]: TM: RTT too high for timesync: 18.58 ms.
+[mavros_node-1] [WARN] [1796310463.745849285] [usv2.mavros.time]: TM: RTT too high for timesync: 35.02 ms.
+[mavros_node-1] [WARN] [1796310464.829762933] [usv2.mavros.time]: TM: RTT too high for timesync: 18.06 ms.
+[mavros_node-1] [WARN] [1796310465.937159573] [usv2.mavros.time]: TM: RTT too high for timesync: 25.24 ms.
+[mavros_node-1] [WARN] [1796310467.037160603] [usv2.mavros.time]: TM: RTT too high for timesync: 25.51 ms.
+[mavros_node-1] [WARN] [1796310468.138363047] [usv2.mavros.time]: TM: RTT too high for timesync: 26.50 ms.
+[mavros_node-1] [WARN] [1796310469.240019787] [usv2.mavros.time]: TM: RTT too high for timesync: 28.87 ms.
+[mavros_node-1] [WARN] [1796310470.339166686] [usv2.mavros.time]: TM: RTT too high for timesync: 26.79 ms.
+[mavros_node-1] [WARN] [1796310471.433333284] [usv2.mavros.time]: TM: RTT too high for timesync: 21.42 ms.
+[mavros_node-1] [WARN] [1796310472.546992106] [usv2.mavros.time]: TM: RTT too high for timesync: 35.40 ms.
+[mavros_node-1] [WARN] [1796310473.643125564] [usv2.mavros.time]: TM: RTT too high for timesync: 31.31 ms.
+[mavros_node-1] [WARN] [1796310474.735053666] [usv2.mavros.time]: TM: RTT too high for timesync: 23.38 ms.
+[mavros_node-1] [WARN] [1796310475.827149872] [usv2.mavros.time]: TM: RTT too high for timesync: 16.08 ms.
+[mavros_node-1] [WARN] [1796310476.935898775] [usv2.mavros.time]: TM: RTT too high for timesync: 24.26 ms.
+[mavros_node-1] [WARN] [1796310478.027304747] [usv2.mavros.time]: TM: RTT too high for timesync: 15.35 ms.
+[mavros_node-1] [WARN] [1796310479.142178980] [usv2.mavros.time]: TM: RTT too high for timesync: 30.93 ms.
+[mavros_node-1] [WARN] [1796310480.232373272] [usv2.mavros.time]: TM: RTT too high for timesync: 19.91 ms.
+[mavros_node-1] [WARN] [1796310481.341343592] [usv2.mavros.time]: TM: RTT too high for timesync: 29.37 ms.
+[mavros_node-1] [WARN] [1796310482.428953239] [usv2.mavros.time]: TM: RTT too high for timesync: 17.00 ms.
+[mavros_node-1] [WARN] [1796310483.542448569] [usv2.mavros.time]: TM: RTT too high for timesync: 30.02 ms.
+[mavros_node-1] [WARN] [1796310484.631750033] [usv2.mavros.time]: TM: RTT too high for timesync: 19.54 ms.
+[mavros_node-1] [WARN] [1796310485.739735755] [usv2.mavros.time]: TM: RTT too high for timesync: 27.89 ms.
+[mavros_node-1] [WARN] [1796310486.828847049] [usv2.mavros.time]: TM: RTT too high for timesync: 16.66 ms.
+[mavros_node-1] [WARN] [1796310487.939969012] [usv2.mavros.time]: TM: RTT too high for timesync: 27.98 ms.
+[mavros_node-1] [WARN] [1796310489.028876448] [usv2.mavros.time]: TM: RTT too high for timesync: 17.07 ms.
+[mavros_node-1] [WARN] [1796310490.144939630] [usv2.mavros.time]: TM: RTT too high for timesync: 33.66 ms.
+[mavros_node-1] [WARN] [1796310491.237303502] [usv2.mavros.time]: TM: RTT too high for timesync: 26.47 ms.
+[mavros_node-1] [WARN] [1796310492.338819762] [usv2.mavros.time]: TM: RTT too high for timesync: 26.94 ms.
+[mavros_node-1] [WARN] [1796310493.442423577] [usv2.mavros.time]: TM: RTT too high for timesync: 30.69 ms.
+[mavros_node-1] [WARN] [1796310494.533689347] [usv2.mavros.time]: TM: RTT too high for timesync: 22.08 ms.
+[mavros_node-1] [WARN] [1796310495.647041874] [usv2.mavros.time]: TM: RTT too high for timesync: 35.43 ms.
+[mavros_node-1] [WARN] [1796310496.737458744] [usv2.mavros.time]: TM: RTT too high for timesync: 26.17 ms.
+[mavros_node-1] [WARN] [1796310497.842163626] [usv2.mavros.time]: TM: RTT too high for timesync: 30.05 ms.
+[mavros_node-1] [WARN] [1796310498.946037714] [usv2.mavros.time]: TM: RTT too high for timesync: 34.30 ms.
+[mavros_node-1] [WARN] [1796310500.023894136] [usv2.mavros.time]: TM: RTT too high for timesync: 13.02 ms.
+[mavros_node-1] [WARN] [1796310501.147953835] [usv2.mavros.time]: TM: RTT too high for timesync: 36.32 ms.
+[mavros_node-1] [WARN] [1796310502.244833651] [usv2.mavros.time]: TM: RTT too high for timesync: 33.08 ms.
+[mavros_node-1] [WARN] [1796310503.341618915] [usv2.mavros.time]: TM: RTT too high for timesync: 30.07 ms.
+[mavros_node-1] [WARN] [1796310504.439805742] [usv2.mavros.time]: TM: RTT too high for timesync: 27.73 ms.
+[mavros_node-1] [WARN] [1796310505.534058068] [usv2.mavros.time]: TM: RTT too high for timesync: 22.36 ms.
+[mavros_node-1] [WARN] [1796310506.645229788] [usv2.mavros.time]: TM: RTT too high for timesync: 34.21 ms.
+[mavros_node-1] [WARN] [1796310507.738524522] [usv2.mavros.time]: TM: RTT too high for timesync: 26.77 ms.
+[mavros_node-1] [WARN] [1796310508.828296349] [usv2.mavros.time]: TM: RTT too high for timesync: 16.55 ms.
+[mavros_node-1] [WARN] [1796310509.944566962] [usv2.mavros.time]: TM: RTT too high for timesync: 32.59 ms.
+[mavros_node-1] [WARN] [1796310511.034898611] [usv2.mavros.time]: TM: RTT too high for timesync: 23.21 ms.
+[mavros_node-1] [WARN] [1796310512.143920907] [usv2.mavros.time]: TM: RTT too high for timesync: 32.34 ms.
+[mavros_node-1] [WARN] [1796310513.232803331] [usv2.mavros.time]: TM: RTT too high for timesync: 20.80 ms.
+[mavros_node-1] [WARN] [1796310514.343810993] [usv2.mavros.time]: TM: RTT too high for timesync: 32.20 ms.
+[mavros_node-1] [WARN] [1796310515.433172328] [usv2.mavros.time]: TM: RTT too high for timesync: 21.17 ms.
+[mavros_node-1] [WARN] [1796310516.545524548] [usv2.mavros.time]: TM: RTT too high for timesync: 33.74 ms.
+[mavros_node-1] [WARN] [1796310517.635237164] [usv2.mavros.time]: TM: RTT too high for timesync: 23.58 ms.
+[mavros_node-1] [WARN] [1796310518.741399859] [usv2.mavros.time]: TM: RTT too high for timesync: 29.73 ms.
+[mavros_node-1] [WARN] [1796310519.829062904] [usv2.mavros.time]: TM: RTT too high for timesync: 17.43 ms.
+[mavros_node-1] [WARN] [1796310520.939282394] [usv2.mavros.time]: TM: RTT too high for timesync: 27.32 ms.
+[mavros_node-1] [WARN] [1796310522.034343586] [usv2.mavros.time]: TM: RTT too high for timesync: 22.22 ms.
+[mavros_node-1] [WARN] [1796310523.138757750] [usv2.mavros.time]: TM: RTT too high for timesync: 26.44 ms.
+[mavros_node-1] [WARN] [1796310524.242075247] [usv2.mavros.time]: TM: RTT too high for timesync: 30.39 ms.
+[mavros_node-1] [WARN] [1796310525.339566364] [usv2.mavros.time]: TM: RTT too high for timesync: 27.43 ms.
+[mavros_node-1] [WARN] [1796310526.434752595] [usv2.mavros.time]: TM: RTT too high for timesync: 22.52 ms.
+[mavros_node-1] [WARN] [1796310527.545716145] [usv2.mavros.time]: TM: RTT too high for timesync: 33.28 ms.
+[mavros_node-1] [WARN] [1796310528.636491020] [usv2.mavros.time]: TM: RTT too high for timesync: 25.53 ms.
+[mavros_node-1] [WARN] [1796310529.741871070] [usv2.mavros.time]: TM: RTT too high for timesync: 30.16 ms.
+[mavros_node-1] [WARN] [1796310530.845454408] [usv2.mavros.time]: TM: RTT too high for timesync: 33.14 ms.
+[mavros_node-1] [WARN] [1796310531.947624913] [usv2.mavros.time]: TM: RTT too high for timesync: 35.40 ms.
+[mavros_node-1] [WARN] [1796310533.048202845] [usv2.mavros.time]: TM: RTT too high for timesync: 36.54 ms.
+[mavros_node-1] [WARN] [1796310534.144210101] [usv2.mavros.time]: TM: RTT too high for timesync: 32.80 ms.
+[mavros_node-1] [WARN] [1796310535.240350322] [usv2.mavros.time]: TM: RTT too high for timesync: 28.39 ms.
+[mavros_node-1] [WARN] [1796310536.334485687] [usv2.mavros.time]: TM: RTT too high for timesync: 21.77 ms.
+[mavros_node-1] [WARN] [1796310537.427092452] [usv2.mavros.time]: TM: RTT too high for timesync: 15.40 ms.
+[mavros_node-1] [WARN] [1796310538.541451409] [usv2.mavros.time]: TM: RTT too high for timesync: 30.46 ms.
+[mavros_node-1] [WARN] [1796310539.635143718] [usv2.mavros.time]: TM: RTT too high for timesync: 23.22 ms.
+[mavros_node-1] [WARN] [1796310540.730129902] [usv2.mavros.time]: TM: RTT too high for timesync: 19.21 ms.
+[mavros_node-1] [WARN] [1796310541.838823900] [usv2.mavros.time]: TM: RTT too high for timesync: 27.85 ms.
+[mavros_node-1] [WARN] [1796310542.928860852] [usv2.mavros.time]: TM: RTT too high for timesync: 17.28 ms.
+[mavros_node-1] [WARN] [1796310544.040749308] [usv2.mavros.time]: TM: RTT too high for timesync: 28.99 ms.
+[mavros_node-1] [WARN] [1796310545.132401457] [usv2.mavros.time]: TM: RTT too high for timesync: 21.06 ms.
+[mavros_node-1] [WARN] [1796310546.243271177] [usv2.mavros.time]: TM: RTT too high for timesync: 31.43 ms.
+[mavros_node-1] [WARN] [1796310547.330696453] [usv2.mavros.time]: TM: RTT too high for timesync: 18.99 ms.
+[mavros_node-1] [WARN] [1796310548.439661342] [usv2.mavros.time]: TM: RTT too high for timesync: 28.07 ms.
+[mavros_node-1] [WARN] [1796310549.531393098] [usv2.mavros.time]: TM: RTT too high for timesync: 19.49 ms.
+[mavros_node-1] [WARN] [1796310550.645979712] [usv2.mavros.time]: TM: RTT too high for timesync: 34.01 ms.
+[mavros_node-1] [WARN] [1796310551.729629732] [usv2.mavros.time]: TM: RTT too high for timesync: 18.36 ms.
+[mavros_node-1] [WARN] [1796310552.840415281] [usv2.mavros.time]: TM: RTT too high for timesync: 28.32 ms.
+[mavros_node-1] [WARN] [1796310553.945509467] [usv2.mavros.time]: TM: RTT too high for timesync: 33.51 ms.
+[mavros_node-1] [WARN] [1796310555.041805029] [usv2.mavros.time]: TM: RTT too high for timesync: 30.32 ms.
+[mavros_node-1] [WARN] [1796310556.130210129] [usv2.mavros.time]: TM: RTT too high for timesync: 18.76 ms.
+[mavros_node-1] [WARN] [1796310557.232013274] [usv2.mavros.time]: TM: RTT too high for timesync: 20.24 ms.
+[mavros_node-1] [WARN] [1796310558.330959509] [usv2.mavros.time]: TM: RTT too high for timesync: 20.08 ms.
+[mavros_node-1] [WARN] [1796310559.429166223] [usv2.mavros.time]: TM: RTT too high for timesync: 17.53 ms.
+[mavros_node-1] [WARN] [1796310560.540860713] [usv2.mavros.time]: TM: RTT too high for timesync: 28.80 ms.
+[mavros_node-1] [WARN] [1796310561.629343511] [usv2.mavros.time]: TM: RTT too high for timesync: 16.87 ms.
+[mavros_node-1] [WARN] [1796310562.734249323] [usv2.mavros.time]: TM: RTT too high for timesync: 22.46 ms.
+[mavros_node-1] [WARN] [1796310563.839285915] [usv2.mavros.time]: TM: RTT too high for timesync: 27.19 ms.
+[mavros_node-1] [WARN] [1796310564.937836271] [usv2.mavros.time]: TM: RTT too high for timesync: 26.01 ms.
+[mavros_node-1] [WARN] [1796310566.037780352] [usv2.mavros.time]: TM: RTT too high for timesync: 26.89 ms.
+[mavros_node-1] [WARN] [1796310567.135170480] [usv2.mavros.time]: TM: RTT too high for timesync: 23.66 ms.
+[mavros_node-1] [WARN] [1796310568.244606248] [usv2.mavros.time]: TM: RTT too high for timesync: 32.85 ms.
+[mavros_node-1] [WARN] [1796310569.342588211] [usv2.mavros.time]: TM: RTT too high for timesync: 29.74 ms.
+[mavros_node-1] [WARN] [1796310570.437325831] [usv2.mavros.time]: TM: RTT too high for timesync: 26.43 ms.
+[mavros_node-1] [WARN] [1796310571.529414048] [usv2.mavros.time]: TM: RTT too high for timesync: 17.78 ms.
+[mavros_node-1] [WARN] [1796310572.640860273] [usv2.mavros.time]: TM: RTT too high for timesync: 29.29 ms.
+[mavros_node-1] [WARN] [1796310573.733511167] [usv2.mavros.time]: TM: RTT too high for timesync: 21.77 ms.
+[mavros_node-1] [WARN] [1796310574.841304235] [usv2.mavros.time]: TM: RTT too high for timesync: 29.95 ms.
+[mavros_node-1] [WARN] [1796310575.934829089] [usv2.mavros.time]: TM: RTT too high for timesync: 22.84 ms.
+[mavros_node-1] [WARN] [1796310577.045859012] [usv2.mavros.time]: TM: RTT too high for timesync: 33.15 ms.
+[mavros_node-1] [WARN] [1796310578.132782982] [usv2.mavros.time]: TM: RTT too high for timesync: 21.89 ms.
+[mavros_node-1] [WARN] [1796310579.246465178] [usv2.mavros.time]: TM: RTT too high for timesync: 35.29 ms.
+[mavros_node-1] [WARN] [1796310580.334294974] [usv2.mavros.time]: TM: RTT too high for timesync: 22.68 ms.
+[mavros_node-1] [WARN] [1796310581.445283379] [usv2.mavros.time]: TM: RTT too high for timesync: 33.48 ms.
+[mavros_node-1] [WARN] [1796310582.536491101] [usv2.mavros.time]: TM: RTT too high for timesync: 24.80 ms.
+[mavros_node-1] [WARN] [1796310583.646735647] [usv2.mavros.time]: TM: RTT too high for timesync: 35.03 ms.
+[mavros_node-1] [WARN] [1796310584.731318914] [usv2.mavros.time]: TM: RTT too high for timesync: 19.10 ms.
+[mavros_node-1] [WARN] [1796310585.843496407] [usv2.mavros.time]: TM: RTT too high for timesync: 31.81 ms.
+[mavros_node-1] [WARN] [1796310586.935983375] [usv2.mavros.time]: TM: RTT too high for timesync: 23.73 ms.
+[mavros_node-1] [WARN] [1796310588.045371202] [usv2.mavros.time]: TM: RTT too high for timesync: 32.77 ms.
+[mavros_node-1] [WARN] [1796310589.133325156] [usv2.mavros.time]: TM: RTT too high for timesync: 22.19 ms.
+[mavros_node-1] [WARN] [1796310590.235229711] [usv2.mavros.time]: TM: RTT too high for timesync: 24.27 ms.
+[mavros_node-1] [WARN] [1796310591.336999157] [usv2.mavros.time]: TM: RTT too high for timesync: 25.38 ms.
+[mavros_node-1] [WARN] [1796310592.429200134] [usv2.mavros.time]: TM: RTT too high for timesync: 17.12 ms.
+[mavros_node-1] [WARN] [1796310593.538639218] [usv2.mavros.time]: TM: RTT too high for timesync: 26.53 ms.
+[mavros_node-1] [WARN] [1796310594.643498686] [usv2.mavros.time]: TM: RTT too high for timesync: 31.57 ms.
+[mavros_node-1] [WARN] [1796310595.750396053] [usv2.mavros.time]: TM: RTT too high for timesync: 37.83 ms.
+[mavros_node-1] [WARN] [1796310596.831704232] [usv2.mavros.time]: TM: RTT too high for timesync: 19.87 ms.
+[mavros_node-1] [WARN] [1796310597.929856097] [usv2.mavros.time]: TM: RTT too high for timesync: 18.36 ms.
+[mavros_node-1] [WARN] [1796310599.028054670] [usv2.mavros.time]: TM: RTT too high for timesync: 16.95 ms.
+[mavros_node-1] [WARN] [1796310600.145798613] [usv2.mavros.time]: TM: RTT too high for timesync: 34.72 ms.
+[mavros_node-1] [WARN] [1796310601.242865399] [usv2.mavros.time]: TM: RTT too high for timesync: 31.00 ms.
+[mavros_node-1] [WARN] [1796310602.334463481] [usv2.mavros.time]: TM: RTT too high for timesync: 22.89 ms.
+[mavros_node-1] [WARN] [1796310603.427811144] [usv2.mavros.time]: TM: RTT too high for timesync: 15.85 ms.
+[mavros_node-1] [WARN] [1796310604.539675958] [usv2.mavros.time]: TM: RTT too high for timesync: 27.51 ms.
+[mavros_node-1] [WARN] [1796310605.630660293] [usv2.mavros.time]: TM: RTT too high for timesync: 19.50 ms.
+[mavros_node-1] [WARN] [1796310606.739397092] [usv2.mavros.time]: TM: RTT too high for timesync: 27.35 ms.
+[mavros_node-1] [WARN] [1796310607.828072189] [usv2.mavros.time]: TM: RTT too high for timesync: 16.28 ms.
+[mavros_node-1] [WARN] [1796310608.938603422] [usv2.mavros.time]: TM: RTT too high for timesync: 26.79 ms.
+[mavros_node-1] [WARN] [1796310610.046296396] [usv2.mavros.time]: TM: RTT too high for timesync: 34.11 ms.
+[mavros_node-1] [WARN] [1796310611.138818047] [usv2.mavros.time]: TM: RTT too high for timesync: 26.61 ms.
+[mavros_node-1] [WARN] [1796310612.226468855] [usv2.mavros.time]: TM: RTT too high for timesync: 14.71 ms.
+[mavros_node-1] [WARN] [1796310613.336881176] [usv2.mavros.time]: TM: RTT too high for timesync: 25.30 ms.
+[mavros_node-1] [WARN] [1796310614.429839929] [usv2.mavros.time]: TM: RTT too high for timesync: 18.25 ms.
+[mavros_node-1] [WARN] [1796310615.536502454] [usv2.mavros.time]: TM: RTT too high for timesync: 24.67 ms.
+[mavros_node-1] [WARN] [1796310616.645347465] [usv2.mavros.time]: TM: RTT too high for timesync: 33.27 ms.
+[mavros_node-1] [WARN] [1796310617.735762597] [usv2.mavros.time]: TM: RTT too high for timesync: 23.65 ms.
+[mavros_node-1] [WARN] [1796310618.855436385] [usv2.mavros.time]: TM: RTT too high for timesync: 43.71 ms.
+[mavros_node-1] [WARN] [1796310619.936800308] [usv2.mavros.time]: TM: RTT too high for timesync: 25.22 ms.
+[mavros_node-1] [WARN] [1796310621.045668761] [usv2.mavros.time]: TM: RTT too high for timesync: 34.09 ms.
+[mavros_node-1] [WARN] [1796310622.135956258] [usv2.mavros.time]: TM: RTT too high for timesync: 24.47 ms.
+[mavros_node-1] [WARN] [1796310623.247277208] [usv2.mavros.time]: TM: RTT too high for timesync: 35.34 ms.
+[mavros_node-1] [WARN] [1796310624.647608351] [usv2.mavros.time]: TM: RTT too high for timesync: 335.46 ms.
+[mavros_node-1] [WARN] [1796310625.446979660] [usv2.mavros.time]: TM: RTT too high for timesync: 35.26 ms.
+[mavros_node-1] [WARN] [1796310626.539002549] [usv2.mavros.time]: TM: RTT too high for timesync: 27.11 ms.
+[mavros_node-1] [WARN] [1796310627.636837602] [usv2.mavros.time]: TM: RTT too high for timesync: 24.75 ms.
+[mavros_node-1] [WARN] [1796310628.730597305] [usv2.mavros.time]: TM: RTT too high for timesync: 18.79 ms.
+[mavros_node-1] [WARN] [1796310629.829660293] [usv2.mavros.time]: TM: RTT too high for timesync: 17.74 ms.
+[mavros_node-1] [WARN] [1796310630.938929017] [usv2.mavros.time]: TM: RTT too high for timesync: 26.39 ms.
+[mavros_node-1] [WARN] [1796310632.044556151] [usv2.mavros.time]: TM: RTT too high for timesync: 32.50 ms.
+[mavros_node-1] [WARN] [1796310633.607874270] [usv2.mavros.time]: TM: RTT too high for timesync: 23.76 ms.
+[mavros_node-1] [WARN] [1796310634.717924258] [usv2.mavros.time]: TM: RTT too high for timesync: 33.46 ms.
+[mavros_node-1] [WARN] [1796310635.870601349] [usv2.mavros.time]: TM: RTT too high for timesync: 85.77 ms.
+[mavros_node-1] [WARN] [1796310636.916925364] [usv2.mavros.time]: TM: RTT too high for timesync: 32.35 ms.
+[mavros_node-1] [WARN] [1796310638.000961058] [usv2.mavros.time]: TM: RTT too high for timesync: 16.59 ms.
+[mavros_node-1] [WARN] [1796310639.111437319] [usv2.mavros.time]: TM: RTT too high for timesync: 26.97 ms.
+[mavros_node-1] [WARN] [1796310640.220497734] [usv2.mavros.time]: TM: RTT too high for timesync: 35.92 ms.
+[mavros_node-1] [WARN] [1796310641.306395440] [usv2.mavros.time]: TM: RTT too high for timesync: 22.10 ms.
+[mavros_node-1] [WARN] [1796310642.417709613] [usv2.mavros.time]: TM: RTT too high for timesync: 32.75 ms.
+[mavros_node-1] [WARN] [1796310643.506155084] [usv2.mavros.time]: TM: RTT too high for timesync: 21.09 ms.
+[mavros_node-1] [WARN] [1796310644.608841573] [usv2.mavros.time]: TM: RTT too high for timesync: 25.34 ms.
+[mavros_node-1] [WARN] [1796310645.701015601] [usv2.mavros.time]: TM: RTT too high for timesync: 16.28 ms.
+[mavros_node-1] [WARN] [1796310646.810179965] [usv2.mavros.time]: TM: RTT too high for timesync: 26.62 ms.
+[mavros_node-1] [WARN] [1796310647.916702787] [usv2.mavros.time]: TM: RTT too high for timesync: 32.53 ms.
+[mavros_node-1] [WARN] [1796310649.005516895] [usv2.mavros.time]: TM: RTT too high for timesync: 21.27 ms.
+[mavros_node-1] [WARN] [1796310650.113706295] [usv2.mavros.time]: TM: RTT too high for timesync: 29.41 ms.
+[mavros_node-1] [WARN] [1796310651.202997089] [usv2.mavros.time]: TM: RTT too high for timesync: 18.72 ms.
+[mavros_node-1] [WARN] [1796310652.312701863] [usv2.mavros.time]: TM: RTT too high for timesync: 28.43 ms.
+[mavros_node-1] [WARN] [1796310653.398066725] [usv2.mavros.time]: TM: RTT too high for timesync: 13.77 ms.
+[mavros_node-1] [WARN] [1796310654.528386030] [usv2.mavros.time]: TM: RTT too high for timesync: 35.73 ms.
+[mavros_node-1] [WARN] [1796310655.616353392] [usv2.mavros.time]: TM: RTT too high for timesync: 32.58 ms.
+[mavros_node-1] [WARN] [1796310656.704348740] [usv2.mavros.time]: TM: RTT too high for timesync: 20.95 ms.
+[mavros_node-1] [WARN] [1796310657.814744593] [usv2.mavros.time]: TM: RTT too high for timesync: 29.74 ms.
+^C[WARNING] [launch]: user interrupted with ctrl-c (SIGINT)
+[mavros_node-1] [INFO] [1796310658.498004903] [rclcpp]: signal_handler(SIGINT/SIGTERM)
+[mavros_node-1] [WARN] [1796310658.499665712] [usv2.mavros]: UAS Executor terminated
+[INFO] [mavros_node-1]: process has finished cleanly [pid 176]

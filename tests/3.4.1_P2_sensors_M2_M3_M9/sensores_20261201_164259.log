@@ -1,0 +1,19 @@
+==============================================================================
+DISPONIBILIDAD DE LOS SENSORES DEL AUTOPILOTO (M2) — Prueba 2, Sección 3.4.1
+==============================================================================
+Inicio:   2026-12-01 16:43:00   duración: 1860 s   equipo: DESKTOP-472QV02
+Nota:     P2 3.4.1, interior sin fix de GPS
+Muestra: ventana de 1 s por sensor; disponible = al menos un dato válido en la ventana.
+
+Vehículo Sensor     Con datos   Válidos  Disponib.  Tópico
+USV1     GPS                0         0       0.0 %  /ap/navsat
+USV1     IMU             1855      1855      99.7 %  /ap/imu/experimental/data
+USV1     BATERIA         1794      1794      96.5 %  /ap/battery
+         TOTAL                               65.4 %
+USV2     GPS             1566      1566      84.2 %  /usv2/mavros/global_position/raw/fix
+USV2     IMU             1563      1563      84.0 %  /usv2/mavros/imu/data
+USV2     BATERIA         1560      1560      83.9 %  /usv2/mavros/battery
+         TOTAL                               84.0 %
+
+Disponibilidad global de los sensores del autopiloto: 74.7 % (criterio M2: ≥ 90 %; la cámara se añade con analiza_p2.py)
+Registro por segundo: sensores_20261201_164259.csv

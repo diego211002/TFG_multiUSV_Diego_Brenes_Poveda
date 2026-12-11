@@ -1,0 +1,32 @@
+[INFO] [1796315953.697031783] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796316112.976879753] [camara_usv1]: Nombre de la misión recibido de la base: p4_gps3
+[INFO] [1796316119.394743473] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796316119.397822309] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_174159_p4_gps3
+[INFO] [1796316119.444971279] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796316126.868956901] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796316126.889848401] [camara_usv1]: GRABACIÓN TERMINADA: 7 s, 15 capturas (15 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_174159_p4_gps3
+[INFO] [1796316163.273489924] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796316163.276805524] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_174243_p4_gps3
+[INFO] [1796316163.336853664] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796316173.708916450] [camara_usv1]: Muestra 1 enviada a la base (113 KB)
+[INFO] [1796316193.711449496] [camara_usv1]: Muestra 2 enviada a la base (113 KB)
+[INFO] [1796316212.394104388] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796316212.403114723] [camara_usv1]: GRABACIÓN TERMINADA: 49 s, 98 capturas (98 válidas), 2 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_174243_p4_gps3
+[INFO] [1796316292.265095221] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796316292.267790309] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_174452_p4_gps3
+[INFO] [1796316292.297547889] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796316292.978401310] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796316293.020145899] [camara_usv1]: GRABACIÓN TERMINADA: 1 s, 1 capturas (1 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_174452_p4_gps3
+[INFO] [1796316341.206664467] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796316341.209731267] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_174540_p4_gps3
+[INFO] [1796316341.338446809] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796316353.740563296] [camara_usv1]: Muestra 1 enviada a la base (113 KB)
+[INFO] [1796316360.329192498] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796316360.335215366] [camara_usv1]: GRABACIÓN TERMINADA: 19 s, 38 capturas (38 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_174540_p4_gps3
+[INFO] [1796316501.539317201] [camara_usv1]: Nombre de la misión recibido de la base: p4_bateria
+[INFO] [1796316542.343569214] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796316542.346614645] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_174902_p4_bateria
+[INFO] [1796316542.364434271] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796316553.703270594] [camara_usv1]: Muestra 1 enviada a la base (113 KB)
+[INFO] [1796316564.754967731] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796316564.765689991] [camara_usv1]: GRABACIÓN TERMINADA: 22 s, 45 capturas (45 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_174902_p4_bateria

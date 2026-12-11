@@ -1,0 +1,19 @@
+{
+  "sesion": "sesion_20261203_174243_p4_gps3",
+  "origen": "misión",
+  "duracion_s": 49.1,
+  "capturas": 98,
+  "validas": 98,
+  "enviadas": 2,
+  "periodo_captura_s": 0.5,
+  "periodo_envio_s": 20.0,
+  "fuente": "topico",
+  "mision": "p4_gps3",
+  "resolucion": "1280x720",
+  "codec_video": "mp4v",
+  "fps_video": 15.0,
+  "hora_inicio_jetson": "2026-12-03 17:42:43",
+  "desfase_reloj_s": -0.225,
+  "hora_inicio_base": "2026-12-03 17:42:43",
+  "nota_desfase": "hora de la base = t_epoch de capturas.csv + desfase_reloj_s"
+}

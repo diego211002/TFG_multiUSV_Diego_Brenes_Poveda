@@ -1,0 +1,735 @@
+[2026-11-23 15:40:35] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 15:40:35] SERVICIOS: arranca agente
+[2026-11-23 15:40:38] SERVICIOS: arranca d455
+[2026-11-23 15:40:38] SERVICIOS: arranca mision
+[2026-11-23 15:40:38] SERVICIOS: arranca eco
+[2026-11-23 15:40:42] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:40:46] SERVICIOS: arranca camara
+[2026-11-23 15:40:46] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 15:40:47] SERVICIOS: arranca mision
+[2026-11-23 15:40:49] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:40:53] SERVICIOS: arranca mision
+[2026-11-23 15:40:56] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:01] SERVICIOS: arranca mision
+[2026-11-23 15:41:03] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:08] SERVICIOS: arranca mision
+[2026-11-23 15:41:10] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:15] SERVICIOS: arranca mision
+[2026-11-23 15:41:18] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:23] SERVICIOS: arranca mision
+[2026-11-23 15:41:25] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:30] SERVICIOS: arranca mision
+[2026-11-23 15:41:32] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:37] SERVICIOS: arranca mision
+[2026-11-23 15:41:40] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:45] SERVICIOS: arranca mision
+[2026-11-23 15:41:48] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:41:53] SERVICIOS: arranca mision
+[2026-11-23 15:41:56] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:01] SERVICIOS: arranca mision
+[2026-11-23 15:42:03] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:08] SERVICIOS: arranca mision
+[2026-11-23 15:42:11] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:16] SERVICIOS: arranca mision
+[2026-11-23 15:42:18] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:23] SERVICIOS: arranca mision
+[2026-11-23 15:42:25] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:30] SERVICIOS: arranca mision
+[2026-11-23 15:42:33] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:38] SERVICIOS: arranca mision
+[2026-11-23 15:42:40] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:45] SERVICIOS: arranca mision
+[2026-11-23 15:42:47] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:42:52] SERVICIOS: arranca mision
+[2026-11-23 15:42:55] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:00] SERVICIOS: arranca mision
+[2026-11-23 15:43:02] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:07] SERVICIOS: arranca mision
+[2026-11-23 15:43:09] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:14] SERVICIOS: arranca mision
+[2026-11-23 15:43:17] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:22] SERVICIOS: arranca mision
+[2026-11-23 15:43:24] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:29] SERVICIOS: arranca mision
+[2026-11-23 15:43:32] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:37] SERVICIOS: arranca mision
+[2026-11-23 15:43:39] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:44] SERVICIOS: arranca mision
+[2026-11-23 15:43:46] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:51] SERVICIOS: arranca mision
+[2026-11-23 15:43:54] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:43:59] SERVICIOS: arranca mision
+[2026-11-23 15:44:01] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:06] SERVICIOS: arranca mision
+[2026-11-23 15:44:08] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:13] SERVICIOS: arranca mision
+[2026-11-23 15:44:16] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:21] SERVICIOS: arranca mision
+[2026-11-23 15:44:23] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:28] SERVICIOS: arranca mision
+[2026-11-23 15:44:30] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:35] SERVICIOS: arranca mision
+[2026-11-23 15:44:38] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:43] SERVICIOS: arranca mision
+[2026-11-23 15:44:45] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:50] SERVICIOS: arranca mision
+[2026-11-23 15:44:52] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:44:57] SERVICIOS: arranca mision
+[2026-11-23 15:45:00] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:05] SERVICIOS: arranca mision
+[2026-11-23 15:45:07] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:12] SERVICIOS: arranca mision
+[2026-11-23 15:45:14] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:19] SERVICIOS: arranca mision
+[2026-11-23 15:45:22] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:27] SERVICIOS: arranca mision
+[2026-11-23 15:45:29] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:34] SERVICIOS: arranca mision
+[2026-11-23 15:45:36] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:41] SERVICIOS: arranca mision
+[2026-11-23 15:45:44] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:49] SERVICIOS: arranca mision
+[2026-11-23 15:45:51] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:45:56] SERVICIOS: arranca mision
+[2026-11-23 15:45:59] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:46:04] SERVICIOS: arranca mision
+[2026-11-23 15:46:06] SERVICIOS: mision terminó (código 0); se relanza en 5 s
+[2026-11-23 15:46:09] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 15:46:11] SERVICIOS: nodos cerrados
+[2026-11-23 15:46:15] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 15:46:15] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 15:46:15] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 15:46:15] SERVICIOS: arranca agente
+[2026-11-23 15:46:18] SERVICIOS: arranca mision
+[2026-11-23 15:46:18] SERVICIOS: arranca eco
+[2026-11-23 15:46:18] SERVICIOS: arranca d455
+[2026-11-23 15:46:26] SERVICIOS: arranca camara
+[2026-11-23 15:46:26] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 15:46:59] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 15:47:02] SERVICIOS: nodos cerrados
+[2026-11-23 15:47:05] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 15:47:05] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 15:47:05] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 15:47:05] SERVICIOS: arranca agente
+[2026-11-23 15:47:08] SERVICIOS: arranca mision
+[2026-11-23 15:47:08] SERVICIOS: arranca eco
+[2026-11-23 15:47:08] SERVICIOS: arranca d455
+[2026-11-23 15:47:16] SERVICIOS: arranca camara
+[2026-11-23 15:47:16] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 15:55:56] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 15:55:59] SERVICIOS: nodos cerrados
+[2026-11-23 15:56:02] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 15:56:02] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 15:56:02] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 15:56:02] SERVICIOS: arranca agente
+[2026-11-23 15:56:05] SERVICIOS: arranca mision
+[2026-11-23 15:56:05] SERVICIOS: arranca d455
+[2026-11-23 15:56:05] SERVICIOS: arranca eco
+[2026-11-23 15:56:13] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 15:56:13] SERVICIOS: arranca camara
+[2026-11-23 16:08:02] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 16:08:04] SERVICIOS: nodos cerrados
+[2026-11-23 16:08:08] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 16:08:08] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 16:08:08] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 16:08:08] SERVICIOS: arranca agente
+[2026-11-23 16:08:11] SERVICIOS: arranca eco
+[2026-11-23 16:08:11] SERVICIOS: arranca d455
+[2026-11-23 16:08:11] SERVICIOS: arranca mision
+[2026-11-23 16:08:19] SERVICIOS: arranca camara
+[2026-11-23 16:08:19] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 16:12:56] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 16:12:58] SERVICIOS: nodos cerrados
+[2026-11-23 16:13:02] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 16:13:02] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 16:13:02] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 16:13:02] SERVICIOS: arranca agente
+[2026-11-23 16:13:05] SERVICIOS: arranca eco
+[2026-11-23 16:13:05] SERVICIOS: arranca mision
+[2026-11-23 16:13:05] SERVICIOS: arranca d455
+[2026-11-23 16:13:13] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 16:13:13] SERVICIOS: arranca camara
+[2026-11-23 16:48:52] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 16:48:52] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 16:48:52] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 16:48:52] SERVICIOS: arranca agente
+[2026-11-23 16:48:55] SERVICIOS: arranca mision
+[2026-11-23 16:48:55] SERVICIOS: arranca d455
+[2026-11-23 16:48:55] SERVICIOS: arranca eco
+[2026-11-23 16:49:03] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-23 16:49:03] SERVICIOS: arranca camara
+[2026-11-23 16:49:23] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-23 16:49:27] SERVICIOS: nodos cerrados
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       [2026-11-23 16:48:50] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-23 16:48:51] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-23 16:48:51] SERVICIOS: ardupilot_msgs disponible
+[2026-11-23 16:48:51] SERVICIOS: arranca agente
+[2026-11-23 16:48:54] SERVICIOS: arranca eco
+[2026-11-23 16:48:54] SERVICIOS: arranca d455
+[2026-11-23 16:48:54] SERVICIOS: arranca mision
+[2026-11-23 16:49:02] SERVICIOS: arranca camara
+[2026-11-23 16:49:02] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-24 15:34:53] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 15:34:55] SERVICIOS: nodos cerrados
+[2026-11-24 15:34:59] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, servidor=10.42.0.10:11811) ===
+[2026-11-24 15:34:59] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 15:34:59] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 15:34:59] SERVICIOS: arranca agente
+[2026-11-24 15:35:02] SERVICIOS: arranca mision
+[2026-11-24 15:35:02] SERVICIOS: arranca d455
+[2026-11-24 15:35:02] SERVICIOS: arranca eco
+[2026-11-24 15:35:10] SERVICIOS: arranca camara
+[2026-11-24 15:35:10] SERVICIOS: todos los nodos lanzados (5 procesos)
+[2026-11-24 15:54:34] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 15:54:36] SERVICIOS: nodos cerrados
+[2026-11-24 15:54:39] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, servidor=10.42.0.10:11811) ===
+[2026-11-24 15:54:39] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 15:54:39] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 15:54:39] SERVICIOS: arranca agente
+[2026-11-24 15:54:42] SERVICIOS: arranca mision
+[2026-11-24 15:54:42] SERVICIOS: arranca d455
+[2026-11-24 15:54:42] SERVICIOS: arranca eco
+[2026-11-24 15:54:50] SERVICIOS: arranca camara
+[2026-11-24 15:54:50] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 15:54:50] SERVICIOS: arranca vigilancia
+[2026-11-24 15:56:53] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 15:56:56] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-24 15:57:09] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, servidor=10.42.0.10:11811) ===
+[2026-11-24 15:57:09] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 15:57:09] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 15:57:09] SERVICIOS: arranca agente
+[2026-11-24 15:57:12] SERVICIOS: arranca eco
+[2026-11-24 15:57:12] SERVICIOS: arranca mision
+[2026-11-24 15:57:12] SERVICIOS: arranca d455
+[2026-11-24 15:57:20] SERVICIOS: arranca camara
+[2026-11-24 15:57:20] SERVICIOS: arranca vigilancia
+[2026-11-24 15:57:20] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 15:59:23] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 15:59:26] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-24 15:59:39] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, servidor=10.42.0.10:11811) ===
+[2026-11-24 15:59:39] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 15:59:39] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 15:59:39] SERVICIOS: arranca agente
+[2026-11-24 15:59:42] SERVICIOS: arranca mision
+[2026-11-24 15:59:42] SERVICIOS: arranca eco
+[2026-11-24 15:59:42] SERVICIOS: arranca d455
+[2026-11-24 15:59:50] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 15:59:50] SERVICIOS: arranca camara
+[2026-11-24 15:59:50] SERVICIOS: arranca vigilancia
+[2026-11-24 16:01:23] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 16:01:26] SERVICIOS: nodos cerrados
+[2026-11-24 16:01:30] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, servidor=10.42.0.10:11811) ===
+[2026-11-24 16:01:30] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 16:01:30] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 16:01:30] SERVICIOS: arranca agente
+[2026-11-24 16:01:33] SERVICIOS: arranca mision
+[2026-11-24 16:01:33] SERVICIOS: arranca d455
+[2026-11-24 16:01:33] SERVICIOS: arranca eco
+[2026-11-24 16:01:41] SERVICIOS: arranca camara
+[2026-11-24 16:01:41] SERVICIOS: arranca vigilancia
+[2026-11-24 16:01:41] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 16:07:40] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 16:07:43] SERVICIOS: nodos cerrados
+[2026-11-24 16:07:46] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, servidor=10.42.0.10:11811) ===
+[2026-11-24 16:07:46] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 16:07:46] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 16:07:46] SERVICIOS: arranca agente
+[2026-11-24 16:07:49] SERVICIOS: arranca eco
+[2026-11-24 16:07:49] SERVICIOS: arranca d455
+[2026-11-24 16:07:49] SERVICIOS: arranca mision
+[2026-11-24 16:07:57] SERVICIOS: arranca camara
+[2026-11-24 16:07:57] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 16:07:57] SERVICIOS: arranca vigilancia
+[2026-11-24 16:15:15] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 16:15:17] SERVICIOS: nodos cerrados
+[2026-11-24 16:15:20] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-24 16:15:20] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 16:15:20] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 16:15:20] SERVICIOS: arranca agente
+[2026-11-24 16:15:23] SERVICIOS: arranca eco
+[2026-11-24 16:15:23] SERVICIOS: arranca mision
+[2026-11-24 16:15:23] SERVICIOS: arranca d455
+[2026-11-24 16:15:31] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 16:15:31] SERVICIOS: arranca vigilancia
+[2026-11-24 16:15:31] SERVICIOS: arranca camara
+[2026-11-24 16:15:38] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:15:43] SERVICIOS: arranca camara
+[2026-11-24 16:15:49] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:15:54] SERVICIOS: arranca camara
+[2026-11-24 16:16:01] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:16:06] SERVICIOS: arranca camara
+[2026-11-24 16:16:12] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:16:17] SERVICIOS: arranca camara
+[2026-11-24 16:16:24] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:16:29] SERVICIOS: arranca camara
+[2026-11-24 16:16:35] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:16:40] SERVICIOS: arranca camara
+[2026-11-24 16:16:47] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:16:52] SERVICIOS: arranca camara
+[2026-11-24 16:16:58] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:17:03] SERVICIOS: arranca camara
+[2026-11-24 16:17:10] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:17:15] SERVICIOS: arranca camara
+[2026-11-24 16:17:21] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:17:26] SERVICIOS: arranca camara
+[2026-11-24 16:17:33] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:17:38] SERVICIOS: arranca camara
+[2026-11-24 16:17:44] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:17:49] SERVICIOS: arranca camara
+[2026-11-24 16:17:55] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:18:00] SERVICIOS: arranca camara
+[2026-11-24 16:18:07] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:18:12] SERVICIOS: arranca camara
+[2026-11-24 16:18:18] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:18:23] SERVICIOS: arranca camara
+[2026-11-24 16:18:30] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:18:35] SERVICIOS: arranca camara
+[2026-11-24 16:18:41] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-11-24 16:18:46] SERVICIOS: arranca camara
+[2026-11-24 16:18:48] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 16:18:50] SERVICIOS: nodos cerrados
+[2026-11-24 16:18:53] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-24 16:18:53] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 16:18:53] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 16:18:53] SERVICIOS: arranca agente
+[2026-11-24 16:18:56] SERVICIOS: arranca mision
+[2026-11-24 16:18:56] SERVICIOS: arranca eco
+[2026-11-24 16:18:56] SERVICIOS: arranca d455
+[2026-11-24 16:19:04] SERVICIOS: arranca camara
+[2026-11-24 16:19:04] SERVICIOS: arranca vigilancia
+[2026-11-24 16:19:04] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 16:52:56] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-24 16:52:59] SERVICIOS: nodos cerrados
+[2026-11-24 16:53:21] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-24 16:53:21] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-24 16:53:21] SERVICIOS: ardupilot_msgs disponible
+[2026-11-24 16:53:21] SERVICIOS: arranca agente
+[2026-11-24 16:53:24] SERVICIOS: arranca eco
+[2026-11-24 16:53:24] SERVICIOS: arranca mision
+[2026-11-24 16:53:24] SERVICIOS: arranca d455
+[2026-11-24 16:53:32] SERVICIOS: arranca vigilancia
+[2026-11-24 16:53:32] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-24 16:53:32] SERVICIOS: arranca camara
+[2026-11-25 12:17:59] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-25 12:18:02] SERVICIOS: nodos cerrados
+[2026-11-25 12:18:23] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-25 12:18:23] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-25 12:18:23] SERVICIOS: ardupilot_msgs disponible
+[2026-11-25 12:18:23] SERVICIOS: arranca agente
+[2026-11-25 12:18:26] SERVICIOS: arranca mision
+[2026-11-25 12:18:26] SERVICIOS: arranca d455
+[2026-11-25 12:18:26] SERVICIOS: arranca eco
+[2026-11-25 12:18:34] SERVICIOS: arranca vigilancia
+[2026-11-25 12:18:34] SERVICIOS: arranca camara
+[2026-11-25 12:18:34] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-25 12:18:24] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-25 12:18:24] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-25 12:18:25] SERVICIOS: ardupilot_msgs disponible
+[2026-11-25 12:18:25] SERVICIOS: arranca agente
+[2026-11-25 12:18:28] SERVICIOS: arranca eco
+[2026-11-25 12:18:28] SERVICIOS: arranca mision
+[2026-11-25 12:18:28] SERVICIOS: arranca d455
+[2026-11-25 12:18:36] SERVICIOS: arranca camara
+[2026-11-25 12:18:36] SERVICIOS: arranca vigilancia
+[2026-11-25 12:18:36] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-25 15:55:02] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-25 15:55:05] SERVICIOS: nodos cerrados
+[2026-11-25 15:55:27] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-25 15:55:27] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-25 15:55:27] SERVICIOS: ardupilot_msgs disponible
+[2026-11-25 15:55:27] SERVICIOS: arranca agente
+[2026-11-25 15:55:30] SERVICIOS: arranca d455
+[2026-11-25 15:55:30] SERVICIOS: arranca mision
+[2026-11-25 15:55:30] SERVICIOS: arranca eco
+[2026-11-25 15:55:38] SERVICIOS: arranca camara
+[2026-11-25 15:55:38] SERVICIOS: arranca vigilancia
+[2026-11-25 15:55:38] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-26 16:30:55] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:30:55] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:30:55] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:30:55] SERVICIOS: arranca agente
+[2026-11-26 16:30:58] SERVICIOS: arranca mision
+[2026-11-26 16:30:58] SERVICIOS: arranca d455
+[2026-11-26 16:30:58] SERVICIOS: arranca eco
+[2026-11-26 16:31:06] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-26 16:31:06] SERVICIOS: arranca vigilancia
+[2026-11-26 16:31:06] SERVICIOS: arranca camara
+[2026-11-26 16:49:50] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:49:50] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:49:50] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:49:50] SERVICIOS: arranca agente
+[2026-11-26 16:49:53] SERVICIOS: arranca d455
+[2026-11-26 16:49:53] SERVICIOS: arranca mision
+[2026-11-26 16:49:53] SERVICIOS: arranca eco
+[2026-11-26 16:50:01] SERVICIOS: arranca camara
+[2026-11-26 16:50:01] SERVICIOS: arranca vigilancia
+[2026-11-26 16:50:01] SERVICIOS: todos los nodos lanzados (6 procesos)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            [2026-11-26 16:49:51] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:49:51] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:49:51] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:49:51] SERVICIOS: arranca agente
+[2026-11-26 16:49:54] SERVICIOS: arranca mision
+[2026-11-26 16:49:54] SERVICIOS: arranca eco
+[2026-11-26 16:49:54] SERVICIOS: arranca d455
+[2026-11-26 16:50:02] SERVICIOS: arranca camara
+[2026-11-26 16:50:02] SERVICIOS: arranca vigilancia
+[2026-11-26 16:50:02] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-26 16:49:51] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:49:51] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:49:51] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:49:51] SERVICIOS: arranca agente
+[2026-11-26 16:49:54] SERVICIOS: arranca eco
+[2026-11-26 16:49:54] SERVICIOS: arranca mision
+[2026-11-26 16:49:54] SERVICIOS: arranca d455
+[2026-11-26 16:50:02] SERVICIOS: arranca camara
+[2026-11-26 16:50:02] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-26 16:50:02] SERVICIOS: arranca vigilancia
+[2026-11-26 16:49:51] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:49:51] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:49:51] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:49:51] SERVICIOS: arranca agente
+[2026-11-26 16:49:54] SERVICIOS: arranca eco
+[2026-11-26 16:49:54] SERVICIOS: arranca mision
+[2026-11-26 16:49:54] SERVICIOS: arranca d455
+                                                                                                                                                                           [2026-11-26 16:49:52] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-26 16:49:52] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-26 16:49:52] SERVICIOS: ardupilot_msgs disponible
+[2026-11-26 16:49:52] SERVICIOS: arranca agente
+[2026-11-26 16:49:55] SERVICIOS: arranca mision
+[2026-11-26 16:49:55] SERVICIOS: arranca eco
+[2026-11-26 16:49:55] SERVICIOS: arranca d455
+[2026-11-26 16:50:03] SERVICIOS: arranca camara
+[2026-11-26 16:50:03] SERVICIOS: arranca vigilancia
+[2026-11-26 16:50:03] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 13:53:18] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 13:53:18] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 13:53:18] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 13:53:18] SERVICIOS: arranca agente
+[2026-11-27 13:53:21] SERVICIOS: arranca mision
+[2026-11-27 13:53:21] SERVICIOS: arranca d455
+[2026-11-27 13:53:21] SERVICIOS: arranca eco
+[2026-11-27 13:53:29] SERVICIOS: arranca camara
+[2026-11-27 13:53:29] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 13:53:29] SERVICIOS: arranca vigilancia
+[2026-11-27 13:59:49] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 13:59:49] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 13:59:49] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 13:59:49] SERVICIOS: arranca agente
+[2026-11-27 13:59:52] SERVICIOS: arranca d455
+[2026-11-27 13:59:52] SERVICIOS: arranca eco
+[2026-11-27 13:59:52] SERVICIOS: arranca mision
+[2026-11-27 14:00:00] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 14:00:00] SERVICIOS: arranca camara
+[2026-11-27 14:00:00] SERVICIOS: arranca vigilancia
+[2026-11-27 14:08:10] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 14:08:10] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 14:08:10] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 14:08:10] SERVICIOS: arranca agente
+[2026-11-27 14:08:13] SERVICIOS: arranca mision
+[2026-11-27 14:08:13] SERVICIOS: arranca eco
+[2026-11-27 14:08:13] SERVICIOS: arranca d455
+[2026-11-27 14:08:21] SERVICIOS: arranca camara
+[2026-11-27 14:08:21] SERVICIOS: arranca vigilancia
+[2026-11-27 14:08:21] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 17:18:57] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 17:18:57] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 17:18:57] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 17:18:57] SERVICIOS: arranca agente
+[2026-11-27 17:19:00] SERVICIOS: arranca mision
+[2026-11-27 17:19:00] SERVICIOS: arranca d455
+[2026-11-27 17:19:00] SERVICIOS: arranca eco
+[2026-11-27 17:19:08] SERVICIOS: arranca camara
+[2026-11-27 17:19:08] SERVICIOS: arranca vigilancia
+[2026-11-27 17:19:08] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 17:18:56] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 17:18:56] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 17:18:56] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 17:18:56] SERVICIOS: arranca agente
+[2026-11-27 17:18:59] SERVICIOS: arranca eco
+[2026-11-27 17:18:59] SERVICIOS: arranca mision
+[2026-11-27 17:18:59] SERVICIOS: arranca d455
+[2026-11-27 17:19:07] SERVICIOS: arranca camara
+[2026-11-27 17:19:07] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 17:19:07] SERVICIOS: arranca vigilancia
+[2026-11-27 19:36:50] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-27 19:36:52] SERVICIOS: nodos cerrados
+[2026-11-27 19:36:55] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 19:36:55] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 19:36:55] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 19:36:55] SERVICIOS: arranca agente
+[2026-11-27 19:36:58] SERVICIOS: arranca eco
+[2026-11-27 19:36:58] SERVICIOS: arranca d455
+[2026-11-27 19:36:58] SERVICIOS: arranca mision
+[2026-11-27 19:37:06] SERVICIOS: arranca camara
+[2026-11-27 19:37:06] SERVICIOS: arranca vigilancia
+[2026-11-27 19:37:06] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 19:45:48] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-27 19:45:50] SERVICIOS: nodos cerrados
+[2026-11-27 19:45:54] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 19:45:54] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 19:45:54] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 19:45:54] SERVICIOS: arranca agente
+[2026-11-27 19:45:57] SERVICIOS: arranca eco
+[2026-11-27 19:45:57] SERVICIOS: arranca mision
+[2026-11-27 19:45:57] SERVICIOS: arranca d455
+[2026-11-27 19:46:05] SERVICIOS: arranca vigilancia
+[2026-11-27 19:46:05] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 19:46:05] SERVICIOS: arranca camara
+[2026-11-27 19:52:09] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-27 19:52:11] SERVICIOS: nodos cerrados
+[2026-11-27 19:52:15] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 19:52:15] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 19:52:15] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 19:52:15] SERVICIOS: arranca agente
+[2026-11-27 19:52:18] SERVICIOS: arranca mision
+[2026-11-27 19:52:18] SERVICIOS: arranca d455
+[2026-11-27 19:52:18] SERVICIOS: arranca eco
+[2026-11-27 19:52:26] SERVICIOS: arranca camara
+[2026-11-27 19:52:26] SERVICIOS: arranca vigilancia
+[2026-11-27 19:52:26] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 19:49:02] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 19:49:02] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 19:49:02] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 19:49:02] SERVICIOS: arranca agente
+[2026-11-27 19:49:05] SERVICIOS: arranca eco
+[2026-11-27 19:49:05] SERVICIOS: arranca d455
+[2026-11-27 19:49:05] SERVICIOS: arranca mision
+[2026-11-27 19:49:13] SERVICIOS: arranca camara
+[2026-11-27 19:49:13] SERVICIOS: arranca vigilancia
+[2026-11-27 19:49:13] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 19:57:37] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-27 19:57:40] SERVICIOS: nodos cerrados
+[2026-11-27 19:57:43] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 19:57:43] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 19:57:43] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 19:57:43] SERVICIOS: arranca agente
+[2026-11-27 19:57:46] SERVICIOS: arranca eco
+[2026-11-27 19:57:46] SERVICIOS: arranca mision
+[2026-11-27 19:57:46] SERVICIOS: arranca d455
+[2026-11-27 19:57:54] SERVICIOS: arranca vigilancia
+[2026-11-27 19:57:54] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 19:57:54] SERVICIOS: arranca camara
+[2026-11-27 20:03:05] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-27 20:03:07] SERVICIOS: nodos cerrados
+[2026-11-27 20:03:11] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 20:03:11] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 20:03:11] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 20:03:11] SERVICIOS: arranca agente
+[2026-11-27 20:03:14] SERVICIOS: arranca mision
+[2026-11-27 20:03:14] SERVICIOS: arranca eco
+[2026-11-27 20:03:14] SERVICIOS: arranca d455
+[2026-11-27 20:03:22] SERVICIOS: arranca vigilancia
+[2026-11-27 20:03:22] SERVICIOS: arranca camara
+[2026-11-27 20:03:22] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 20:07:01] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 20:07:01] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 20:07:01] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 20:07:01] SERVICIOS: arranca agente
+[2026-11-27 20:07:04] SERVICIOS: arranca eco
+[2026-11-27 20:07:04] SERVICIOS: arranca d455
+[2026-11-27 20:07:04] SERVICIOS: arranca mision
+[2026-11-27 20:07:12] SERVICIOS: arranca camara
+[2026-11-27 20:07:12] SERVICIOS: arranca vigilancia
+[2026-11-27 20:07:12] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-27 20:07:02] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-27 20:07:02] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-27 20:07:02] SERVICIOS: ardupilot_msgs disponible
+[2026-11-27 20:07:02] SERVICIOS: arranca agente
+[2026-11-27 20:07:05] SERVICIOS: arranca mision
+[2026-11-27 20:07:05] SERVICIOS: arranca eco
+[2026-11-27 20:07:05] SERVICIOS: arranca d455
+[2026-11-27 20:07:13] SERVICIOS: arranca vigilancia
+[2026-11-27 20:07:13] SERVICIOS: arranca camara
+[2026-11-27 20:07:13] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 11:15:07] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 11:15:09] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-30 11:15:22] SERVICIOS: === ARRANQUE DEL USV1 (armar=no, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 11:15:22] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 11:15:22] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 11:15:22] SERVICIOS: arranca agente
+[2026-11-30 11:15:25] SERVICIOS: arranca eco
+[2026-11-30 11:15:25] SERVICIOS: arranca mision
+[2026-11-30 11:15:25] SERVICIOS: arranca d455
+[2026-11-30 11:15:33] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 11:15:33] SERVICIOS: arranca camara
+[2026-11-30 11:15:33] SERVICIOS: arranca vigilancia
+[2026-11-30 11:40:19] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 11:40:22] SERVICIOS: nodos cerrados
+[2026-11-30 11:40:25] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 11:40:25] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 11:40:25] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 11:40:25] SERVICIOS: arranca agente
+[2026-11-30 11:40:28] SERVICIOS: arranca mision
+[2026-11-30 11:40:28] SERVICIOS: arranca d455
+[2026-11-30 11:40:28] SERVICIOS: arranca eco
+[2026-11-30 11:40:36] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 11:40:36] SERVICIOS: arranca camara
+[2026-11-30 11:40:36] SERVICIOS: arranca vigilancia
+[2026-11-30 12:07:20] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 12:07:20] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 12:07:21] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 12:07:21] SERVICIOS: arranca agente
+[2026-11-30 12:07:24] SERVICIOS: arranca mision
+[2026-11-30 12:07:24] SERVICIOS: arranca eco
+[2026-11-30 12:07:24] SERVICIOS: arranca d455
+[2026-11-30 12:07:32] SERVICIOS: arranca camara
+[2026-11-30 12:07:32] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 12:07:32] SERVICIOS: arranca vigilancia
+[2026-11-30 15:01:27] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 15:01:30] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-30 15:01:43] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 15:01:43] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 15:01:43] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 15:01:43] SERVICIOS: arranca agente
+[2026-11-30 15:01:46] SERVICIOS: arranca eco
+[2026-11-30 15:01:46] SERVICIOS: arranca mision
+[2026-11-30 15:01:46] SERVICIOS: arranca d455
+[2026-11-30 15:01:54] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 15:01:54] SERVICIOS: arranca vigilancia
+[2026-11-30 15:01:54] SERVICIOS: arranca camara
+[2026-11-30 16:00:55] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:00:56] SERVICIOS: nodos cerrados
+[2026-11-30 16:01:00] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:01:00] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:01:00] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:01:00] SERVICIOS: arranca agente
+[2026-11-30 16:01:03] SERVICIOS: arranca mision
+[2026-11-30 16:01:03] SERVICIOS: arranca d455
+[2026-11-30 16:01:03] SERVICIOS: arranca eco
+[2026-11-30 16:01:11] SERVICIOS: arranca camara
+[2026-11-30 16:01:11] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 16:01:11] SERVICIOS: arranca vigilancia
+[2026-11-30 16:05:39] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:05:40] SERVICIOS: nodos cerrados
+[2026-11-30 16:05:43] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:05:43] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:05:43] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:05:43] SERVICIOS: arranca agente
+[2026-11-30 16:05:46] SERVICIOS: arranca mision
+[2026-11-30 16:05:46] SERVICIOS: arranca eco
+[2026-11-30 16:05:46] SERVICIOS: arranca d455
+[2026-11-30 16:05:54] SERVICIOS: arranca camara
+[2026-11-30 16:05:54] SERVICIOS: arranca vigilancia
+[2026-11-30 16:05:54] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 16:13:24] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:13:27] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-30 16:13:40] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:13:40] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:13:40] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:13:40] SERVICIOS: arranca agente
+[2026-11-30 16:13:43] SERVICIOS: arranca mision
+[2026-11-30 16:13:43] SERVICIOS: arranca d455
+[2026-11-30 16:13:43] SERVICIOS: arranca eco
+[2026-11-30 16:13:51] SERVICIOS: arranca camara
+[2026-11-30 16:13:51] SERVICIOS: arranca vigilancia
+[2026-11-30 16:13:51] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 15:05:25] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 15:05:25] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 15:05:25] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 15:05:25] SERVICIOS: arranca agente
+[2026-11-30 15:05:28] SERVICIOS: arranca eco
+[2026-11-30 15:05:28] SERVICIOS: arranca d455
+[2026-11-30 15:05:28] SERVICIOS: arranca mision
+[2026-11-30 15:05:36] SERVICIOS: arranca vigilancia
+[2026-11-30 15:05:36] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 15:05:36] SERVICIOS: arranca camara
+[2026-11-30 16:18:04] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:18:07] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-11-30 16:18:20] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:18:20] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:18:20] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:18:20] SERVICIOS: arranca agente
+[2026-11-30 16:18:23] SERVICIOS: arranca mision
+[2026-11-30 16:18:23] SERVICIOS: arranca eco
+[2026-11-30 16:18:23] SERVICIOS: arranca d455
+[2026-11-30 16:18:31] SERVICIOS: arranca vigilancia
+[2026-11-30 16:18:31] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 16:18:31] SERVICIOS: arranca camara
+[2026-11-30 16:18:46] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:18:48] SERVICIOS: nodos cerrados
+[2026-11-30 16:18:51] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:18:51] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:18:51] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:18:51] SERVICIOS: arranca agente
+[2026-11-30 16:18:54] SERVICIOS: arranca mision
+[2026-11-30 16:18:54] SERVICIOS: arranca eco
+[2026-11-30 16:18:54] SERVICIOS: arranca d455
+[2026-11-30 16:19:02] SERVICIOS: arranca vigilancia
+[2026-11-30 16:19:02] SERVICIOS: arranca camara
+[2026-11-30 16:19:02] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 16:55:31] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 16:55:34] SERVICIOS: nodos cerrados
+[2026-11-30 16:55:38] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 16:55:38] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 16:55:38] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 16:55:38] SERVICIOS: arranca agente
+[2026-11-30 16:55:41] SERVICIOS: arranca mision
+[2026-11-30 16:55:41] SERVICIOS: arranca eco
+[2026-11-30 16:55:41] SERVICIOS: arranca d455
+[2026-11-30 16:55:49] SERVICIOS: arranca camara
+[2026-11-30 16:55:49] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 16:55:49] SERVICIOS: arranca vigilancia
+[2026-11-30 17:10:11] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 17:10:13] SERVICIOS: nodos cerrados
+[2026-11-30 17:10:17] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 17:10:17] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 17:10:17] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 17:10:17] SERVICIOS: arranca agente
+[2026-11-30 17:10:20] SERVICIOS: arranca d455
+[2026-11-30 17:10:20] SERVICIOS: arranca eco
+[2026-11-30 17:10:20] SERVICIOS: arranca mision
+[2026-11-30 17:10:28] SERVICIOS: arranca camara
+[2026-11-30 17:10:28] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 17:10:28] SERVICIOS: arranca vigilancia
+[2026-11-30 17:37:36] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 17:37:38] SERVICIOS: nodos cerrados
+[2026-11-30 17:37:42] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 17:37:42] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 17:37:42] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 17:37:42] SERVICIOS: arranca agente
+[2026-11-30 17:37:45] SERVICIOS: arranca mision
+[2026-11-30 17:37:45] SERVICIOS: arranca eco
+[2026-11-30 17:37:45] SERVICIOS: arranca d455
+[2026-11-30 17:37:53] SERVICIOS: arranca camara
+[2026-11-30 17:37:53] SERVICIOS: arranca vigilancia
+[2026-11-30 17:37:53] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 17:39:37] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-11-30 17:39:40] SERVICIOS: nodos cerrados
+[2026-11-30 17:39:43] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 17:39:43] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 17:39:43] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 17:39:43] SERVICIOS: arranca agente
+[2026-11-30 17:39:46] SERVICIOS: arranca mision
+[2026-11-30 17:39:46] SERVICIOS: arranca d455
+[2026-11-30 17:39:46] SERVICIOS: arranca eco
+[2026-11-30 17:39:54] SERVICIOS: arranca camara
+[2026-11-30 17:39:54] SERVICIOS: arranca vigilancia
+[2026-11-30 17:39:54] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-11-30 17:35:15] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-11-30 17:35:15] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-11-30 17:35:15] SERVICIOS: ardupilot_msgs disponible
+[2026-11-30 17:35:15] SERVICIOS: arranca agente
+[2026-11-30 17:35:18] SERVICIOS: arranca eco
+[2026-11-30 17:35:18] SERVICIOS: arranca mision
+[2026-11-30 17:35:18] SERVICIOS: arranca d455
+[2026-11-30 17:35:26] SERVICIOS: arranca camara
+[2026-11-30 17:35:26] SERVICIOS: arranca vigilancia
+[2026-11-30 17:35:26] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-12-01 10:07:08] SERVICIOS: parada solicitada: cerrando los nodos
+[2026-12-01 10:07:10] SERVICIOS: nodos cerrados: reinicio pedido por la vigilancia de datos (código 3, systemd relanza el contenedor)
+[2026-12-01 10:07:24] SERVICIOS: === ARRANQUE DEL USV1 (armar=si, cámara=si/d455, vigilancia de datos=si, vista en vivo=5 img/s, servidor=10.42.0.10:11811) ===
+[2026-12-01 10:07:24] SERVICIOS: workspaces cargados de .bashrc: /opt/ap_ws/install/setup.bash /root/ws_usv/install/setup.bash
+[2026-12-01 10:07:24] SERVICIOS: ardupilot_msgs disponible
+[2026-12-01 10:07:24] SERVICIOS: arranca agente
+[2026-12-01 10:07:27] SERVICIOS: arranca mision
+[2026-12-01 10:07:27] SERVICIOS: arranca eco
+[2026-12-01 10:07:27] SERVICIOS: arranca d455
+[2026-12-01 10:07:35] SERVICIOS: arranca camara
+[2026-12-01 10:07:35] SERVICIOS: arranca vigilancia
+[2026-12-01 10:07:35] SERVICIOS: todos los nodos lanzados (6 procesos)
+[2026-12-01 11:14:55] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-12-01 11:15:00] SERVICIOS: arranca camara
+[2026-12-01 11:18:36] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-12-01 11:18:41] SERVICIOS: arranca camara
+[2026-12-01 12:35:48] SERVICIOS: camara terminó (código 0); se relanza en 5 s
+[2026-12-01 12:35:53] SERVICIOS: arranca camara

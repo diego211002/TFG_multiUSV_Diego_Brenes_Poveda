@@ -1,0 +1,19 @@
+{
+  "sesion": "sesion_20261203_170856_p4_manual4",
+  "origen": "misión",
+  "duracion_s": 10.7,
+  "capturas": 21,
+  "validas": 21,
+  "enviadas": 1,
+  "periodo_captura_s": 0.5,
+  "periodo_envio_s": 20.0,
+  "fuente": "topico",
+  "mision": "p4_manual4",
+  "resolucion": "1280x720",
+  "codec_video": "mp4v",
+  "fps_video": 15.0,
+  "hora_inicio_jetson": "2026-12-03 17:08:56",
+  "desfase_reloj_s": -0.345,
+  "hora_inicio_base": "2026-12-03 17:08:56",
+  "nota_desfase": "hora de la base = t_epoch de capturas.csv + desfase_reloj_s"
+}

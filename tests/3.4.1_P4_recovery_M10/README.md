@@ -1,8 +1,18 @@
 # Test 4 of 3.4.1: recovery mechanisms (M10)
 
-3 Dec 2026, outdoors on campus, both vehicles armed on land without propellers, coordinated mission in progress (`mision.yaml`, 4 waypoints). There was no RFD900x on the day, so mechanism 1 was not evaluated. Each folder was created by `lanza_mision.sh` and contains the bag, the 1 Hz telemetry, the M5 log, the coordinator log and the summary.
+Outdoors on campus, both vehicles armed on land without propellers, coordinated mission in progress (`mision.yaml`, 4 waypoints). There was no RFD900x on the day, so mechanism 1 was not evaluated. Each folder was created by `lanza_mision.sh` and contains the bag, the 1 Hz telemetry, the M5 log, the coordinator log and the summary.
 
 Temporary conditions (restored afterwards): `EK3_GPS_CHECK = 0` on USV1, and `BATT_LOW_VOLT = 23.5 V` on USV2 for the low-battery case.
+
+## Additional records
+
+| Path | Contents |
+|---|---|
+| `<case>/camera/` | Camera session of USV1 during the case (`capturas.csv` and `resumen.json`; images and video on Google Drive). Only the valid cases are included; the camera records only while a mission is running |
+| `jetson/` | Logs of the USV1 onboard computer for the whole day: `mision_usv1`, DDS agent, camera, D455 driver and `servicios_usv1.log` (Jetson responses in Table 6.5) |
+| `base_logs/` | Base station logs of the day: vehicle diagnostics (`diagnostico_usv1/usv2_*.log`) and MAVROS start-up of USV2 (`mavros_usv2_*.log`). `mavros_usv2_20261203_161844.log.gz` is compressed (192 MB uncompressed): almost all its lines repeat `sendto: Network is unreachable`, logged while the WSL route to the fleet network was lost (run `p4_manual_165605`) |
+
+The autopilot parameters saved after the test are in `configuration/autopilots/` (`usv1_p4_20261203.param`, `usv2_p4_20261203.param`).
 
 ## Valid cases (Table 6.5)
 

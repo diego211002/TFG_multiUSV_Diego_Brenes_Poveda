@@ -1,0 +1,15 @@
+# Goal
+geographic_msgs/GeoPoint[] waypoints
+float32 radio_aceptacion
+---
+# Result
+bool exito
+uint32 waypoints_completados
+uint32 desvios_realizados
+string mensaje
+---
+# Feedback
+uint32 indice_actual
+float32 distancia_m
+string estado                     # NAVEGANDO, PARADA_OBSTACULO, DESVIO
+geographic_msgs/GeoPoint punto_desvio

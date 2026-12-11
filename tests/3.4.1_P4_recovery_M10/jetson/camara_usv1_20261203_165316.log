@@ -1,0 +1,49 @@
+[INFO] [1796313198.797148847] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796313381.349687135] [camara_usv1]: Nombre de la misión recibido de la base: p4_manual
+[INFO] [1796313647.359870686] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796313647.364133854] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_170047_p4_manual
+[INFO] [1796313647.462693576] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796313658.803367107] [camara_usv1]: Muestra 1 enviada a la base (107 KB)
+[INFO] [1796313678.812007768] [camara_usv1]: Muestra 2 enviada a la base (107 KB)
+[INFO] [1796313698.830647533] [camara_usv1]: Muestra 3 enviada a la base (107 KB)
+[INFO] [1796313718.851735952] [camara_usv1]: Muestra 4 enviada a la base (107 KB)
+[INFO] [1796313738.802551274] [camara_usv1]: Muestra 5 enviada a la base (107 KB)
+[INFO] [1796313758.795504925] [camara_usv1]: Muestra 6 enviada a la base (107 KB)
+[INFO] [1796313778.815225616] [camara_usv1]: Muestra 7 enviada a la base (107 KB)
+[INFO] [1796313798.854903487] [camara_usv1]: Muestra 8 enviada a la base (107 KB)
+[INFO] [1796313818.812008513] [camara_usv1]: Muestra 9 enviada a la base (107 KB)
+[INFO] [1796313838.813398865] [camara_usv1]: Muestra 10 enviada a la base (107 KB)
+[INFO] [1796313858.806096902] [camara_usv1]: Muestra 11 enviada a la base (106 KB)
+[INFO] [1796313859.889518799] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796313859.896859779] [camara_usv1]: GRABACIÓN TERMINADA: 213 s, 425 capturas (422 válidas), 11 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_170047_p4_manual
+[INFO] [1796313901.242667663] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796313901.246719207] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_170500_p4_manual
+[INFO] [1796313901.269700738] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796313905.879984152] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796313905.884700846] [camara_usv1]: GRABACIÓN TERMINADA: 5 s, 9 capturas (9 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_170500_p4_manual
+[INFO] [1796313956.679535937] [camara_usv1]: Nombre de la misión recibido de la base: p4_manual2
+[INFO] [1796313963.301621313] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796313963.305222441] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_170602_p4_manual2
+[INFO] [1796313963.324423736] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796313975.360914953] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796313975.368138221] [camara_usv1]: GRABACIÓN TERMINADA: 12 s, 24 capturas (24 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_170602_p4_manual2
+[INFO] [1796314074.510915164] [camara_usv1]: Nombre de la misión recibido de la base: p4_manual3
+[INFO] [1796314081.332659756] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796314081.335352091] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_170800_p4_manual3
+[INFO] [1796314081.367772061] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796314085.565521133] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796314085.571760536] [camara_usv1]: GRABACIÓN TERMINADA: 4 s, 8 capturas (8 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_170800_p4_manual3
+[INFO] [1796314128.704839813] [camara_usv1]: Nombre de la misión recibido de la base: p4_manual4
+[INFO] [1796314136.382341670] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796314136.385008073] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_170856_p4_manual4
+[INFO] [1796314136.426926912] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796314138.822606810] [camara_usv1]: Muestra 1 enviada a la base (106 KB)
+[INFO] [1796314147.075478412] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796314147.104370199] [camara_usv1]: GRABACIÓN TERMINADA: 11 s, 21 capturas (21 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_170856_p4_manual4
+[INFO] [1796314208.559859387] [camara_usv1]: Nombre de la misión recibido de la base: p4_jetson
+[INFO] [1796314215.462232140] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796314215.464724928] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_171015_p4_jetson
+[INFO] [1796314215.493041326] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796314218.804343733] [camara_usv1]: Muestra 1 enviada a la base (105 KB)
+[INFO] [1796314230.555709400] [camara_usv1]: GRABACIÓN TERMINADA: 15 s, 30 capturas (30 válidas), 1 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_171015_p4_jetson
+Failed to publish log message to rosout: publisher's context is invalid, at ./src/rcl/publisher.c:423

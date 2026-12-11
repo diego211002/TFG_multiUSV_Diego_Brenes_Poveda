@@ -1,3 +1,13 @@
+"""ros_graph_render: grafo de ROS 2 simplificado de la flota a partir de la captura de grafo_ros.py.
+
+Lee grafo_mision.json (nodos con sus publicadores, suscriptores, clientes de servicio y acciones),
+agrupa los nodos por equipo (Jetson del USV1 o estación base), añade los dos autopilotos, omite los
+tópicos auxiliares (tf, diagnósticos, mavlink, metadatos de la cámara) y escribe un archivo DOT.
+La versión del informe (Sección 6.1) es figures/ros_graph/grafo_ros2_mision.dot, ajustada a mano después
+(nodo de telemetría del registro de la flota). Render:  dot -Tpng grafo.dot -o grafo.png
+
+Uso:  python3 ros_graph_render.py grafo_mision.json grafo.dot
+"""
 import json, sys, collections
 g = json.load(open(sys.argv[1]))['nodos']; out=sys.argv[2]
 def canon(n): return '/usv2/mavros' if n.startswith('/usv2/mavros') else n

@@ -1,0 +1,17 @@
+[INFO] [1796311122.445279388] [camara_usv1]: camara_usv1 listo: captura cada 0.5 s, envío cada 20 s, vídeo a 15 fps. Grabación automática con la misión y a mano con /usv1/camara/grabar. Vista en vivo ACTIVA (5 img/s, 640 px; /usv1/camara/vivo)
+[INFO] [1796311568.114519691] [camara_usv1]: Nombre de la misión recibido de la base: p4_manual
+[INFO] [1796311574.140411599] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796311574.145199648] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_162613_p4_manual
+[INFO] [1796311574.251080460] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796311574.709066736] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796311574.716035588] [camara_usv1]: GRABACIÓN TERMINADA: 1 s, 1 capturas (1 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_162613_p4_manual
+[INFO] [1796311637.261145625] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796311637.268410979] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_162716_p4_manual
+[INFO] [1796311637.295102448] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796311637.830659655] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796311637.838636398] [camara_usv1]: GRABACIÓN TERMINADA: 1 s, 1 capturas (1 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_162716_p4_manual
+[INFO] [1796311842.194643668] [camara_usv1]: Misión EN EJECUCIÓN (/usv1/mision)
+[INFO] [1796311842.197246860] [camara_usv1]: GRABACIÓN INICIADA (misión): /root/usv1_shared/datos_camara/sesion_20261203_163041_p4_manual
+[INFO] [1796311842.256202147] [camara_usv1]: Vídeo 1280x720 a 15 fps con el códec mp4v (video.mp4)
+[INFO] [1796311842.736762092] [camara_usv1]: Misión terminada (/usv1/mision)
+[INFO] [1796311842.790599224] [camara_usv1]: GRABACIÓN TERMINADA: 1 s, 1 capturas (1 válidas), 0 muestras enviadas. Datos en /root/usv1_shared/datos_camara/sesion_20261203_163041_p4_manual

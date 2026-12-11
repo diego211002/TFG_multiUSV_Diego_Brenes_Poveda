@@ -1,0 +1,29 @@
+==============================================================================
+MEDICIÓN DE M8: ALCANCE DEL CANAL PRINCIPAL (Prueba 1, Sección 3.4.2)
+==============================================================================
+Inicio:     2026-11-25 17:41:28   duración: 148 s
+Equipo:     DESKTOP-472QV02   vehículo: USV2
+Nota:       Recorrido 1. <sitio>, Rocket a X m, Bullet a Y m, distancia por Google Maps (sin GPS)
+Base:       -, -  (primera posición válida del vehículo)
+Criterio de pérdida: 5 s seguidos sin respuesta. Criterio de aceptación (M8): alcance mínimo de los 3 recorridos ≥ 100 m (ideal 1000 m).
+
+SIN RESULTADO DE DISTANCIA: hubo pérdida de enlace, pero no había posición válida (¿sin fix de GPS?)
+Distancia máxima con enlace: 0.0 m · respuestas recibidas: 136
+
+EVENTOS
+  17:41:40  t=   12 s  PÉRDIDA       a      - m
+  17:41:41  t=   13 s  MARCA         a      - m  343
+  17:41:44  t=   16 s  RECUPERACIÓN  a      - m
+  17:41:57  t=   29 s  PÉRDIDA       a      - m
+  17:41:59  t=   33 s  RECUPERACIÓN  a      - m
+  17:42:05  t=   39 s  PÉRDIDA       a      - m
+  17:42:08  t=   42 s  MARCA         a      - m  360
+  17:42:22  t=   56 s  RECUPERACIÓN  a      - m
+  17:42:27  t=   61 s  PÉRDIDA       a      - m
+  17:42:33  t=   67 s  RECUPERACIÓN  a      - m
+  17:42:41  t=   75 s  PÉRDIDA       a      - m
+  17:42:42  t=   76 s  RECUPERACIÓN  a      - m
+  17:42:50  t=   87 s  PÉRDIDA       a      - m
+  17:43:25  t=  124 s  MARCA         a      - m  356
+
+Registro por segundo: m8_rec1_20261125_174127.csv

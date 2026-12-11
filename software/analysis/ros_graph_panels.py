@@ -1,3 +1,12 @@
+"""ros_graph_panels: paneles de detalle del grafo de ROS 2 (misión del líder, coordinación del
+seguidor, percepción, y medida y registro).
+
+Lee g3.dot del directorio actual, que es figures/ros_graph/grafo_ros2_mision.dot (copiarlo con ese
+nombre), selecciona los nodos y tópicos de cada panel y genera grafo_<panel>.pdf y grafo_<panel>.png
+con Graphviz (dot). Requiere Graphviz instalado.
+
+Uso:  cp ../../figures/ros_graph/grafo_ros2_mision.dot g3.dot && python3 ros_graph_panels.py
+"""
 import re, subprocess, sys
 src=open('g3.dot').read().splitlines()
 head=[l for l in src[:3]]
